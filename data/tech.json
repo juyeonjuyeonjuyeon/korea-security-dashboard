@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 3. 오전 1:37",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
-  "headline": "v16.5.0",
+  "updatedAt": "2026. 12. 3. 오전 2:32",
+  "updateMode": "공식 채널 매시간 점검",
+  "headline": "패치 릴리스 v5.25.1",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 78,
-    "sourceCount": 29,
+    "recentCount": 77,
+    "sourceCount": 28,
     "officialCount": 33,
     "opportunityCount": 2
   },
   "summary": [
-    "새 출시: v16.5.0",
-    "창작 기술: Spotify Wrapped 2026이 당신의 음악적 잡식성을 알려줍니다",
+    "새 출시: 패치 릴리스 v5.25.1",
+    "창작 기술: Android의 새로운 음성 방송 기능으로 시끄러운 장소의 접근성을 높일 수 있습니다.",
     "행사·무료: AT Protocol: The Spaces Public Beta is Now Live",
     "인물 발언: 황 대표, 엔비디아 칩이 중국으로 유출되었다고 밝히며 이전의 부인 입장 번복 - Bloomberg.com"
   ],
@@ -22,10 +22,10 @@
       "code": "AI",
       "label": "인공지능",
       "count": 27,
-      "summary": "인스타그램, 공개되지 않은 사실적인 AI 생성 콘텐츠 단속",
-      "latest": "2026-12-02 16:00",
+      "summary": "패치 릴리스 v5.25.1",
+      "latest": "2026-12-02 17:30",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": [
         "음악·음성",
         "주요 기업",
@@ -36,11 +36,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 15,
-      "summary": "NVIDIA Groq 3 LPX에서 낮은 지연 시간의 양자 워크로드 실행 - NVIDIA 개발자",
-      "latest": "2026-12-02 15:16",
+      "count": 16,
+      "summary": "새로운 소재가 칩 내부 배선에서 구리를 능가할 수 있는 방법",
+      "latest": "2026-12-02 17:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -54,7 +54,7 @@
       "summary": "이제 라스베이거스에서 Uber를 통해 로보택시를 호출할 수 있습니다.",
       "latest": "2026-12-02 13:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": []
     },
     {
@@ -62,23 +62,24 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 4,
-      "summary": "의원들이 신원 확인 기업의 데이터 보안을 조사하다",
-      "latest": "2026-12-02 15:17",
+      "summary": "Google, 사용자 개입 없이 RCE를 허용할 수 있는 Android 비디오 디코더 및 IMS 결함 수정",
+      "latest": "2026-12-02 15:30",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": [
-        "주요 기업"
+        "주요 기업",
+        "영상"
       ]
     },
     {
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
-      "count": 8,
+      "count": 7,
       "summary": "Basalt Space: 우리가 이곳에 있는 이유.",
       "latest": "2026-12-02 14:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": []
     },
     {
@@ -89,7 +90,7 @@
       "summary": "GM, 새로운 LMR 전기차 배터리 홍보를 위해 '벌' 카드를 꺼내다",
       "latest": "2026-12-02 05:17",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": []
     },
     {
@@ -97,10 +98,10 @@
       "code": "DEV",
       "label": "소프트웨어·개발",
       "count": 20,
-      "summary": "v16.5.0",
-      "latest": "2026-12-02 16:19",
+      "summary": "지난 24개월로 제한된 청구 사용량 보고서 API",
+      "latest": "2026-12-02 16:31",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-02T16:37:21.669Z",
+      "lastRefreshed": "2026-12-02T17:32:11.616Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -109,6 +110,38 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "Patch release v5.25.1",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+        "source": "GitHub · Transformers",
+        "date": "2026-12-02 17:30",
+        "categoryId": "ai",
+        "confidence": "A",
+        "stream": "release",
+        "category": "인공지능",
+        "titleKo": "패치 릴리스 v5.25.1",
+        "type": "오픈소스",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "Billing usage report API limited to the past 24 months",
+        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+        "source": "GitHub Changelog",
+        "date": "2026-12-02 16:31",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "지난 24개월로 제한된 청구 사용량 보고서 API",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "v16.5.0",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
@@ -240,24 +273,6 @@
         "layerLabel": "공식 발표·제품 원문"
       },
       {
-        "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-        "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-        "source": "TechCrunch",
-        "date": "2026-12-02 13:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Spotify Wrapped 2026, 오디오 트윈, 아티스트 트레이딩 카드, 타임머신을 선보입니다",
-        "type": "출시·업데이트",
-        "themes": [
-          "음악·음성"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
         "title": "v16.5.0-rc.6",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.6",
         "source": "GitHub · Next.js",
@@ -288,25 +303,46 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-        "source": "NASA",
-        "date": "2026-12-02 05:05",
-        "categoryId": "space",
-        "confidence": "A",
-        "stream": "release",
-        "category": "우주·통신",
-        "titleKo": "APOD: 2026년 12월 2일 – 아벨 35의 흥미로운 사례",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
+      {
+        "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+        "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+        "source": "TechCrunch",
+        "date": "2026-12-02 17:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "Android의 새로운 음성 방송 기능으로 시끄러운 장소의 접근성을 높일 수 있습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "음악·음성"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "source": "The Hacker News",
+        "date": "2026-12-02 15:30",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "Google, 사용자 개입 없이 RCE를 허용할 수 있는 Android 비디오 디코더 및 IMS 결함 수정",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업",
+          "영상"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
         "url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
@@ -318,24 +354,6 @@
         "category": "인공지능",
         "titleKo": "Spotify Wrapped 2026이 당신의 음악적 잡식성을 알려줍니다",
         "type": "뉴스·분석",
-        "themes": [
-          "음악·음성"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-        "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-        "source": "TechCrunch",
-        "date": "2026-12-02 13:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Spotify Wrapped 2026, 오디오 트윈, 아티스트 트레이딩 카드, 타임머신을 선보입니다",
-        "type": "출시·업데이트",
         "themes": [
           "음악·음성"
         ],
@@ -489,27 +507,77 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
+      }
+    ],
+    "analysis": [
       {
-        "title": "Nvidia CFO Says Company Momentum Intact After Jensen Drama - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2E1S3hqN1J5QjVOenNuUmdaMlhMeWlucFowbl9ILUpIeTJ2SndKUlBZdXVLSWNJVnFHaDNEamlITzNWUlgxaHF6V2h2d250QWFFbGg5Z1N3cTdPNmRyaEJwVjQ4aTB2c25NYXB5VzNGQ1YwTUlwRmROU3lEelV1LUpITmRLbEcyb1IwQWs4eE51czI1SHFMemVtQjBUaFVkellSQ2VmUXdYeWVleFE?oc=5",
-        "source": "Bloomberg.com",
-        "date": "2026-12-01 16:40",
+        "title": "How new materials can beat copper for internal chip wiring",
+        "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+        "source": "Ars Technica",
+        "date": "2026-12-02 17:05",
         "categoryId": "chips",
         "confidence": "C",
-        "stream": "people",
+        "stream": "news",
         "category": "반도체·컴퓨팅",
-        "titleKo": "Nvidia CFO Says Company Momentum Intact After Jensen Drama - Bloomberg.com",
-        "type": "인물 발언",
+        "titleKo": "새로운 소재가 칩 내부 배선에서 구리를 능가할 수 있는 방법",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "source": "TechCrunch",
+        "date": "2026-12-02 17:02",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "Sonar의 CEO인 타리크 샤우캇(Tariq Shaukat)은 AI 소프트웨어 팩토리에 여전히 인간의 도움이 필요하다고 말합니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+        "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+        "source": "TechCrunch",
+        "date": "2026-12-02 17:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "Android의 새로운 음성 방송 기능으로 시끄러운 장소의 접근성을 높일 수 있습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "음악·음성"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "source": "TechCrunch",
+        "date": "2026-12-02 16:55",
+        "categoryId": "chips",
+        "confidence": "C",
+        "stream": "news",
+        "category": "반도체·컴퓨팅",
+        "titleKo": "한 단어로 요약하는 엔비디아 CEO 젠슨 황의 청문회: 헉",
+        "type": "뉴스·분석",
         "themes": [
           "주요 기업"
         ],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      }
-    ],
-    "analysis": [
+      },
       {
         "title": "Instagram cracks down on undisclosed realistic AI-generated content",
         "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
@@ -538,6 +606,25 @@
         "titleKo": "Instagram, '라벨이 없는 사실적인 AI 콘텐츠' 추천 금지",
         "type": "뉴스·분석",
         "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "source": "The Hacker News",
+        "date": "2026-12-02 15:30",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "Google, 사용자 개입 없이 RCE를 허용할 수 있는 Android 비디오 디코더 및 IMS 결함 수정",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업",
+          "영상"
+        ],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
@@ -626,90 +713,6 @@
         "themes": [
           "주요 기업"
         ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "AWS is making Anthropic Claude available on-premises for the first time",
-        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-        "source": "TechCrunch",
-        "date": "2026-12-02 14:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "AWS가 처음으로 Anthropic Claude를 온프레미스에서 제공합니다.",
-        "type": "출시·업데이트",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Basalt Space: Why we’re here.",
-        "url": "https://spacenews.com/basalt-space-why-were-here/",
-        "source": "SpaceNews",
-        "date": "2026-12-02 14:00",
-        "categoryId": "space",
-        "confidence": "C",
-        "stream": "news",
-        "category": "우주·통신",
-        "titleKo": "Basalt Space: 우리가 이곳에 있는 이유.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-        "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-        "source": "MIT Technology Review",
-        "date": "2026-12-02 13:10",
-        "categoryId": "chips",
-        "confidence": "C",
-        "stream": "news",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "다운로드: 엔비디아의 칩 밀수 인정 및 동물에게 피해를 주는 소음",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-        "source": "TechCrunch",
-        "date": "2026-12-02 13:01",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "암바니의 지오, 액센추어와 4억 8천만 달러 규모의 벤처를 통해 미국 기업 AI 시장을 겨냥하다",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "You can now hail a robotaxi through Uber in Las Vegas",
-        "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-        "source": "Ars Technica",
-        "date": "2026-12-02 13:00",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "이제 라스베이거스에서 Uber를 통해 로보택시를 호출할 수 있습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
@@ -818,6 +821,106 @@
   },
   "news": [
     {
+      "title": "Patch release v5.25.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "source": "GitHub · Transformers",
+      "date": "2026-12-02 17:30",
+      "categoryId": "ai",
+      "confidence": "A",
+      "stream": "release",
+      "category": "인공지능",
+      "titleKo": "패치 릴리스 v5.25.1",
+      "type": "오픈소스",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "How new materials can beat copper for internal chip wiring",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "source": "Ars Technica",
+      "date": "2026-12-02 17:05",
+      "categoryId": "chips",
+      "confidence": "C",
+      "stream": "news",
+      "category": "반도체·컴퓨팅",
+      "titleKo": "새로운 소재가 칩 내부 배선에서 구리를 능가할 수 있는 방법",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "date": "2026-12-02 17:02",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Sonar의 CEO인 타리크 샤우캇(Tariq Shaukat)은 AI 소프트웨어 팩토리에 여전히 인간의 도움이 필요하다고 말합니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "source": "TechCrunch",
+      "date": "2026-12-02 17:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Android의 새로운 음성 방송 기능으로 시끄러운 장소의 접근성을 높일 수 있습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "음악·음성"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch",
+      "date": "2026-12-02 16:55",
+      "categoryId": "chips",
+      "confidence": "C",
+      "stream": "news",
+      "category": "반도체·컴퓨팅",
+      "titleKo": "한 단어로 요약하는 엔비디아 CEO 젠슨 황의 청문회: 헉",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "source": "GitHub Changelog",
+      "date": "2026-12-02 16:31",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "지난 24개월로 제한된 청구 사용량 보고서 API",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
       "title": "v16.5.0",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
       "source": "GitHub · Next.js",
@@ -893,6 +996,25 @@
       "titleKo": "Instagram, '라벨이 없는 사실적인 AI 콘텐츠' 추천 금지",
       "type": "뉴스·분석",
       "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-02 15:30",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "Google, 사용자 개입 없이 RCE를 허용할 수 있는 Android 비디오 디코더 및 IMS 결함 수정",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업",
+        "영상"
+      ],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1134,22 +1256,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch",
-      "date": "2026-12-02 13:01",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "암바니의 지오, 액센추어와 4억 8천만 달러 규모의 벤처를 통해 미국 기업 AI 시장을 겨냥하다",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "You can now hail a robotaxi through Uber in Las Vegas",
       "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
       "source": "Ars Technica",
@@ -1161,40 +1267,6 @@
       "titleKo": "이제 라스베이거스에서 Uber를 통해 로보택시를 호출할 수 있습니다.",
       "type": "뉴스·분석",
       "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-02 13:00",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "Sequoia, Index, Bessemer가 웹을 AI 에이전트에 맞게 준비하기 위한 Ora의 7,500만 달러 투자를 지원합니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
-      "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
-      "source": "TechCrunch",
-      "date": "2026-12-02 13:00",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "Spotify Wrapped 2026, 오디오 트윈, 아티스트 트레이딩 카드, 타임머신을 선보입니다",
-      "type": "출시·업데이트",
-      "themes": [
-        "음악·음성"
-      ],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -2099,84 +2171,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Nvidia CFO Says Company Momentum Intact After Jensen Drama - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT2E1S3hqN1J5QjVOenNuUmdaMlhMeWlucFowbl9ILUpIeTJ2SndKUlBZdXVLSWNJVnFHaDNEamlITzNWUlgxaHF6V2h2d250QWFFbGg5Z1N3cTdPNmRyaEJwVjQ4aTB2c25NYXB5VzNGQ1YwTUlwRmROU3lEelV1LUpITmRLbEcyb1IwQWs4eE51czI1SHFMemVtQjBUaFVkellSQ2VmUXdYeWVleFE?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-01 16:40",
-      "categoryId": "chips",
-      "confidence": "C",
-      "stream": "people",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "Nvidia CFO Says Company Momentum Intact After Jensen Drama - Bloomberg.com",
-      "type": "인물 발언",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v2.16.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0",
-      "source": "GitHub · Anthropic SDK",
-      "date": "2026-12-01 16:38",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v2.16.0",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "source": "The Hacker News",
-      "date": "2026-12-01 16:31",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Hubble Spots Sea of Stars",
-      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "source": "NASA",
-      "date": "2026-12-01 16:13",
-      "categoryId": "space",
-      "confidence": "A",
-      "stream": "release",
-      "category": "우주·통신",
-      "titleKo": "Hubble Spots Sea of Stars",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     }
   ],
   "sourceHealth": {
-    "successful": 44,
-    "total": 47,
+    "successful": 36,
+    "total": 41,
     "configuredTotal": 37,
-    "officialSources": 11,
-    "checkedAt": "2026. 12. 3. 오전 1:37",
-    "mode": "하루 2회 전체 수집"
+    "officialSources": 10,
+    "checkedAt": "2026. 12. 3. 오전 2:32",
+    "mode": "매시간 공식 레이더"
   }
 }
