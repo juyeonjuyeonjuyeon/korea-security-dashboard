@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 4. 오후 7:19",
-  "updateMode": "공식 채널 매시간 점검",
+  "updatedAt": "2026. 12. 4. 오후 7:32",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
   "headline": "CodeQL 2.27.5/6은 정확도를 개선하고 번들로 제공되는 JDK를 업데이트합니다.",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 72,
-    "sourceCount": 27,
-    "officialCount": 26,
+    "recentCount": 73,
+    "sourceCount": 26,
+    "officialCount": 25,
     "opportunityCount": 0
   },
   "summary": [
@@ -20,11 +20,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 31,
-      "summary": "생성형 AI 이후의 지적 부채",
-      "latest": "2026-12-04 07:24",
+      "count": 32,
+      "summary": "AI가 내부에서 제약 산업을 장악하는 방법은 다음과 같습니다.",
+      "latest": "2026-12-04 10:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": [
         "주요 기업",
         "영상",
@@ -39,7 +39,7 @@
       "summary": "엔비디아의 황 CEO, 상원 위원회에서 칩이 중국으로 밀수되었다고 증언 - BBC",
       "latest": "2026-12-04 07:16",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "테슬라 주주들이 일론 머스크와 그의 로봇을 극찬하고 SpaceX 합병 논의는 피함",
       "latest": "2026-12-04 00:10",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": [
         "주요 기업"
       ]
@@ -65,7 +65,7 @@
       "summary": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
       "latest": "2026-12-03 17:45",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": []
     },
     {
@@ -76,7 +76,7 @@
       "summary": "APOD: 2026년 12월 4일 – 베피콜롬보에서 본 수성의 북반구",
       "latest": "2026-12-04 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": [
         "주요 기업"
       ]
@@ -89,18 +89,18 @@
       "summary": "주거용 다세대 건물 내부의 계량기 후단 에너지 저장 장치 — 성공적인 한 해",
       "latest": "2026-12-04 01:19",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": []
     },
     {
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 12,
+      "count": 11,
       "summary": "CodeQL 2.27.5/6은 정확도를 개선하고 번들로 제공되는 JDK를 업데이트합니다.",
       "latest": "2026-12-04 09:57",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-04T10:19:08.879Z",
+      "lastRefreshed": "2026-12-04T10:32:14.460Z",
       "themes": [
         "주요 기업"
       ]
@@ -533,6 +533,22 @@
     ],
     "analysis": [
       {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-04 10:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "AI가 내부에서 제약 산업을 장악하는 방법은 다음과 같습니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
         "url": "https://arxiv.org/abs/2612.04372",
         "source": "arXiv cs.AI",
@@ -711,24 +727,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-        "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-        "source": "The Verge",
-        "date": "2026-12-04 00:10",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "테슬라 주주들이 일론 머스크와 그의 로봇을 극찬하고 SpaceX 합병 논의는 피함",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
@@ -837,6 +835,22 @@
     ]
   },
   "news": [
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-04 10:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "AI가 내부에서 제약 산업을 장악하는 방법은 다음과 같습니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
       "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
@@ -2163,32 +2177,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v3.63.0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.63.0",
-      "source": "GitHub · OpenAI Python",
-      "date": "2026-12-03 05:40",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v3.63.0",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     }
   ],
   "sourceHealth": {
-    "successful": 38,
-    "total": 41,
+    "successful": 43,
+    "total": 47,
     "configuredTotal": 37,
-    "officialSources": 11,
-    "checkedAt": "2026. 12. 4. 오후 7:19",
-    "mode": "매시간 공식 레이더"
+    "officialSources": 10,
+    "checkedAt": "2026. 12. 4. 오후 7:32",
+    "mode": "하루 2회 전체 수집"
   }
 }
