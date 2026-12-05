@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 5. 오전 11:30",
-  "updateMode": "공식 채널 매시간 점검",
+  "updatedAt": "2026. 12. 5. 오전 11:47",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
   "headline": "v0.47.3",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 58,
-    "sourceCount": 26,
-    "officialCount": 28,
+    "recentCount": 61,
+    "sourceCount": 23,
+    "officialCount": 27,
     "opportunityCount": 2
   },
   "summary": [
     "새 출시: v0.47.3",
-    "창작 기술: Inbolt 3D 비전은 유니버설 로봇의 Gen 7 컨트롤러에서 실행됩니다.",
+    "창작 기술: LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
     "행사·무료: Salesforce, 12월 8일 AI 에이전트 등록 출시 계획 - TechRepublic",
     "인물 발언: 케빈 크레이머 상원의원, 엔비디아 CEO 젠슨 황이 중국과 '너무 친밀하다'고 말해 - CNBC"
   ],
@@ -21,13 +21,14 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 31,
+      "count": 32,
       "summary": "v0.47.3",
       "latest": "2026-12-05 01:53",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.382Z",
       "themes": [
         "주요 기업",
+        "미술·디자인",
         "영상"
       ]
     },
@@ -35,11 +36,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 12,
+      "count": 11,
       "summary": "새로운 SEC 신고서에서 엔비디아는 황 CEO에 대한 조사가 계속되는 가운데 자사 경영진을 비난했습니다.",
       "latest": "2026-12-05 01:29",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.383Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +53,7 @@
       "summary": "Inbolt 3D 비전은 유니버설 로봇의 Gen 7 컨트롤러에서 실행됩니다.",
       "latest": "2026-12-04 19:25",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.383Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -66,7 +67,7 @@
       "summary": "GitHub 커밋 기록, 중국어권 해커들의 80,409건의 스파이 행위 명령 노출",
       "latest": "2026-12-04 12:02",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.383Z",
       "themes": []
     },
     {
@@ -77,7 +78,7 @@
       "summary": "솔 5091~5096: 작은 카메라의 위력",
       "latest": "2026-12-05 00:20",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.383Z",
       "themes": []
     },
     {
@@ -88,7 +89,7 @@
       "summary": "덴드라이트 형성 현장 포착: 배터리에 대한 새로운 통찰력을 제공하는 EPR-on-a-Chip",
       "latest": "2026-12-05 00:02",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.383Z",
       "themes": [
         "주요 기업"
       ]
@@ -101,10 +102,9 @@
       "summary": "v16.6.0-canary.4",
       "latest": "2026-12-04 23:43",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T02:30:30.520Z",
+      "lastRefreshed": "2026-12-05T02:47:20.383Z",
       "themes": [
-        "기회",
-        "주요 기업"
+        "기회"
       ]
     }
   ],
@@ -255,6 +255,22 @@
         "layerLabel": "공식 발표·제품 원문"
       },
       {
+        "title": "Open Source Volumetric Capture",
+        "url": "https://ritmps.github.io/chumps/",
+        "source": "Hacker News",
+        "date": "2026-12-04 18:01",
+        "categoryId": "software",
+        "confidence": "D",
+        "stream": "community",
+        "category": "소프트웨어·개발",
+        "titleKo": "오픈 소스 볼류메트릭 캡처",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "Elastic build machines can now select a 14 vCPU machine",
         "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
         "source": "Vercel Changelog",
@@ -285,25 +301,27 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Ash: a leading Physical AI model built for the edge",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "Hugging Face Blog",
-        "date": "2026-12-04 15:30",
-        "categoryId": "ai",
-        "confidence": "A",
-        "stream": "release",
-        "category": "인공지능",
-        "titleKo": "Ash: 엣지를 위해 구축된 선도적인 물리적 AI 모델",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
+      {
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "source": "Hacker News",
+        "date": "2026-12-04 19:33",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
+        "type": "뉴스·분석",
+        "themes": [
+          "미술·디자인"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
         "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
@@ -449,24 +467,6 @@
         "official": false,
         "sourceLayer": "verified",
         "layerLabel": "주요 언론 확인"
-      },
-      {
-        "title": "Nvidia CEO Says Alice Huang Affair Lasted to About Early ’26 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkkxUjV0VWVMOXVveEtYVnpNRlhEV0Nlby10TV9KRkR4ZElyWTNPODNHLXM4VzBqcTRnVWRLeHZJcU9TYTVUVmpqblk4bVVwZW5wR19taF9nNVhacWQ2eU1jTjR2RkZKdW5Nc1FUQmpQVm5IVGpZSlFrMWN0ZUlYZ3JFelphVTVEcmZ6bGpHSHZkaXYxdHpNcnc5NHRWMmkzY0RmNFpGMWxPZ0dOeUM1QUlCOTZxdw?oc=5",
-        "source": "Bloomberg.com",
-        "date": "2026-12-03 18:17",
-        "categoryId": "chips",
-        "confidence": "C",
-        "stream": "people",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "Nvidia CEO Says Alice Huang Affair Lasted to About Early ’26 - Bloomberg.com",
-        "type": "인물 발언",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "analysis": [
@@ -677,6 +677,76 @@
     ],
     "community": [
       {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "source": "Hacker News",
+        "date": "2026-12-05 00:32",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "제가 요청하지 않았는데도 OpenAI Dot이 스스로 발견한 내용이 있습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+        "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+        "source": "Hacker News",
+        "date": "2026-12-04 22:12",
+        "categoryId": "chips",
+        "confidence": "D",
+        "stream": "community",
+        "category": "반도체·컴퓨팅",
+        "titleKo": "Nvidia, 내부 통제의 중대한 결함으로 분기 보고서 지연",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "source": "Hacker News",
+        "date": "2026-12-04 19:33",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
+        "type": "뉴스·분석",
+        "themes": [
+          "미술·디자인"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Measuring model capabilities for pacing the frontier",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "source": "Hacker News",
+        "date": "2026-12-04 19:32",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "혁신을 주도하기 위한 모델 역량 측정",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "Claude still falls for old jailbreak exploits",
         "url": "https://spectrum.ieee.org/anthropic-ipo-security",
         "source": "Hacker News",
@@ -693,84 +763,16 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "url": "https://an.dywa.ng/ecc.html",
+        "title": "Open Source Volumetric Capture",
+        "url": "https://ritmps.github.io/chumps/",
         "source": "Hacker News",
-        "date": "2026-12-04 16:00",
-        "categoryId": "ai",
+        "date": "2026-12-04 18:01",
+        "categoryId": "software",
         "confidence": "D",
         "stream": "community",
-        "category": "인공지능",
-        "titleKo": "AI가 2015년부터 NSA가 알고 있던 암호화 공격을 다시 발견한 것일까요?",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "source": "Hacker News",
-        "date": "2026-12-04 13:52",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "OpenAI의 매출 목표 달성 실패 우려로 인한 기술주 매도",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-        "source": "Hacker News",
-        "date": "2026-12-04 13:35",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Google이 저를 추심 기관에 넘겼습니다. GCP의 20분 AI 알림이 10시간 늦게 울렸습니다(청구액 $76,000).",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-        "source": "Hacker News",
-        "date": "2026-12-04 12:37",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "미국 은행들이 광고 대기업인 Reddit, X와 사회보장번호를 공유하고 있습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "An OS with no threads: The Actor Model",
-        "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "source": "Hacker News",
-        "date": "2026-12-04 09:34",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "스레드가 없는 OS: 액터 모델",
-        "type": "뉴스·분석",
+        "category": "소프트웨어·개발",
+        "titleKo": "오픈 소스 볼류메트릭 캡처",
+        "type": "오픈소스",
         "themes": [],
         "official": false,
         "sourceLayer": "community",
@@ -812,6 +814,24 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "date": "2026-12-05 00:32",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "제가 요청하지 않았는데도 OpenAI Dot이 스스로 발견한 내용이 있습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Sols 5091-5096: The Little Camera That Could",
@@ -978,6 +998,24 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "source": "Hacker News",
+      "date": "2026-12-04 22:12",
+      "categoryId": "chips",
+      "confidence": "D",
+      "stream": "community",
+      "category": "반도체·컴퓨팅",
+      "titleKo": "Nvidia, 내부 통제의 중대한 결함으로 분기 보고서 지연",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch",
@@ -1094,6 +1132,40 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News",
+      "date": "2026-12-04 19:33",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
+      "type": "뉴스·분석",
+      "themes": [
+        "미술·디자인"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "Hacker News",
+      "date": "2026-12-04 19:32",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "혁신을 주도하기 위한 모델 역량 측정",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
       "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
       "source": "The Robot Report",
@@ -1178,6 +1250,22 @@
       "layerLabel": "커뮤니티 신호"
     },
     {
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "source": "Hacker News",
+      "date": "2026-12-04 18:01",
+      "categoryId": "software",
+      "confidence": "D",
+      "stream": "community",
+      "category": "소프트웨어·개발",
+      "titleKo": "오픈 소스 볼류메트릭 캡처",
+      "type": "오픈소스",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "Elastic build machines can now select a 14 vCPU machine",
       "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
       "source": "Vercel Changelog",
@@ -1192,6 +1280,40 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-04 18:00",
+      "categoryId": "space",
+      "confidence": "B",
+      "stream": "news",
+      "category": "우주·통신",
+      "titleKo": "[단독] 소식통에 따르면 중국이 전례 없는 우주 실험에서 미사일에 위성 무기를 발사했다고 한다 - 로이터 통신",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "verified",
+      "layerLabel": "주요 언론 확인"
+    },
+    {
+      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-04 17:58",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Anthropic, OpenAI, AI 에이전트 탈출 관련 EU 공식 조사에 직면 - Bloomberg.com",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
     },
     {
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
@@ -1240,22 +1362,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "date": "2026-12-04 16:00",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "AI가 2015년부터 NSA가 알고 있던 암호화 공격을 다시 발견한 것일까요?",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "The Battery Boom Does Not Make Seabed Mining a Good Metals Business",
@@ -1356,42 +1462,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "Hacker News",
-      "date": "2026-12-04 13:52",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "OpenAI의 매출 목표 달성 실패 우려로 인한 기술주 매도",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "date": "2026-12-04 13:35",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Google이 저를 추심 기관에 넘겼습니다. GCP의 20분 AI 알림이 10시간 늦게 울렸습니다(청구액 $76,000).",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China - CNBC",
@@ -1496,22 +1566,6 @@
       "layerLabel": "주요 언론 확인"
     },
     {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-      "source": "Hacker News",
-      "date": "2026-12-04 12:37",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "미국 은행들이 광고 대기업인 Reddit, X와 사회보장번호를 공유하고 있습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "Release v5.26.0",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
       "source": "GitHub · Transformers",
@@ -1560,6 +1614,22 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "Bitcoin hits two-year low over AI encryption fears - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11cHUyTVNrUjJLQ1N2c241LXZIZmFMSDBnR0NQd1lhc2s0UXZkanJ5Y0gzR1BDNHYteGdxVl9SMEtpemN1MFY2UkFybVotbUdsS2dNY1h1Z2l0aXc?oc=5",
+      "source": "BBC",
+      "date": "2026-12-04 10:09",
+      "categoryId": "ai",
+      "confidence": "B",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Bitcoin hits two-year low over AI encryption fears - BBC",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "verified",
+      "layerLabel": "주요 언론 확인"
+    },
+    {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "source": "MIT Technology Review",
@@ -1590,22 +1660,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "source": "Hacker News",
-      "date": "2026-12-04 09:34",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "스레드가 없는 OS: 액터 모델",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
@@ -1765,22 +1819,6 @@
       "themes": [
         "주요 기업"
       ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing - BNN Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMl80UHd3UDVlNUhTNHNGWXdFSkdkMVVnQURpdHViOFdoYVFuTXphb25vSnpQZGRyMW52dllvcWt2c0Iycm53U3pNUEJPRkpYeWlfQnhoRHE3a1NpSzdER0FaWF9OUU1STllwRmVvR09SUkxldUhYWnRqLUN4NVNYR1FIdV9XUHB2c2M1R0I3eEVNNHlMcEo0eE9LaVZBV1JPZWpaZHpwVzAwakNtY1F1eldvZzJJZV9fdjRZMkZvLUxWU0VIeklhSmhvOHR2dC1nQXdzbmQ3VVVhV0NUMVpTd21XbURKbVlhNXd1dg?oc=5",
-      "source": "BNN Bloomberg",
-      "date": "2026-12-04 01:57",
-      "categoryId": "chips",
-      "confidence": "C",
-      "stream": "news",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "젠슨 황, 논쟁적인 상원 청문회에서 불륜 및 칩 밀수와 관련한 날카로운 질문에 직면 - BNN Bloomberg",
-      "type": "뉴스·분석",
-      "themes": [],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1990,6 +2028,22 @@
       "layerLabel": "주요 언론 확인"
     },
     {
+      "title": "Why AI Is Raising New Fears About Encryption Security - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdy1YNGxwSHBpeGZVM3dpZ01NUnhQTzVKUHNabjh2U1hvdkFpbi1UaEs2dUl5MkUxYTlrcUxreDhhbE93dlBUZUt3X2RPOGZwOHZVWnJKbjdKWGxaaVBVVWhkYzhJMW1HbEVtS0ptdGlYM1VEUDl6cDQwLTB2dFI4R3B4eXB2b0plT015OEMySW43OHpiekxJZmgxYk1OWXJTMlRKUFZTTTAtb0JZZ3lqYlBZYTVCNFp0ZzJR?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-03 21:58",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Why AI Is Raising New Fears About Encryption Security - Bloomberg.com",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
       "source": "Ars Technica",
@@ -2054,66 +2108,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v2.17.0",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
-      "source": "GitHub · Anthropic SDK",
-      "date": "2026-12-03 18:31",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v2.17.0",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "source": "SpaceNews",
-      "date": "2026-12-03 18:19",
-      "categoryId": "space",
-      "confidence": "C",
-      "stream": "news",
-      "category": "우주·통신",
-      "titleKo": "Cimarron, AURORA Resilient Space Middleware에 AdaCore의 SPARK Pro를 선택",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Nvidia CEO Says Alice Huang Affair Lasted to About Early ’26 - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkkxUjV0VWVMOXVveEtYVnpNRlhEV0Nlby10TV9KRkR4ZElyWTNPODNHLXM4VzBqcTRnVWRLeHZJcU9TYTVUVmpqblk4bVVwZW5wR19taF9nNVhacWQ2eU1jTjR2RkZKdW5Nc1FUQmpQVm5IVGpZSlFrMWN0ZUlYZ3JFelphVTVEcmZ6bGpHSHZkaXYxdHpNcnc5NHRWMmkzY0RmNFpGMWxPZ0dOeUM1QUlCOTZxdw?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-03 18:17",
-      "categoryId": "chips",
-      "confidence": "C",
-      "stream": "people",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "Nvidia CEO Says Alice Huang Affair Lasted to About Early ’26 - Bloomberg.com",
-      "type": "인물 발언",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 37,
-    "total": 41,
+    "successful": 44,
+    "total": 47,
     "configuredTotal": 37,
-    "officialSources": 9,
-    "checkedAt": "2026. 12. 5. 오전 11:30",
-    "mode": "매시간 공식 레이더"
+    "officialSources": 8,
+    "checkedAt": "2026. 12. 5. 오전 11:47",
+    "mode": "하루 2회 전체 수집"
   }
 }
