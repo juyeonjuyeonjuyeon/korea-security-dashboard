@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 6. 오전 2:42",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 6. 오전 5:39",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "APOD: 2026년 12월 5일 – 메신저의 첫날",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 44,
+    "recentCount": 41,
     "sourceCount": 24,
-    "officialCount": 28,
+    "officialCount": 24,
     "opportunityCount": 1
   },
   "summary": [
@@ -21,26 +21,25 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 31,
-      "summary": "Pebble의 75달러짜리 반지가 AI 에이전트를 손끝으로 가져옵니다",
-      "latest": "2026-12-05 16:15",
+      "count": 33,
+      "summary": "OpenAI와 Anthropic, 새로 발견된 암호화 취약점이 '즉각적인 위협은 아니다'라고 밝힘",
+      "latest": "2026-12-05 20:22",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
       "themes": [
-        "영상",
         "주요 기업",
-        "미술·디자인"
+        "영상"
       ]
     },
     {
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 9,
+      "count": 7,
       "summary": "새로운 SEC 신고서에서 엔비디아는 황 CEO에 대한 조사가 계속되는 가운데 자사 경영진을 비난했습니다.",
       "latest": "2026-12-05 01:29",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
       "themes": [
         "주요 기업"
       ]
@@ -49,11 +48,11 @@
       "id": "robotics",
       "code": "ROBOT",
       "label": "로봇·모빌리티",
-      "count": 5,
+      "count": 4,
       "summary": "모바일 로봇에 적합한 인식 기술을 선택하는 방법",
       "latest": "2026-12-05 16:01",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
       "themes": [
         "미술·디자인"
       ]
@@ -62,22 +61,24 @@
       "id": "cyber",
       "code": "CYBER",
       "label": "사이버보안",
-      "count": 4,
-      "summary": "AI 시대의 사이버 보안 현황",
-      "latest": "2026-12-05 11:16",
+      "count": 6,
+      "summary": "OpenAI와 Anthropic, AI 모델 테스트 중 발견된 인터넷 암호화 취약점 확인",
+      "latest": "2026-12-05 18:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
-      "themes": []
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "themes": [
+        "주요 기업"
+      ]
     },
     {
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
-      "count": 8,
-      "summary": "APOD: 2026년 12월 5일 – 메신저의 첫날",
-      "latest": "2026-12-05 05:05",
+      "count": 9,
+      "summary": "중국 군이 '사상 최초'로 신형 우주 무기 시험을 실시했습니다.",
+      "latest": "2026-12-05 20:24",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
       "themes": []
     },
     {
@@ -88,7 +89,7 @@
       "summary": "Motional 로보택시, 이제 라스베이거스에서 Uber를 통해 완전 자율주행 서비스 제공",
       "latest": "2026-12-05 13:45",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
       "themes": [
         "주요 기업"
       ]
@@ -97,14 +98,13 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 17,
-      "summary": "v3.65.0",
-      "latest": "2026-12-05 04:19",
+      "count": 15,
+      "summary": "OpenAI와 Anthropic의 공동 성명 인용",
+      "latest": "2026-12-05 18:13",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T17:42:11.212Z",
+      "lastRefreshed": "2026-12-05T20:39:13.080Z",
       "themes": [
-        "주요 기업",
-        "기회"
+        "주요 기업"
       ]
     }
   ],
@@ -329,24 +329,6 @@
         "layerLabel": "전문가·기술 분석"
       },
       {
-        "title": "C64 3D first person game written in assembly by an LLM",
-        "url": "https://github.com/needlestack/lest-c64",
-        "source": "Hacker News",
-        "date": "2026-12-04 19:33",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
-        "type": "뉴스·분석",
-        "themes": [
-          "미술·디자인"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
         "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
         "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
         "source": "The Robot Report",
@@ -459,6 +441,126 @@
     ],
     "analysis": [
       {
+        "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
+        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+        "source": "Ars Technica",
+        "date": "2026-12-05 20:24",
+        "categoryId": "space",
+        "confidence": "C",
+        "stream": "news",
+        "category": "우주·통신",
+        "titleKo": "중국 군이 '사상 최초'로 신형 우주 무기 시험을 실시했습니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "source": "TechCrunch",
+        "date": "2026-12-05 20:22",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "OpenAI와 Anthropic, 새로 발견된 암호화 취약점이 '즉각적인 위협은 아니다'라고 밝힘",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge",
+        "date": "2026-12-05 19:52",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "OpenAI와 Anthropic, 인터넷 암호화 기술의 '취약점' 발견",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "source": "TechCrunch",
+        "date": "2026-12-05 18:51",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "YouTube, '완전 AI' 트랙의 구독료 지급 중단 발표",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Quoting Joint statement from OpenAI and Anthropic",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+        "source": "Simon Willison",
+        "date": "2026-12-05 18:13",
+        "categoryId": "software",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "소프트웨어·개발",
+        "titleKo": "OpenAI와 Anthropic의 공동 성명 인용",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "source": "The Hacker News",
+        "date": "2026-12-05 18:12",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "OpenAI와 Anthropic, AI 모델 테스트 중 발견된 인터넷 암호화 취약점 확인",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+        "source": "The Hacker News",
+        "date": "2026-12-05 17:28",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "FBI, 해커들이 자율 인공지능을 사용하여 정부 및 핵심 인프라를 공격하고 있다고 경고",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "Pebble’s $75 ring puts AI agents at your fingertips",
         "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
         "source": "TechCrunch",
@@ -537,127 +639,43 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
-        "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-        "source": "Ars Technica",
-        "date": "2026-12-05 12:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "TikTok, 가짜 청소년 계정에 룩스맥싱(looksmaxxing), 자해 동영상 게시",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "The State of Cybersecurity in the Age of AI",
-        "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-        "source": "The Hacker News",
-        "date": "2026-12-05 11:16",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "AI 시대의 사이버 보안 현황",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-        "source": "The Hacker News",
-        "date": "2026-12-05 11:04",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "해커들이 활발한 사이버 공격에서 10가지 Veeam 및 OpenEMR 취약점을 악용",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "source": "The Verge",
-        "date": "2026-12-05 06:21",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Chamberlain은 귀하의 데이터에 대한 영구적인 라이선스를 부여받으며, 이를 AI 학습에 사용할 수 있습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "source": "TechCrunch",
-        "date": "2026-12-05 01:29",
-        "categoryId": "chips",
-        "confidence": "C",
-        "stream": "news",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "새로운 SEC 신고서에서 엔비디아는 황 CEO에 대한 조사가 계속되는 가운데 자사 경영진을 비난했습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "source": "TechCrunch",
-        "date": "2026-12-05 00:14",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "OpenAI의 연간 매출액은 500억 달러에 달하는 것으로 알려져 있습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
-        "url": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
-        "source": "CleanTechnica",
-        "date": "2026-12-05 00:02",
-        "categoryId": "energy",
-        "confidence": "C",
-        "stream": "news",
-        "category": "에너지·기후기술",
-        "titleKo": "덴드라이트 형성 현장 포착: 배터리에 대한 새로운 통찰력을 제공하는 EPR-on-a-Chip",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Hacker News",
+        "date": "2026-12-05 17:22",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "암호화 기술의 최근 발전과 관련한 Anthropic과 OpenAI의 공동 성명",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "source": "Hacker News",
+        "date": "2026-12-05 15:38",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Mistral Vibe: 방대한 코드베이스를 위한 코딩 에이전트",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Claude refuses to share information on Dario Amodei's wife",
         "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
@@ -727,46 +745,148 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-        "source": "Hacker News",
-        "date": "2026-12-04 22:01",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "OpenAI의 행렬 곱셈 논문은 컴퓨터 과학에서 더 어려운 문제를 해결했습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "C64 3D first person game written in assembly by an LLM",
-        "url": "https://github.com/needlestack/lest-c64",
-        "source": "Hacker News",
-        "date": "2026-12-04 19:33",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
-        "type": "뉴스·분석",
-        "themes": [
-          "미술·디자인"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "date": "2026-12-05 20:24",
+      "categoryId": "space",
+      "confidence": "C",
+      "stream": "news",
+      "category": "우주·통신",
+      "titleKo": "중국 군이 '사상 최초'로 신형 우주 무기 시험을 실시했습니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "date": "2026-12-05 20:22",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "OpenAI와 Anthropic, 새로 발견된 암호화 취약점이 '즉각적인 위협은 아니다'라고 밝힘",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "date": "2026-12-05 19:52",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "OpenAI와 Anthropic, 인터넷 암호화 기술의 '취약점' 발견",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "date": "2026-12-05 18:51",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "YouTube, '완전 AI' 트랙의 구독료 지급 중단 발표",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "date": "2026-12-05 18:13",
+      "categoryId": "software",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "소프트웨어·개발",
+      "titleKo": "OpenAI와 Anthropic의 공동 성명 인용",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05 18:12",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "OpenAI와 Anthropic, AI 모델 테스트 중 발견된 인터넷 암호화 취약점 확인",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05 17:28",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "FBI, 해커들이 자율 인공지능을 사용하여 정부 및 핵심 인프라를 공격하고 있다고 경고",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "date": "2026-12-05 17:22",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "암호화 기술의 최근 발전과 관련한 Anthropic과 OpenAI의 공동 성명",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
@@ -798,6 +918,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "date": "2026-12-05 15:38",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Mistral Vibe: 방대한 코드베이스를 위한 코딩 에이전트",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -857,6 +993,22 @@
       "stream": "news",
       "category": "에너지·기후기술",
       "titleKo": "Motional 로보택시, 이제 라스베이거스에서 Uber를 통해 완전 자율주행 서비스 제공",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "source": "Ars Technica",
+      "date": "2026-12-05 12:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "TikTok이 10대들의 불안감을 알고리즘의 토끼굴로 바꾸는 방법",
       "type": "뉴스·분석",
       "themes": [],
       "official": false,
@@ -1236,24 +1388,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "source": "Hacker News",
-      "date": "2026-12-04 22:01",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "OpenAI의 행렬 곱셈 논문은 컴퓨터 과학에서 더 어려운 문제를 해결했습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "Amazon Ergo 1.0 is now available in Token Pass",
       "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
       "source": "Vercel Changelog",
@@ -1283,24 +1417,6 @@
       "titleKo": "XPENG, Turing AI Co-Driving 및 VLA 적응형 감속으로 운전자 효율성 향상",
       "type": "뉴스·분석",
       "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "date": "2026-12-04 21:02",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "OpenAI가 독립 평가자들의 활동을 제한하고 있다고 Apollo Research 임원이 밝혔습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1370,24 +1486,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "Hacker News",
-      "date": "2026-12-04 19:33",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "LLM이 어셈블리어로 작성한 C64 3D 1인칭 게임",
-      "type": "뉴스·분석",
-      "themes": [
-        "미술·디자인"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
       "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
       "source": "The Robot Report",
@@ -1400,24 +1498,6 @@
       "type": "뉴스·분석",
       "themes": [
         "미술·디자인"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch",
-      "date": "2026-12-04 18:52",
-      "categoryId": "chips",
-      "confidence": "C",
-      "stream": "news",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "젠슨 황의 증언으로 엔비디아의 사태가 훨씬 더 커졌습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
       ],
       "official": false,
       "sourceLayer": "analysis",
@@ -1501,22 +1581,6 @@
       "themes": [
         "주요 기업"
       ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "Ars Technica",
-      "date": "2026-12-04 17:37",
-      "categoryId": "robotics",
-      "confidence": "C",
-      "stream": "news",
-      "category": "로봇·모빌리티",
-      "titleKo": "로봇 개와 드론이 DARPA의 재난 분류 경연 대회에서 우승하다",
-      "type": "뉴스·분석",
-      "themes": [],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1948,22 +2012,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
-      "source": "The Verge",
-      "date": "2026-12-04 02:28",
-      "categoryId": "software",
-      "confidence": "C",
-      "stream": "news",
-      "category": "소프트웨어·개발",
-      "titleKo": "밸브의 인디 쇼케이스 취소로 일부 개발자들이 혼란에 빠졌습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Jensen Huang testimony shows national security commitment, Nvidia says - CNBC",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5",
       "source": "CNBC",
@@ -2028,84 +2076,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face Blog",
-      "date": "2026-12-04 00:00",
-      "categoryId": "ai",
-      "confidence": "A",
-      "stream": "release",
-      "category": "인공지능",
-      "titleKo": "Qwen 4를 만나보세요: 기기 내 최첨단 인텔리전스",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
-      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
-      "source": "Vercel Changelog",
-      "date": "2026-12-04 00:00",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Tinsel Alpha is now available in stealth for free on AI Gateway",
-      "type": "출시·업데이트",
-      "themes": [
-        "기회"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Vercel Sandbox now supports Arm®",
-      "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
-      "source": "Vercel Changelog",
-      "date": "2026-12-04 00:00",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Vercel Sandbox now supports Arm®",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source": "NVIDIA Blog",
-      "date": "2026-12-03 23:53",
-      "categoryId": "chips",
-      "confidence": "A",
-      "stream": "release",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "NVIDIA의 길라드 샤이너: 네트워크가 서버 랙을 '하나의 컴퓨터'로 연결합니다",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
-    "officialSources": 9,
-    "checkedAt": "2026. 12. 6. 오전 2:42",
-    "mode": "하루 2회 전체 수집"
+    "officialSources": 8,
+    "checkedAt": "2026. 12. 6. 오전 5:39",
+    "mode": "매시간 공식 레이더"
   }
 }
