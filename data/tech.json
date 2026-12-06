@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 6. 오전 5:39",
-  "updateMode": "공식 채널 매시간 점검",
-  "headline": "APOD: 2026년 12월 5일 – 메신저의 첫날",
+  "updatedAt": "2026. 12. 6. 오전 11:07",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "headline": "v16.6.0-canary.5",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 41,
+    "recentCount": 27,
     "sourceCount": 24,
-    "officialCount": 24,
+    "officialCount": 25,
     "opportunityCount": 1
   },
   "summary": [
-    "새 출시: APOD: 2026년 12월 5일 – 메신저의 첫날",
+    "새 출시: v16.6.0-canary.5",
     "창작 기술: TikTok, 가짜 청소년 계정에 룩스맥싱(looksmaxxing), 자해 동영상 게시",
     "행사·무료: Salesforce, 12월 8일 AI 에이전트 등록 출시 계획 - TechRepublic",
     "인물 발언: 케빈 크레이머 상원의원, 엔비디아 CEO 젠슨 황이 중국과 '너무 친밀하다'고 말해 - CNBC"
@@ -21,11 +21,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 33,
+      "count": 32,
       "summary": "OpenAI와 Anthropic, 새로 발견된 암호화 취약점이 '즉각적인 위협은 아니다'라고 밝힘",
       "latest": "2026-12-05 20:22",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -39,7 +39,7 @@
       "summary": "새로운 SEC 신고서에서 엔비디아는 황 CEO에 대한 조사가 계속되는 가운데 자사 경영진을 비난했습니다.",
       "latest": "2026-12-05 01:29",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "모바일 로봇에 적합한 인식 기술을 선택하는 방법",
       "latest": "2026-12-05 16:01",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": [
         "미술·디자인"
       ]
@@ -65,7 +65,7 @@
       "summary": "OpenAI와 Anthropic, AI 모델 테스트 중 발견된 인터넷 암호화 취약점 확인",
       "latest": "2026-12-05 18:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": [
         "주요 기업"
       ]
@@ -74,22 +74,22 @@
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
-      "count": 9,
-      "summary": "중국 군이 '사상 최초'로 신형 우주 무기 시험을 실시했습니다.",
-      "latest": "2026-12-05 20:24",
+      "count": 10,
+      "summary": "브루클린 아트 스페이스, 팔란티어 연말 파티 개최 후 반발에 직면",
+      "latest": "2026-12-05 22:49",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": []
     },
     {
       "id": "energy",
       "code": "ENERGY",
       "label": "에너지·기후기술",
-      "count": 6,
+      "count": 4,
       "summary": "Motional 로보택시, 이제 라스베이거스에서 Uber를 통해 완전 자율주행 서비스 제공",
       "latest": "2026-12-05 13:45",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": [
         "주요 기업"
       ]
@@ -98,11 +98,11 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 15,
-      "summary": "OpenAI와 Anthropic의 공동 성명 인용",
-      "latest": "2026-12-05 18:13",
+      "count": 17,
+      "summary": "Datasette Agent - SQLite에서 데이터를 분석하기 위한 AI 어시스턴트(Datasette Advent Day 4)",
+      "latest": "2026-12-05 23:57",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-05T20:39:13.080Z",
+      "lastRefreshed": "2026-12-06T02:07:13.170Z",
       "themes": [
         "주요 기업"
       ]
@@ -110,6 +110,22 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "v16.6.0-canary.5",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
+        "source": "GitHub · Next.js",
+        "date": "2026-12-05 23:42",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v16.6.0-canary.5",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
         "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
@@ -291,22 +307,6 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Vercel Drives now supports named snapshots",
-        "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
-        "source": "Vercel Changelog",
-        "date": "2026-12-04 20:00",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "Vercel Drives가 이제 명명된 스냅샷을 지원합니다.",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
@@ -341,24 +341,6 @@
         "type": "뉴스·분석",
         "themes": [
           "미술·디자인"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-        "source": "The Verge",
-        "date": "2026-12-04 13:20",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "이제 AI 동영상은 현실을 재구성할 수 있어 무엇이 진짜인지 구분하기가 그 어느 때보다 어려워졌습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
         ],
         "official": false,
         "sourceLayer": "analysis",
@@ -440,6 +422,54 @@
       }
     ],
     "analysis": [
+      {
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "source": "Simon Willison",
+        "date": "2026-12-05 23:57",
+        "categoryId": "software",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "소프트웨어·개발",
+        "titleKo": "Datasette Agent - SQLite에서 데이터를 분석하기 위한 AI 어시스턴트(Datasette Advent Day 4)",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "source": "The Verge",
+        "date": "2026-12-05 22:49",
+        "categoryId": "space",
+        "confidence": "C",
+        "stream": "news",
+        "category": "우주·통신",
+        "titleKo": "브루클린 아트 스페이스, 팔란티어 연말 파티 개최 후 반발에 직면",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "US official: China tested a new kind of space weapon nobody else has",
+        "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+        "source": "Ars Technica",
+        "date": "2026-12-05 20:24",
+        "categoryId": "space",
+        "confidence": "C",
+        "stream": "news",
+        "category": "우주·통신",
+        "titleKo": "미국 정부 관계자: 중국이 다른 어떤 나라도 보유하지 않은 새로운 유형의 우주 무기를 시험했다",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
         "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -591,54 +621,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-        "source": "The Verge",
-        "date": "2026-12-05 14:09",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "Odyssey CEO 올리버 카메론이 알려주는 로봇 훈련 방법",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "The Ups and Downs of Robot Sounds",
-        "url": "https://spectrum.ieee.org/robot-sounds",
-        "source": "IEEE Spectrum",
-        "date": "2026-12-05 14:00",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "로봇 소리의 고저",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
-        "url": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
-        "source": "CleanTechnica",
-        "date": "2026-12-05 13:45",
-        "categoryId": "energy",
-        "confidence": "C",
-        "stream": "news",
-        "category": "에너지·기후기술",
-        "titleKo": "Motional 로보택시, 이제 라스베이거스에서 Uber를 통해 완전 자율주행 서비스 제공",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
@@ -749,6 +731,70 @@
     ]
   },
   "news": [
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "date": "2026-12-05 23:57",
+      "categoryId": "software",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "소프트웨어·개발",
+      "titleKo": "Datasette Agent - SQLite에서 데이터를 분석하기 위한 AI 어시스턴트(Datasette Advent Day 4)",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "v16.6.0-canary.5",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
+      "source": "GitHub · Next.js",
+      "date": "2026-12-05 23:42",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v16.6.0-canary.5",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "date": "2026-12-05 22:49",
+      "categoryId": "space",
+      "confidence": "C",
+      "stream": "news",
+      "category": "우주·통신",
+      "titleKo": "브루클린 아트 스페이스, 팔란티어 연말 파티 개최 후 반발에 직면",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "date": "2026-12-05 20:24",
+      "categoryId": "space",
+      "confidence": "C",
+      "stream": "news",
+      "category": "우주·통신",
+      "titleKo": "미국 정부 관계자: 중국이 다른 어떤 나라도 보유하지 않은 새로운 유형의 우주 무기를 시험했다",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
       "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -1504,22 +1550,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "The European Space Agency is seeking its own human spaceflight program",
-      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-      "source": "Ars Technica",
-      "date": "2026-12-04 18:27",
-      "categoryId": "space",
-      "confidence": "C",
-      "stream": "news",
-      "category": "우주·통신",
-      "titleKo": "유럽우주국(ESA)이 자체 유인 우주 비행 프로그램을 추진하고 있습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Repository code coverage view is now in public preview",
       "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
       "source": "GitHub Changelog",
@@ -1750,24 +1780,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "date": "2026-12-04 13:20",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "이제 AI 동영상은 현실을 재구성할 수 있어 무엇이 진짜인지 구분하기가 그 어느 때보다 어려워졌습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "영상"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     },
     {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -2044,46 +2056,14 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Behind-the-Meter Energy Storage INSIDE Residential Multifamily Buildings — A Year of Success",
-      "url": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/",
-      "source": "CleanTechnica",
-      "date": "2026-12-04 01:19",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "주거용 다세대 건물 내부의 계량기 후단 에너지 저장 장치 — 성공적인 한 해",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges",
-      "url": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
-      "source": "CleanTechnica",
-      "date": "2026-12-04 00:42",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "태양광 EBOS에서 신속하게 배포 가능한 전력까지: Voltage Energy가 진화하는 인프라 과제를 해결합니다",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 38,
-    "total": 41,
+    "successful": 43,
+    "total": 47,
     "configuredTotal": 37,
     "officialSources": 8,
-    "checkedAt": "2026. 12. 6. 오전 5:39",
-    "mode": "매시간 공식 레이더"
+    "checkedAt": "2026. 12. 6. 오전 11:07",
+    "mode": "하루 2회 전체 수집"
   }
 }
