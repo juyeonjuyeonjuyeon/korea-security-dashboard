@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 7. 오전 11:18",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 7. 오전 11:38",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v16.6.0-canary.6",
   "metrics": {
     "articleCount": 80,
@@ -21,11 +21,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 31,
+      "count": 30,
       "summary": "이제 Claude는 Anthropic에 버그 보고서를 작성하기 위해 사용자의 토큰을 소모합니다.",
       "latest": "2026-12-06 22:53",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": [
         "주요 기업",
         "영상",
@@ -40,7 +40,7 @@
       "summary": "토드 블랑슈 검찰총장은 엔비디아가 어떠한 범죄도 저지르지 않았다고 생각합니다.",
       "latest": "2026-12-06 20:29",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": [
         "주요 기업"
       ]
@@ -53,7 +53,7 @@
       "summary": "모바일 로봇에 적합한 인식 기술을 선택하는 방법",
       "latest": "2026-12-05 16:01",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": [
         "미술·디자인"
       ]
@@ -66,7 +66,7 @@
       "summary": "OpenAI와 Anthropic, AI 모델 테스트 중 발견된 인터넷 암호화 취약점 확인",
       "latest": "2026-12-05 18:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": [
         "주요 기업"
       ]
@@ -79,7 +79,7 @@
       "summary": "APOD: 2026년 12월 6일: 파커: 태양풍의 소리",
       "latest": "2026-12-06 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": []
     },
     {
@@ -90,7 +90,7 @@
       "summary": "테슬라-스페이스X 합병이 곧 이뤄질 가능성",
       "latest": "2026-12-06 22:39",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": [
         "주요 기업"
       ]
@@ -99,11 +99,11 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 19,
+      "count": 20,
       "summary": "v16.6.0-canary.6",
       "latest": "2026-12-06 23:43",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-07T02:18:38.045Z",
+      "lastRefreshed": "2026-12-07T02:38:49.876Z",
       "themes": [
         "주요 기업"
       ]
@@ -126,6 +126,22 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "url": "https://github.com/matu6968/open-mt7601u-fw",
+        "source": "Hacker News",
+        "date": "2026-12-06 21:33",
+        "categoryId": "software",
+        "confidence": "D",
+        "stream": "community",
+        "category": "소프트웨어·개발",
+        "titleKo": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
       },
       {
         "title": "Making open-source models reliable research assistants for mathematicians",
@@ -286,22 +302,6 @@
         "category": "소프트웨어·개발",
         "titleKo": "이제 청구 담당자 이메일 인증을 이용하실 수 있습니다.",
         "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
-        "source": "GitHub Changelog",
-        "date": "2026-12-04 22:59",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "새로운 GitHub 앱 및 OAuth 앱에는 만료되는 사용자 토큰이 필요합니다.",
-        "type": "오픈소스",
         "themes": [],
         "official": true,
         "sourceLayer": "official",
@@ -664,6 +664,22 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
+        "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "url": "https://github.com/matu6968/open-mt7601u-fw",
+        "source": "Hacker News",
+        "date": "2026-12-06 21:33",
+        "categoryId": "software",
+        "confidence": "D",
+        "stream": "community",
+        "category": "소프트웨어·개발",
+        "titleKo": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "StudyBolt – Every AI study tool combined into one platform",
         "url": "https://studybolt.ai/",
         "source": "Hacker News",
@@ -724,22 +740,6 @@
         "category": "인공지능",
         "titleKo": "수학자들을 위한 신뢰할 수 있는 연구 보조 도구로서의 오픈 소스 모델 개발",
         "type": "오픈소스",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-        "source": "Hacker News",
-        "date": "2026-12-06 16:04",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Tencent, 오픈 웨이트 모델과 트레이스로 65개의 미해결 수학 문제를 해결하다",
-        "type": "뉴스·분석",
         "themes": [],
         "official": false,
         "sourceLayer": "community",
@@ -831,6 +831,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "source": "Hacker News",
+      "date": "2026-12-06 21:33",
+      "categoryId": "software",
+      "confidence": "D",
+      "stream": "community",
+      "category": "소프트웨어·개발",
+      "titleKo": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
+      "type": "오픈소스",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
@@ -1015,22 +1031,6 @@
       "category": "인공지능",
       "titleKo": "수학자들을 위한 신뢰할 수 있는 연구 보조 도구로서의 오픈 소스 모델 개발",
       "type": "오픈소스",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "source": "Hacker News",
-      "date": "2026-12-06 16:04",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Tencent, 오픈 웨이트 모델과 트레이스로 65개의 미해결 수학 문제를 해결하다",
-      "type": "뉴스·분석",
       "themes": [],
       "official": false,
       "sourceLayer": "community",
@@ -2076,11 +2076,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 44,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 8,
-    "checkedAt": "2026. 12. 7. 오전 11:18",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 7. 오전 11:38",
+    "mode": "매시간 공식 레이더"
   }
 }
