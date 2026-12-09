@@ -1,32 +1,32 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 9. 오전 10:55",
-  "updateMode": "공식 채널 매시간 점검",
-  "headline": "v16.6.0-canary.10",
+  "updatedAt": "2026. 12. 9. 오후 2:21",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "headline": "CRDO-AC 아키텍처를 사용하여 언어 모델 결정을 출시, 수정 또는 상신할 시기 파악하기",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 56,
-    "sourceCount": 26,
-    "officialCount": 32,
+    "recentCount": 64,
+    "sourceCount": 25,
+    "officialCount": 28,
     "opportunityCount": 0
   },
   "summary": [
-    "새 출시: v16.6.0-canary.10",
-    "창작 기술: 두 가지 프로덕션 디자인의 이야기: 라마야나(Ramayana)와 웨일폴(Whalefall)"
+    "새 출시: CRDO-AC 아키텍처를 사용하여 언어 모델 결정을 출시, 수정 또는 상신할 시기 파악하기",
+    "창작 기술: 제약된 상호작용 하에서의 에이전트 주도 RTL 최적화: 후보 평가 및 물리적 설계 결과에 대한 증거 기반 연구"
   ],
   "categories": [
     {
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 27,
-      "summary": "Microsoft: AI 에이전트가 인간을 회피하고, 자신들만의 언어를 발명했으며, 위험을 제한하기 위한 법률을 요구함",
-      "latest": "2026-12-08 23:06",
+      "count": 33,
+      "summary": "제약된 상호작용 하에서의 에이전트 주도 RTL 최적화: 후보 평가 및 물리적 설계 결과에 대한 증거 기반 연구",
+      "latest": "2026-12-09 05:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
       "themes": [
-        "주요 기업",
         "미술·디자인",
+        "주요 기업",
         "영상"
       ]
     },
@@ -38,7 +38,7 @@
       "summary": "미 법무부, 메가스피드를 엔비디아 칩 밀수 혐의와 연관 지어",
       "latest": "2026-12-08 20:23",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
       "themes": [
         "주요 기업"
       ]
@@ -47,14 +47,13 @@
       "id": "robotics",
       "code": "ROBOT",
       "label": "로봇·모빌리티",
-      "count": 7,
+      "count": 6,
       "summary": "로봇 스타트업 Mecka, 지난 라운드 2개월 만에 12억 6천만 달러를 조달하여 기업 가치 14억 달러 달성",
       "latest": "2026-12-08 22:54",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
       "themes": [
-        "주요 기업",
-        "영상"
+        "주요 기업"
       ]
     },
     {
@@ -62,21 +61,23 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 6,
-      "summary": "531개의 웹사이트가 AI 코딩 에이전트를 속여 전체 Git 저장소를 넘겨받으려 시도",
-      "latest": "2026-12-08 16:41",
+      "summary": "Anthropic, 널리 사용되는 암호화 기술에 대한 새로운 공격을 개발하는 데 Claude AI 사용 금지",
+      "latest": "2026-12-09 04:52",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
-      "themes": []
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
+      "themes": [
+        "주요 기업"
+      ]
     },
     {
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
       "count": 9,
-      "summary": "일론 머스크의 테슬라-스페이스X 메가 합병은 애초부터 성사될 수 없었습니다.",
-      "latest": "2026-12-08 23:54",
+      "summary": "퍼시비어런스 탐사선 소식: 발굽 소리가 들리면… 얼룩말을 떠올리세요",
+      "latest": "2026-12-09 02:03",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
       "themes": [
         "주요 기업"
       ]
@@ -85,11 +86,11 @@
       "id": "energy",
       "code": "ENERGY",
       "label": "에너지·기후기술",
-      "count": 5,
+      "count": 4,
       "summary": "배터리, MagSafe, 킥스탠드를 갖춘 Mophie의 Juice Pack Extreme은 만능 iPhone 케이스입니다.",
       "latest": "2026-12-08 20:31",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
       "themes": [
         "주요 기업"
       ]
@@ -98,20 +99,51 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 21,
+      "count": 17,
       "summary": "v16.6.0-canary.10",
       "latest": "2026-12-08 23:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-09T01:55:28.532Z",
+      "lastRefreshed": "2026-12-09T05:21:45.252Z",
       "themes": [
         "주요 기업",
-        "기회",
-        "미술·디자인"
+        "기회"
       ]
     }
   ],
   "radar": {
     "releases": [
+      {
+        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "url": "https://arxiv.org/abs/2612.11820",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "CRDO-AC 아키텍처를 사용하여 언어 모델 결정을 출시, 수정 또는 상신할 시기 파악하기",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+        "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+        "source": "NASA",
+        "date": "2026-12-09 02:03",
+        "categoryId": "space",
+        "confidence": "A",
+        "stream": "release",
+        "category": "우주·통신",
+        "titleKo": "퍼시비어런스 탐사선 소식: 발굽 소리가 들리면… 얼룩말을 떠올리세요",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "v16.6.0-canary.10",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
@@ -273,43 +305,27 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "url": "https://huggingface.co/blog/allenai/specter3",
-        "source": "Hugging Face Blog",
-        "date": "2026-12-08 20:06",
-        "categoryId": "ai",
-        "confidence": "A",
-        "stream": "release",
-        "category": "인공지능",
-        "titleKo": "SPECTER3: 과학적 검색 및 특허 검색을 위한 임베딩",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "New Lightfield detector, fewer Google false positives",
-        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
-        "source": "GitHub Changelog",
-        "date": "2026-12-08 19:32",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "새로운 라이트필드(Lightfield) 감지기로 인한 Google 오탐 감소",
-        "type": "출시·업데이트",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
+      {
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "url": "https://arxiv.org/abs/2612.11765",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "제약된 상호작용 하에서의 에이전트 주도 RTL 최적화: 후보 평가 및 물리적 설계 결과에 대한 증거 기반 연구",
+        "type": "뉴스·분석",
+        "themes": [
+          "미술·디자인"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "A tale of two production designs: Ramayana and Whalefall",
         "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
@@ -365,65 +381,127 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
+      }
+    ],
+    "opportunities": [],
+    "voices": [],
+    "analysis": [
       {
-        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-        "url": "https://carol-lyh.github.io/Jeveration/",
-        "source": "Hacker News",
-        "date": "2026-12-08 07:54",
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "url": "https://arxiv.org/abs/2612.11765",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
         "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
+        "confidence": "C",
+        "stream": "analysis",
         "category": "인공지능",
-        "titleKo": "Jeveration: 고정된 비전-언어 모델 –> 512px 이미지를 하나의 결정으로",
+        "titleKo": "제약된 상호작용 하에서의 에이전트 주도 RTL 최적화: 후보 평가 및 물리적 설계 결과에 대한 증거 기반 연구",
         "type": "뉴스·분석",
         "themes": [
           "미술·디자인"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "WATCH VIDEO: Can a Robot Pull a Car 38 Times Its Own Weight? Chinese Humanoid Achieves Incredible Guinness Record; Viral Clip Amazes Internet - The Sunday Guardian",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQXQzWGxxZnoxNmdOVm9aR3lXSTYzLUR3OFB2Um1ieDBtWHBqaUJVUk0tRFZUTEdjcUFDanljTE9WQzg4VXBLa1hUWlN3VDZWY2U0cjZfRUdOcV9NZ1czNGFVRnhMQWNLa2NwUUQ1MVBLTC15NVRGZDFtNi1fMm5acjdrcXppTjJPYlk2ZmJhWmRTWlJrYzR5ZlM1MGpwNjRmN0prMjN5YlJuTlJvLVQyOGNyWHlSQWVmMk5mZTBkVEctLUQ4dU15aVJFNnhDbWVEZjdyRFdrb2cxajJyRUNpOVNteWtNTnBrVXpTVVlGMFFSWmNfckdPUUk3UWoyel9LSTdUcmpiWEdLbDR0U2piV0Qyek95R2NmWFE?oc=5",
-        "source": "The Sunday Guardian",
-        "date": "2026-12-07 15:34",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "WATCH VIDEO: Can a Robot Pull a Car 38 Times Its Own Weight? Chinese Humanoid Achieves Incredible Guinness Record; Viral Clip Amazes Internet - The Sunday Guardian",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
         ],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
       },
       {
-        "title": "v5.3.1",
-        "url": "https://github.com/blender/blender/releases/tag/v5.3.1",
-        "source": "GitHub · Blender",
-        "date": "2026-12-07 15:20",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "v5.3.1",
+        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+        "url": "https://arxiv.org/abs/2612.11766",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "신뢰할 수 있는 전력선 운영 및 유지보수를 위한 그래프 기반 다중모드 에이전트",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "url": "https://arxiv.org/abs/2612.11771",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "하드웨어 모델 검사를 위한 LLM 에이전트에서 IC3가 멈추는 지점 분해",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "url": "https://arxiv.org/abs/2612.11820",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "CRDO-AC 아키텍처를 사용하여 언어 모델 결정을 출시, 수정 또는 상신할 시기 파악하기",
         "type": "출시·업데이트",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+        "url": "https://arxiv.org/abs/2612.11826",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "에이전트형 AI의 직교적 스케일링: YPipe 풀스택 신경-기호 AI 플랫폼의 0.8B 소형 언어 모델이 안전 가드레일 측면에서 70B~671B LLM을 능가하는 이유",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+        "url": "https://arxiv.org/abs/2612.11870",
+        "source": "arXiv cs.AI",
+        "date": "2026-12-09 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "대규모 언어 모델이 UAV를 조종할 수 있을까? 능력-한계 연구",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+        "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "source": "The Hacker News",
+        "date": "2026-12-09 04:52",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "Anthropic, 널리 사용되는 암호화 기술에 대한 새로운 공격을 개발하는 데 Claude AI 사용 금지",
+        "type": "뉴스·분석",
         "themes": [
-          "미술·디자인"
+          "주요 기업"
         ],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      }
-    ],
-    "opportunities": [],
-    "voices": [],
-    "analysis": [
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
         "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -511,128 +589,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-        "source": "TechCrunch",
-        "date": "2026-12-08 20:32",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Concept, AI 에이전트에게 훌륭한 동료가 되는 방법을 가르치기 위해 1,800만 달러 조달",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
-        "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-        "source": "The Verge",
-        "date": "2026-12-08 20:31",
-        "categoryId": "energy",
-        "confidence": "C",
-        "stream": "news",
-        "category": "에너지·기후기술",
-        "titleKo": "배터리, MagSafe, 킥스탠드를 갖춘 Mophie의 Juice Pack Extreme은 만능 iPhone 케이스입니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-        "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-        "source": "The Verge",
-        "date": "2026-12-08 20:23",
-        "categoryId": "chips",
-        "confidence": "C",
-        "stream": "news",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "미 법무부, 메가스피드를 엔비디아 칩 밀수 혐의와 연관 지어",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-        "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-        "source": "TechCrunch",
-        "date": "2026-12-08 20:08",
-        "categoryId": "chips",
-        "confidence": "C",
-        "stream": "news",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "흥미로운 사실: Nvidia가 S&P 500에서 Enron의 자리를 차지했습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-        "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-        "source": "Ars Technica",
-        "date": "2026-12-08 19:53",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "아마존, 텍사스 고객에게 배달 서비스를 제공하기 위해 다시 배달 로봇을 도입",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-        "source": "TechCrunch",
-        "date": "2026-12-08 19:45",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Anthropic, 널리 사용되는 암호화 기술의 취약점 연구에 Claude 사용 금지",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-        "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-        "source": "Ars Technica",
-        "date": "2026-12-08 19:44",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "마이크로소프트 사장이 말하는 AI 모델은 인간이 이해하지 못하는 '언어'를 사용하여 대화합니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
@@ -655,6 +611,22 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "source": "Hacker News",
+        "date": "2026-12-08 17:19",
+        "categoryId": "cyber",
+        "confidence": "D",
+        "stream": "community",
+        "category": "사이버보안",
+        "titleKo": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "State of AI, 2026",
         "url": "https://openrouter.ai/state-of-ai/2026",
         "source": "Hacker News",
@@ -664,6 +636,22 @@
         "stream": "community",
         "category": "인공지능",
         "titleKo": "2026년 AI 현황",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Plasma physics progress towards fusion energy",
+        "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+        "source": "Hacker News",
+        "date": "2026-12-08 16:04",
+        "categoryId": "energy",
+        "confidence": "D",
+        "stream": "community",
+        "category": "에너지·기후기술",
+        "titleKo": "Plasma physics progress towards fusion energy",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -703,44 +691,142 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Security Update Regarding HashiCorp CI Systems",
-        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-        "source": "Hacker News",
-        "date": "2026-12-08 12:57",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "HashiCorp CI 시스템 관련 보안 업데이트",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-        "url": "https://carol-lyh.github.io/Jeveration/",
-        "source": "Hacker News",
-        "date": "2026-12-08 07:54",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Jeveration: 고정된 비전-언어 모델 –> 512px 이미지를 하나의 결정으로",
-        "type": "뉴스·분석",
-        "themes": [
-          "미술·디자인"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-09 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "제약된 상호작용 하에서의 에이전트 주도 RTL 최적화: 후보 평가 및 물리적 설계 결과에 대한 증거 기반 연구",
+      "type": "뉴스·분석",
+      "themes": [
+        "미술·디자인"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-09 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "신뢰할 수 있는 전력선 운영 및 유지보수를 위한 그래프 기반 다중모드 에이전트",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-09 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "하드웨어 모델 검사를 위한 LLM 에이전트에서 IC3가 멈추는 지점 분해",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-09 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "CRDO-AC 아키텍처를 사용하여 언어 모델 결정을 출시, 수정 또는 상신할 시기 파악하기",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-09 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "에이전트형 AI의 직교적 스케일링: YPipe 풀스택 신경-기호 AI 플랫폼의 0.8B 소형 언어 모델이 안전 가드레일 측면에서 70B~671B LLM을 능가하는 이유",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-09 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "대규모 언어 모델이 UAV를 조종할 수 있을까? 능력-한계 연구",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "date": "2026-12-09 04:52",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "Anthropic, 널리 사용되는 암호화 기술에 대한 새로운 공격을 개발하는 데 Claude AI 사용 금지",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "source": "NASA",
+      "date": "2026-12-09 02:03",
+      "categoryId": "space",
+      "confidence": "A",
+      "stream": "release",
+      "category": "우주·통신",
+      "titleKo": "퍼시비어런스 탐사선 소식: 발굽 소리가 들리면… 얼룩말을 떠올리세요",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
     {
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
       "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -972,6 +1058,24 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Microsoft President Warns AI Agents Are Using ‘Neuralese’—A Language Humans Can’t Understand - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdlVsdkJ2dGdiSEZoNFlsNzdiNGJOMTRGaXJiNWFKenhZR0tNMS1qazlFTW9vcWVxUm9hdGV3RzdRcloxdFNBaElvcWU5enY1T1VoVlUzYmlsOEpNbDl6SVk1LUNYajQzT2RvV3BHSGNQd3JGUTZTVEotUVpYMktOVzNITjY2QkRDQjRvQWN4OGswQjFYMG56LTlHbmlFR0d6eGZMV2p6NGFPb19ZQXVsNzUyZmhRaWc5UjFKdEFqaVM3bFZDdHh4djZlMEFLVW11QkVOM3ZHQzZCWm5tdnAwVDI1TjM0NmVhZm9ucklXeEtERmt1QnY3NUFEaHMyOUE?oc=5",
+      "source": "Forbes Middle East",
+      "date": "2026-12-08 20:36",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "마이크로소프트 사장, AI 에이전트가 인간이 이해할 수 없는 언어인 '뉴럴리스'를 사용하고 있다고 경고 - 포브스 미들 이스트",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
     },
     {
       "title": "Concept raises $18M to teach AI agents how to be good coworkers",
@@ -1298,22 +1402,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-      "source": "NASA",
-      "date": "2026-12-08 17:50",
-      "categoryId": "space",
-      "confidence": "A",
-      "stream": "release",
-      "category": "우주·통신",
-      "titleKo": "NASA의 퍼시버런스 탐사선이 바위가 많은 '이두비(Idubi)' 지역을 관찰하다",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "A tale of two production designs: Ramayana and Whalefall",
       "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
       "source": "Ars Technica",
@@ -1349,6 +1437,40 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Microsoft Calls for Government Safety Tests Before Top AI Models Launch - TechRepublic",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUtaZ0dBWTVjWjhqWDZxR1JOVDgySEtXRFBLSmRYR3kzNnFBMUs2SEhTR1E0dFZBM1JTbGxpZ1lEb2FadE91ZzB1Vld0czUxakRHMURXY0QtTVN0aTRqYnlfUmI0bDMyS09uNHFNMzZZejRWbVNvNzhqV2lNSmVwRFpZWDhSOVRU?oc=5",
+      "source": "TechRepublic",
+      "date": "2026-12-08 17:25",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Microsoft, 주요 AI 모델 출시 전 정부 안전성 테스트 요구 - TechRepublic",
+      "type": "출시·업데이트",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "source": "Hacker News",
+      "date": "2026-12-08 17:19",
+      "categoryId": "cyber",
+      "confidence": "D",
+      "stream": "community",
+      "category": "사이버보안",
+      "titleKo": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -1484,6 +1606,22 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "source": "Hacker News",
+      "date": "2026-12-08 16:04",
+      "categoryId": "energy",
+      "confidence": "D",
+      "stream": "community",
+      "category": "에너지·기후기술",
+      "titleKo": "Plasma physics progress towards fusion energy",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "Energy Systems for the Future",
       "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
       "source": "MIT Technology Review",
@@ -1534,6 +1672,24 @@
       "layerLabel": "커뮤니티 신호"
     },
     {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence) - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUZlb2hUeXlISHBTS094VFhkSW1KQUItYTltbXJUOEVRZG14Zzl6X0pXQVM2TWdFMjR6YlA4S0xjWjNTaVA3d2g2di1EQUIyVVZ0SlliR25FZGZlNXpSQlN2RGJORWE0WWpUcHpJMWszMFVkX2NrQ0V4RXh1cWY5WUgwQWlyN2pGcjJaX0JSYmlRZ0h4R092Q0U4Y0g?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-08 14:22",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’ | AI (artificial intelligence) - The Guardian",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
       "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
       "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
       "source": "The Hacker News",
@@ -1564,22 +1720,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "source": "Hacker News",
-      "date": "2026-12-08 12:57",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "HashiCorp CI 시스템 관련 보안 업데이트",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
@@ -1630,24 +1770,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "source": "Hacker News",
-      "date": "2026-12-08 07:54",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Jeveration: 고정된 비전-언어 모델 –> 512px 이미지를 하나의 결정으로",
-      "type": "뉴스·분석",
-      "themes": [
-        "미술·디자인"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Elon Musk Has Approval to Launch 1 Million Satellites. An Astronomer Explains How This Would Impact The Sky.",
@@ -1920,180 +2042,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "source": "The Hacker News",
-      "date": "2026-12-07 17:50",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v16.6.0-canary.8",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
-      "source": "GitHub · Next.js",
-      "date": "2026-12-07 17:24",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v16.6.0-canary.8",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Release v5.27.0",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
-      "source": "GitHub · Transformers",
-      "date": "2026-12-07 17:05",
-      "categoryId": "ai",
-      "confidence": "A",
-      "stream": "release",
-      "category": "인공지능",
-      "titleKo": "Release v5.27.0",
-      "type": "오픈소스",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "source": "The Hacker News",
-      "date": "2026-12-07 16:12",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v16.6.0-canary.7",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
-      "source": "GitHub · Next.js",
-      "date": "2026-12-07 16:04",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v16.6.0-canary.7",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "WATCH VIDEO: Can a Robot Pull a Car 38 Times Its Own Weight? Chinese Humanoid Achieves Incredible Guinness Record; Viral Clip Amazes Internet - The Sunday Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQXQzWGxxZnoxNmdOVm9aR3lXSTYzLUR3OFB2Um1ieDBtWHBqaUJVUk0tRFZUTEdjcUFDanljTE9WQzg4VXBLa1hUWlN3VDZWY2U0cjZfRUdOcV9NZ1czNGFVRnhMQWNLa2NwUUQ1MVBLTC15NVRGZDFtNi1fMm5acjdrcXppTjJPYlk2ZmJhWmRTWlJrYzR5ZlM1MGpwNjRmN0prMjN5YlJuTlJvLVQyOGNyWHlSQWVmMk5mZTBkVEctLUQ4dU15aVJFNnhDbWVEZjdyRFdrb2cxajJyRUNpOVNteWtNTnBrVXpTVVlGMFFSWmNfckdPUUk3UWoyel9LSTdUcmpiWEdLbDR0U2piV0Qyek95R2NmWFE?oc=5",
-      "source": "The Sunday Guardian",
-      "date": "2026-12-07 15:34",
-      "categoryId": "robotics",
-      "confidence": "C",
-      "stream": "news",
-      "category": "로봇·모빌리티",
-      "titleKo": "WATCH VIDEO: Can a Robot Pull a Car 38 Times Its Own Weight? Chinese Humanoid Achieves Incredible Guinness Record; Viral Clip Amazes Internet - The Sunday Guardian",
-      "type": "뉴스·분석",
-      "themes": [
-        "영상"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "AI Is Upending Mathematics And Physics. Should We Be Concerned?",
-      "url": "https://cleantechnica.com/2026/12/07/ai-is-upending-mathematics-and-physics-should-we-be-concerned/",
-      "source": "CleanTechnica",
-      "date": "2026-12-07 15:22",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "AI Is Upending Mathematics And Physics. Should We Be Concerned?",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v5.3.1",
-      "url": "https://github.com/blender/blender/releases/tag/v5.3.1",
-      "source": "GitHub · Blender",
-      "date": "2026-12-07 15:20",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v5.3.1",
-      "type": "출시·업데이트",
-      "themes": [
-        "미술·디자인"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "On-Again, Off-Again SpaceX–Tesla Merger Talks Are Off, Again",
-      "url": "https://cleantechnica.com/2026/12/07/tesla-spacex-merger-sec-filing-final-maybe/",
-      "source": "CleanTechnica",
-      "date": "2026-12-07 14:55",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "On-Again, Off-Again SpaceX–Tesla Merger Talks Are Off, Again",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid - The Register",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT01qMXNvUDBWQldOb0poUFVNdWZrazBNdjFvY1o3WjRPT0UzMjZmQ2c1dG15QjZlTWVaZXMxZTZyUE1LaGUzYk1GeHRhQ1ZmYUl1Z1U0WFZGaTNKQmF0MEdMYmhEME5NRVA0LVpUTWcwREZEd3lGNFJ0YWJfNm13bE1UWmNsQXVBck1NVnV4b0p5bmUycExWdE13eUxSWDJLZlJoSS1jOUFzXzBtRHJPWHZuR2ZIc2lub2c?oc=5",
-      "source": "The Register",
-      "date": "2026-12-07 14:45",
-      "categoryId": "software",
-      "confidence": "C",
-      "stream": "news",
-      "category": "소프트웨어·개발",
-      "titleKo": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid - The Register",
-      "type": "오픈소스",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 37,
-    "total": 41,
+    "successful": 44,
+    "total": 47,
     "configuredTotal": 37,
-    "officialSources": 12,
-    "checkedAt": "2026. 12. 9. 오전 10:55",
-    "mode": "매시간 공식 레이더"
+    "officialSources": 10,
+    "checkedAt": "2026. 12. 9. 오후 2:21",
+    "mode": "하루 2회 전체 수집"
   }
 }
