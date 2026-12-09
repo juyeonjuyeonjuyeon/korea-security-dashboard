@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026. 12. 9. 오후 2:21",
+  "updatedAt": "2026. 12. 10. 오전 8:51",
   "risk": {
-    "score": 0,
+    "score": 5,
     "level": "평상시",
     "trend7": [
       0,
@@ -11,26 +11,82 @@
       0,
       0,
       0,
-      0
+      5
     ],
-    "reason": "공식 발표 또는 독립 원정보 2개로 확인된 위험신호가 없습니다.",
-    "calculatedScore": 0,
+    "reason": "교차검증된 위험신호 1개가 점수에 반영됐습니다.",
+    "calculatedScore": 5,
     "deescalationHold": false,
     "riseLimited": false,
     "deescalationReason": "하향 보류 조건 없음"
   },
-  "dailyChange": "새 위험신호 0 · 해제 0",
+  "dailyChange": "새 위험신호 1 · 해제 0",
   "urgentChange": "현재 공식 긴급경보 없음",
   "summary": {
-    "added": 0,
+    "added": 1,
     "cleared": 0,
-    "statusChange": "동일",
+    "statusChange": "상승",
     "items": [
-      "새로운 미사일 시험 확인 없음",
+      "미사일 시험 확인",
+      "미사일 관련 보도 확인 · 교차검증 기준 적용",
       "대사관·주한미군 변화는 공식 확인 시에만 반영"
     ]
   },
-  "scoreBreakdown": [],
+  "scoreBreakdown": [
+    {
+      "id": "missile_test",
+      "label": "미사일 시험",
+      "weight": 5,
+      "verified": true,
+      "partiallyVerified": false,
+      "status": "확인됨",
+      "independentSourceCount": 2,
+      "directObservationCount": 0,
+      "partyClaimCount": 0,
+      "judgmentConfidence": "높음",
+      "detectability": "높음",
+      "informationGap": "공개 공식자료 범위 밖의 정보는 확인할 수 없습니다.",
+      "opposingEvidence": [],
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "sources": [
+        {
+          "label": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210073637MiH",
+          "grade": "B",
+          "source": "연합뉴스TV",
+          "sourceType": "주요 통신사 취재",
+          "originKey": "연합뉴스tv",
+          "publishedAt": "2026-12-09 22:36",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        },
+        {
+          "label": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+          "grade": "B",
+          "source": "Reuters",
+          "sourceType": "주요 통신사 취재",
+          "originKey": "reuters",
+          "publishedAt": "2026-12-09 19:01",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        },
+        {
+          "label": "North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul - NK News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWExYSHR3bjFjaDJwMkNMNFgzQk5qQUpDM05PS2FIWk50VVFIT09SaFA5eWZ4V3Z2N1FNc3R2dnRwWmk1ZG12N01SRVBfVTJKLURxQV9sZTRIOWJkTGdvdXZvOGZWLVlhb2Q1MU5KUHRfbnJQT041WE1tVnZ6YVdfNEJvZ01ZSGk5cEpuQ295UzluUVZWQ2o5VnE1Q0dhbjg?oc=5",
+          "grade": "C",
+          "source": "NK News",
+          "sourceType": "언론·전문보도",
+          "originKey": "nk-news",
+          "publishedAt": "2026-12-09 10:56",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        }
+      ]
+    }
+  ],
   "rumors": [
     {
       "claim": "외국 대사관 철수",
@@ -49,7 +105,7 @@
     }
   ],
   "signalStatus": {
-    "missile_test": "unknown",
+    "missile_test": "attention",
     "troop_movement": "unknown",
     "artillery_movement": "unknown",
     "ammunition_movement": "unknown",
@@ -70,33 +126,68 @@
   "officialAlert": {
     "status": "현재 공식 긴급 경보 없음",
     "level": "normal",
-    "checkedAt": "2026. 12. 9. 오후 2:21"
+    "checkedAt": "2026. 12. 10. 오전 8:51"
   },
   "signals": [
     {
       "id": "missile_test",
       "label": "미사일 시험",
       "weight": 5,
-      "verified": false,
+      "verified": true,
       "partiallyVerified": false,
-      "status": "공개자료상 미탐지",
-      "independentSourceCount": 0,
+      "status": "확인됨",
+      "independentSourceCount": 2,
       "directObservationCount": 0,
       "partyClaimCount": 0,
-      "judgmentConfidence": "중간",
+      "judgmentConfidence": "높음",
       "detectability": "높음",
       "informationGap": "공개 공식자료 범위 밖의 정보는 확인할 수 없습니다.",
-      "opposingEvidence": [
-        "공개 검색 범위에서 신규 근거가 발견되지 않음"
+      "opposingEvidence": [],
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "sources": [
+        {
+          "label": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210073637MiH",
+          "grade": "B",
+          "source": "연합뉴스TV",
+          "sourceType": "주요 통신사 취재",
+          "originKey": "연합뉴스tv",
+          "publishedAt": "2026-12-09 22:36",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        },
+        {
+          "label": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+          "grade": "B",
+          "source": "Reuters",
+          "sourceType": "주요 통신사 취재",
+          "originKey": "reuters",
+          "publishedAt": "2026-12-09 19:01",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        },
+        {
+          "label": "North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul - NK News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWExYSHR3bjFjaDJwMkNMNFgzQk5qQUpDM05PS2FIWk50VVFIT09SaFA5eWZ4V3Z2N1FNc3R2dnRwWmk1ZG12N01SRVBfVTJKLURxQV9sZTRIOWJkTGdvdXZvOGZWLVlhb2Q1MU5KUHRfbnJQT041WE1tVnZ6YVdfNEJvZ01ZSGk5cEpuQ295UzluUVZWQ2o5VnE1Q0dhbjg?oc=5",
+          "grade": "C",
+          "source": "NK News",
+          "sourceType": "언론·전문보도",
+          "originKey": "nk-news",
+          "publishedAt": "2026-12-09 10:56",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        }
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "sources": [],
-      "change": "이전 상태 유지",
-      "collectionStatus": "이전 상태 유지",
-      "lastNewInformation": "확인된 신규 정보 없음",
+      "change": "공개자료상 미탐지 → 확인됨",
+      "collectionStatus": "신규 확인",
+      "lastNewInformation": "2026-12-09 22:36",
       "lastDirectObservation": "직접 관측 부족",
-      "sourceReliability": "확인 가능한 원정보 없음",
-      "stateReason": "확인 가능한 신규 원정보가 없으며 탐지 가능성을 함께 고려함"
+      "sourceReliability": "주요 통신사 취재",
+      "stateReason": "독립 원정보 2개 또는 발령권한 기관 자료로 확인"
     },
     {
       "id": "troop_movement",
@@ -114,7 +205,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -139,7 +230,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -164,7 +255,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -189,7 +280,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -214,7 +305,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -239,7 +330,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -264,7 +355,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -289,7 +380,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -314,7 +405,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -339,7 +430,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -364,7 +455,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -389,7 +480,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -414,7 +505,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -439,7 +530,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -464,7 +555,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -489,7 +580,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -625,8 +716,8 @@
     ],
     [
       "북한 군사활동",
-      "미확인",
-      "unknown"
+      "주의",
+      "watch"
     ],
     [
       "주한미군",
@@ -636,35 +727,275 @@
   ],
   "news": [
     {
-      "title": "Latest North Korea News - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acEJNamxIRHd1SW12eXkyQUV4WTdxOG1TZ0RzR0ZkVGFneVpSOVNrSmtod2hFMHprUEtRZW53Z1RwdHNZZ1hPV2NPTDc5UGJLazB4TUdZSQ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-09 01:36",
-      "titleKo": "최신 북한 뉴스 - NK 뉴스",
+      "title": "한미, 핵협의그룹 회의…\"북한 비핵화는 변함없는 공동 목표\"",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210084955XQc",
+      "source": "연합뉴스TV",
+      "date": "2026-12-09 23:49",
+      "titleKo": "한미, 핵협의그룹 회의…\"북한 비핵화는 변함없는 공동 목표\"",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "연합뉴스tv",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "연합뉴스tv",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "한미, 핵협의그룹 회의…\"북한 비핵화가 변함없는 공동 목표\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886057&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2026-12-09 23:39",
+      "titleKo": "한미, 핵협의그룹 회의…\"북한 비핵화가 변함없는 공동 목표\"",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "sbs-뉴스",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "[속보] 한미 \"북한의 비핵화 변함 없는 공동목표 확인\"",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210082741FER",
+      "source": "연합뉴스TV",
+      "date": "2026-12-09 23:27",
+      "titleKo": "[속보] 한미 \"북한의 비핵화 변함 없는 공동목표 확인\"",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "연합뉴스tv",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "연합뉴스tv",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "[속보] 한미 \"북한 비핵화가 변함없는 공동 목표\"…핵협의그룹 공동 성명",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210082103pfB",
+      "source": "연합뉴스TV",
+      "date": "2026-12-09 23:21",
+      "titleKo": "[속보] 한미 \"북한 비핵화가 변함없는 공동 목표\"…핵협의그룹 공동 성명",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "연합뉴스tv",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "연합뉴스tv",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210073637MiH",
+      "source": "연합뉴스TV",
+      "date": "2026-12-09 22:36",
+      "titleKo": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "연합뉴스tv",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "연합뉴스tv",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-09 19:01",
+      "titleKo": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Reuters",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "reuters",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "reuters",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "Korean Peninsula Update, December 9, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZERRVHFXaGU3R0JrTTZNeU9WdjdnMmdpZ0V3aXg5SlRCbFZtR2dGak8yWFNrMUd2WXhQRVlLTWczNW5zVjhVVkNVbWJXM3czWVg1MXFTVXVnTkR3WDgxU1ZEdTRvSWs3bU5KckZ1WEhUOElwRDN4N0p1clU1MEdYakpsVW9uOUpsazV5Zkphcm1fVl9Ganc?oc=5",
+      "source": "Institute for the Study of War",
+      "date": "2026-12-09 18:47",
+      "titleKo": "Korean Peninsula Update, December 9, 2026 - Institute for the Study of War",
       "confidence": "C",
       "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
+      "originKey": "institute-for-the-study-of-war",
       "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
+      "originalSource": "institute-for-the-study-of-war",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
     {
-      "title": "Logan Rolleigh on how the Ukraine war is reshaping North Korea’s military - NK News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXNfVTA3SVNFZUNuLUNNaDk2ZkVzc3NnOEg3NjJ0N2lRY0tEWHUxSDFhTVpPVFVtYXEyYVdDY0dCQzRTY3ZCdWdIM2VYYzFEQ0E5M1pyazB3dDhvNDRjYjB6eTJXQXhxVHFHNkg1QW93S3VBLUQwYWVvcFh2ZzVsb0FmTXpwa3h1YjlSaV9EOTdHVGhFNnIzcXh5RjVwMkE2LUdoZTZXcw?oc=5",
+      "title": "Map of North Korea’s Imports and Exports | NK PRO - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZkFacmdtSmdTejdONnhBV2NrMktPNkQtTlI2TVNJSlpMT3NaX0ZaT1BxQ2pBVFo2OTR1WVdDQVBOZ2Q0UVVBODlqQWdvNVNnRzFla1EtZw?oc=5",
       "source": "NK News",
-      "date": "2026-12-09 01:19",
-      "titleKo": "우크라이나 전쟁이 북한 군을 어떻게 변화시키고 있는지에 대한 로건 롤레이의 견해 - NK 뉴스",
+      "date": "2026-12-09 18:14",
+      "titleKo": "Map of North Korea’s Imports and Exports | NK PRO - NK News",
       "confidence": "C",
       "sourceType": "언론·전문보도",
       "originKey": "nk-news",
       "claimNature": "직접 발표·관측",
       "originalSource": "nk-news",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "North Korea turns to crowdfunding for warship construction program - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWVQbS1odlBfRjdnM25WdnBfRlJ3eHliTVh3LW42T1pWMzMxWFFOdnZQaTEyalVEWVUxSFk2MHVWMDZmX3pxeGN5Smh2cnVpVlNFa2JiLXdQblVjQXBnVTh0OEU3ODRNcDI5UFZQMm5NcHhZOWwzTU9qM2FpZFMzN3NCdDI2UzJnaFo3bENKbTBzaFQ3VW1mdVJ2T0lxenVpLWFv?oc=5",
+      "source": "AP News",
+      "date": "2026-12-09 11:57",
+      "titleKo": "North Korea turns to crowdfunding for warship construction program - AP News",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "ap-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "ap-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false
+    },
+    {
+      "title": "North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul - NK News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWExYSHR3bjFjaDJwMkNMNFgzQk5qQUpDM05PS2FIWk50VVFIT09SaFA5eWZ4V3Z2N1FNc3R2dnRwWmk1ZG12N01SRVBfVTJKLURxQV9sZTRIOWJkTGdvdXZvOGZWLVlhb2Q1MU5KUHRfbnJQT041WE1tVnZ6YVdfNEJvZ01ZSGk5cEpuQ295UzluUVZWQ2o5VnE1Q0dhbjg?oc=5",
+      "source": "NK News",
+      "date": "2026-12-09 10:56",
+      "titleKo": "North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "전문·단일 확인",
+      "riskRelevant": true
+    },
+    {
+      "title": "US-North Korea talks remain possible despite gaps: Seoul’s spy chief nominee - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDdJMFptOWJHeGhlZEhnQUxNSjhFWGM5NHg4STA3SWtGU1ZpRmlDc3JSMzMxMkVzWTVWTVh1MDk0RzJzX3BVS1k1RUdMcHpXWVd3MUFNRVJ3SGtrM25BYkdCLU9RMEFkX0dBejNiLUQxQS1rVkNmamZvcW41WDRTSWk0VWhjc3JpbEhlQTF0ZEg3WHg4d29FSU5Md3VyWW9USHhBV29BN3VJQQ?oc=5",
+      "source": "NK News",
+      "date": "2026-12-09 10:41",
+      "titleKo": "US-North Korea talks remain possible despite gaps: Seoul’s spy chief nominee - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "How North Korea and China told different stories about Kim Jong Un’s state visit - NK News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHNmSm1ZNktyX3NTZXR2VXMzMG1RVFY2WmRPMlpDQlhheGpiWEF6ME5yNlF6MVVKbkZVNnc1SkJJTGNtazV2VlgxMTdWQTJXRUJ4S3V6cURIUTBNZGpkT1JpcERrWWpLS3VMTVFKNXBDbnNXOFRtSWV6RlN2cjNhTlFFZVU4T2lXSmJUVEhLeHdUSVU0SXhON0tpdnRyYm9zLVdER0tqMGJnaGhJU3pIeQ?oc=5",
+      "source": "NK News",
+      "date": "2026-12-09 09:41",
+      "titleKo": "How North Korea and China told different stories about Kim Jong Un’s state visit - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "Top Seoul security official heads to US to discuss North Korea, alliance issues - NK News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXU5QmhXd0lDX0VFZFV3YlM5TndNbnhfQmp6dnZibXFyczNSNjJhVzNPUWc3My1yNmtfTGRGVElrdDk1NXV0c2lpWHpRYVNBeFJ6d0pueE5qWFZvZ0JIaVMyMGp5ZjNfQnBxdENEWXdNWnZiNUl5Ny12ME01UXpoM2YtYTZ1dy1seEdZNGxibko5N1Fmdk9vMzZjd21TR3hmTm1wMmRNck11V002V25r?oc=5",
+      "source": "NK News",
+      "date": "2026-12-09 09:15",
+      "titleKo": "Top Seoul security official heads to US to discuss North Korea, alliance issues - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "합참 \"북, 평양 일대서 단거리 탄도미사일 수 발 동해상 발사\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2026-12-09 09:15",
+      "titleKo": "합참 \"북, 평양 일대서 단거리 탄도미사일 수 발 동해상 발사\"",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "sbs-뉴스",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "JCS: N. Korea Fires Multiple Short-Range Ballistic Missiles from Pyongyang Area - KBS WORLD Radio",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IU0xYcDJIOVFoUG10VmNKN2U0X1k2aGNJMHl0ZFhVUW83SHRkdF9YZlQ2RVF6VjBWczhReWlUX2pSY1VOS3p2VU5IZElLNFVJWDZDVGNEUGtlTlFEdWoxUzlVS1RPWDkxN3pOWUtfcWtUZDlvRWc?oc=5",
+      "source": "KBS WORLD Radio",
+      "date": "2026-12-09 08:42",
+      "titleKo": "JCS: N. Korea Fires Multiple Short-Range Ballistic Missiles from Pyongyang Area - KBS WORLD Radio",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "kbs-world-radio",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "kbs-world-radio",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "Chinese Ambassador to North Korea Hopes Sinuiju-Dandong Will Lead Local Cooperation - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pVEdfcXFkaTFSUGFXajZHLXdIU3lXbTVpNEx0WW1DYm9VQzhwc2dRbmRreXNJTkgwNkRlY3pYNnRyQ1I1azlvSjhJMGJ2TFZOaF9qQVBCd2JPal8yUVRuSy1pdmczZ2FZM2JabHl3?oc=5",
+      "source": "news.sbs.co.kr",
+      "date": "2026-12-09 07:26",
+      "titleKo": "Chinese Ambassador to North Korea Hopes Sinuiju-Dandong Will Lead Local Cooperation - news.sbs.co.kr",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "news-sbs-co-kr",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "news-sbs-co-kr",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false
+    },
+    {
+      "title": "이임 앞둔 정동영 통일장관 \"북한 안타까워…'제2의 트럼프'는 없다\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885018&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2026-12-09 06:00",
+      "titleKo": "이임 앞둔 정동영 통일장관 \"북한 안타까워…'제2의 트럼프'는 없다\"",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "sbs-뉴스",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
     {
@@ -679,57 +1010,9 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": true
-    },
-    {
-      "title": "Seoul’s foreign minister nominee voices support for UN sanctions on North Korea - NK News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUJQQ211dE8yNlVzTGk1aU91RVdkdnc2QVFwWS1wX0lyYnY3UHcyUlVSM3N2emZKVURSeXQ5MDFzemtSVFQ4bVM4SGhxZkIzOUpCTXMyQ2JUYzZlb0cxTldIcnlERUdzbTd6MjRGbEJOaTliWHJBNjQ0UEV0VTcxY1hRVUVhTnNiQ3FHUkNtaUdTa1NGRzhqay1JQkhsdWJPSk1qbWdrZEVUWGcxbHRJ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-08 09:15",
-      "titleKo": "외교부 장관 후보자, 북한에 대한 유엔 제재 지지 의사 밝혀 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "North Korea turns to smartphone donation app to crowdfund warships - NK News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHBSZm5wWFlhSzMyaDVqdmlhVEltc0pZUkhWSEYwa2k1YlpGbTRsVDBoSEhSSDFSaWp6T0M2Yk5QNVFoUk1ueE0talJtNVRxeVZUUGZ0QWFNTTdDd3ZqeUR1Q1lpbjE3NS1RYmxZT2h0LWRkaXhTRDVtX3AtUzItc0h1bHdQb3lyQzZKQWYzRXktV19ScFVqNDBydnRzd1U?oc=5",
-      "source": "NK News",
-      "date": "2026-12-08 09:10",
-      "titleKo": "북한, 전함 건조를 위한 크라우드펀딩에 스마트폰 기부 앱 활용 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "North Korea airs new episodes of popular cartoon for first time in 14 years - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHBzTDQ2RWJxbERKQ0QwTkUyMnROMDZidXQ4bzZGeGZQS3BnOU42aHFhaGpsY3VqNlBfT2hkSFVtUEw2UzdyQUJGTkZOUzQyT2xnYVZkQkZoWUFMSndrRm1UcXRuX0xRdkw4ajF2a1djNGdHRUgxVjNHTG9YbjRUbXRSelZocWJ0bHRjZ1FXLVl2ZVRmRUMzaGNOczlZZk1XdERvMEg2Tkoya1k?oc=5",
-      "source": "NK News",
-      "date": "2026-12-08 07:54",
-      "titleKo": "북한, 14년 만에 인기 만화 새 에피소드 처음으로 방영 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
     },
     {
       "title": "North Koreans told to use app to donate for warships - BBC",
@@ -743,7 +1026,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "bbc",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -759,7 +1042,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "the-guardian",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -775,8 +1058,24 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-06 07:36",
+      "titleKo": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "reuters",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "reuters",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
     {
@@ -791,7 +1090,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "bbc",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -807,7 +1106,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "financial-times",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -823,7 +1122,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -839,7 +1138,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "radio-free-asia",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -855,7 +1154,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -871,7 +1170,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -887,25 +1186,9 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
-    },
-    {
-      "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04 03:08",
-      "titleKo": "서울, 북한의 첫 핵잠수함이 최종 건조 단계에 있다고 밝혀 - 로이터 통신",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "reuters",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "reuters",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": true
     },
     {
       "title": "Defense Ministry: North Korea's Nuclear Submarine External Construction Estimated in Final Stages - news.sbs.co.kr",
@@ -919,224 +1202,32 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": true
-    },
-    {
-      "title": "North Korea's Kim says China visit advanced ties to new stage, returns home - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWGlCZjFpT1JWVFhfZUtOVkVpUTQ2ZEg1WUl0OGtDbGlkX2ZpLVFKaVhKb0lLYlNnNnQyOWw5Wmx6UzdNU2h5V20zM0JYRjFOTVU5al9HTjdQQy1TVjlRSmVVd1hITEhWNE1QQW52bWlQTU5FNldUcGtaUkU4LVRuRnlnRFJJTkJTaXVtcng1VEoxN3g4M2RSSWNiT0hadWl3QXAtamFtZ0JOU2hQck5BMEtRd1Mwd254OGc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-03 22:24",
-      "titleKo": "북한의 김정은, 중국 방문으로 양국 관계가 새로운 단계로 발전했다고 밝히며 귀국 - 로이터",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "reuters",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "reuters",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEc3RUp2RXNkUDMxQW1jbjltdzBOaUNKVXZKRENUQ2Mxd0lEVTJxN29Kc1dYb2pqZXBQclRvQ1NfSFRISThSVll1X1JpQ2JUR05uMkR2SmlLS0E5N2pqQzhxX3N3UElCOEJ2SjZTTWhZX0tXZFNKUW96TGVzOFZyQWhGUmNSaTR6N01QTmVEY2cydkZJSnltaG00VW4?oc=5",
-      "source": "AP News",
-      "date": "2026-12-03 22:21",
-      "titleKo": "김정은, 이례적인 국빈 방문을 마치며 중국의 도시 개발을 둘러보다 - AP 뉴스",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "ap-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "ap-news",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "North Korea Warms Up to China, but Broader Foreign Policy Alignment Remains Unclear",
-      "url": "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/",
-      "source": "38 North",
-      "date": "2026-12-03 21:12",
-      "titleKo": "북한, 중국과의 관계 개선 움직임 보이지만, 더 광범위한 외교 정책 조율은 여전히 불확실",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "38-north",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "38-north",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "Kim Jong Un’s cynical but skilful game - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYk1nQ1l4ZnV3NVg0RW5jQ19PbmxXNWladWNuLVZvdWQ5TWl0QjhiQWxScjBuekNGd3JQaHpFb2VTc24zM3RlcGFtY3dUcTdTZFY2U2xnTXR4ZHJpZXNTcERCNzM3dDlta0hJZF9rbnBZR1Yzc0tQR293bjZ2OExjeG1Fckc?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-03 18:23",
-      "titleKo": "김정은의 냉소적이지만 능숙한 게임 - 파이낸셜 타임스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "financial-times",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "financial-times",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "Rights Forgotten? North Korean Human Rights and the 120th Congress",
-      "url": "https://beyondparallel.csis.org/rights-forgotten-north-korean-human-rights-and-the-120th-congress/",
-      "source": "CSIS Beyond Parallel",
-      "date": "2026-12-03 17:24",
-      "titleKo": "잊힌 인권? 북한 인권과 제120대 의회",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "csis-beyond-parallel",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "csis-beyond-parallel",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "North Korea Plays Both Sides Between China and Russia: A New Equidistant Diplomacy? - SBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMSnI4S0xIUDJnV2ZlOG5IdlhVZnBnTDY3THFHdFlkeDIwdjN3U0ZwZDhhbVZ3M3VtUWZjTGlHcndDTy1MbmlHSjVPU0NTWjhidm8zYW1xUjA0LXdEb1BKMjRwTXBwamFwd0NHbk1B0gFmQVVfeXFMUDQ3TzdQeTJSazZnZ2h4RWF1SWtiSU43QjhyS04tTDB2dnBEYXBiMFN0eGlFTzR0dnhPeTRza2hucW83ODE2ek9hamgwYlE1d0VlMTlUS2dodXk5VXZZbGJDaFZKSnhn?oc=5",
-      "source": "SBS 뉴스",
-      "date": "2026-12-03 16:28",
-      "titleKo": "North Korea Plays Both Sides Between China and Russia: A New Equidistant Diplomacy? - SBS 뉴스",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "sbs-뉴스",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "sbs-뉴스",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "Bridging Friendship and Friction: The Strategic Complexities of North Korea-China Relations - 38 North",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdm0wYTY3Q2FWWEFmYlVfZFNuUHNyX3FaX2dqLUZjMlIzTlRITWFoN2ZmcVhlOHZPTXBIQkQ5VEZVSEFWVUZ6THZxN21OLTJLLUFaZ21CSEtGVHRqZURaYURyOUoxVzg5WnR5VmE4YkhCcUZOODBIaExqT0hPMkRXZHIxX3dSd3dNRGRWWjZCM0VmUmpFaFlsRUVPZTJzYkpFSzJhaWxNbkdvc3FYQXF2OWJQYndVczVFbmVOQ01haGI?oc=5",
-      "source": "38 North",
-      "date": "2026-12-03 16:06",
-      "titleKo": "우정과 갈등의 다리 놓기: 북한-중국 관계의 전략적 복잡성 - 38 North",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "38-north",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "38-north",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "North Korea's Kim Jong-un and Wife Taste Dairy Products During Inspection of Tianjin Dairy Company - news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xeEZ0a09GMDdpRDgxV1ViY0FQa0xhamcwVkRXSk1HckYtOFZpZzdkV3R6a0l4MUhjWFZQb0toLWVoWExFa29scTBaMEsxc1M3ZXJWVG9jdHQzOG1oSFJ6bDQtUWQyaEVFbFNZSzl3?oc=5",
-      "source": "news.sbs.co.kr",
-      "date": "2026-12-03 09:34",
-      "titleKo": "북한 김정은 국무위원장 부부, 천진낙농회사 시찰 중 유제품 시식 - news.sbs.co.kr",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "news-sbs-co-kr",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "news-sbs-co-kr",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "Why China Welcomed Kim Jong Un: Xi's Strategy Explained - Brandsynario",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NcmJ5eEhZU3BmUzNES01SWHc5TEUzRnJQbE03VEI1N1RYTjBSWVJVaWtvMFhERlA4Y3Roc1BCNDNIeTJrRy1xZjNFTDhacUk2U2c5UUJkYzZXTlJCSkwzNWJZMmpfQ2ozbEZHTHFBR3RpUQ?oc=5",
-      "source": "Brandsynario",
-      "date": "2026-12-03 09:16",
-      "titleKo": "중국이 김정은을 환영한 이유: 시진핑의 전략 설명 - Brandsynario",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "brandsynario",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "brandsynario",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "Xi Jinping Showcases Blood Alliance with North Korea, Offering Supreme Treatment to Kim Jong-un on State Visit - news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsbUpwZ3BlSFhwVmt1Vk05dkNkcFNPZE1DeDl4VE1SY0YwbXVUTEdxZENJZ3gySEx6QThfaTdpbzdVanBIaWlpRUVRUlllYUZRNFJ5elk3TmlkcEFIdTgzQ1J6RjJLR2FMNWxpZ293?oc=5",
-      "source": "news.sbs.co.kr",
-      "date": "2026-12-03 07:58",
-      "titleKo": "시진핑 주석, 김정은 국무위원장 국빈 방문에 최고 예우 제공하며 북한과의 혈맹 과시 - news.sbs.co.kr",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "news-sbs-co-kr",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "news-sbs-co-kr",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "What to know about North Korean leader Kim’s summit with Chinese President Xi - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0p5MnJ5MXZNTUdTU0N2ckZjOXlUY0RVWUtKejlQZEtOTS1feHFSdlJSZTF2YmtYbzdzaDhKZnZ3Ry0zUXRyX2ZxcFhpM3BGcG92UHdDZm91TnlBX2dFZk9aRThUODYyTkhDdjN3ZkEwN3NMNHBRXzBRTU83QXE0QURhUTd1ODEyVHQ3WnpnYWRlMW81TldubllKOXdkYVk?oc=5",
-      "source": "AP News",
-      "date": "2026-12-03 04:07",
-      "titleKo": "김정은 북한 국무위원장과 시진핑 중국 국가주석의 정상회담에 대해 알아두어야 할 사항 - AP 뉴스",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "ap-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "ap-news",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "Why China rolled out the red carpet for North Korea’s Kim Jong Un - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObG9wbUdIcGtFUlc0WWFtbkpjdkp1OG1Ldm1teWtPOHFQV0w0LWxyODNhRnhfT0pSS0ZBOFNRaFdRaGpYbWZxY1FwUzdMeU9RaUVTanI2a05SOTl5Z1FhNWxlSzJOTUt0cE02cTEwTXVBbjJUR2lySjZWRFI2N3o0UDczRWI?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-03 02:52",
-      "titleKo": "Why China rolled out the red carpet for North Korea’s Kim Jong Un - Financial Times",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "financial-times",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "financial-times",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
     }
   ],
   "sourceHealth": {
     "successful": 26,
     "total": 28,
-    "directSuccessful": 5,
+    "directSuccessful": 6,
     "directTotal": 14,
     "directSources": [
       {
         "name": "합동참모본부",
         "url": "https://www.jcs.mil.kr/",
         "kind": "공식 발표 원문",
-        "ok": false,
+        "ok": true,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "대한민국 국방부",
         "url": "https://www.mnd.go.kr/mnd/167/subview.do",
         "kind": "공식 발표 원문",
-        "ok": false,
+        "ok": true,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "IAEA DPRK",
@@ -1144,7 +1235,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "미 국방부",
@@ -1152,7 +1243,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "미 국무부",
@@ -1160,7 +1251,7 @@
         "kind": "공식 발표 원문",
         "ok": true,
         "records": 3,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "미 인도태평양사령부",
@@ -1168,7 +1259,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "주한미군",
@@ -1176,7 +1267,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "유엔군사령부",
@@ -1184,7 +1275,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "일본 방위성",
@@ -1192,7 +1283,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "영국 FCDO",
@@ -1200,15 +1291,15 @@
         "kind": "공식 발표 원문",
         "ok": true,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "ICAO",
         "url": "https://www.icao.int/",
         "kind": "공식 발표 원문",
-        "ok": true,
+        "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "IMO",
@@ -1216,7 +1307,7 @@
         "kind": "공식 발표 원문",
         "ok": true,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "CTBTO",
@@ -1224,7 +1315,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "USGS 지진 관측",
@@ -1232,7 +1323,7 @@
         "kind": "지진 관측 데이터",
         "ok": true,
         "records": 0,
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       }
     ],
     "embassyMonitors": [
@@ -1243,7 +1334,7 @@
         "ok": false,
         "state": "unknown",
         "status": "연결 실패",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "영국 FCDO 한국 여행안내",
@@ -1252,7 +1343,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "일본 외무성 한국 안전정보",
@@ -1261,7 +1352,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "프랑스 외교부 한국 안전정보",
@@ -1270,7 +1361,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "독일 외무부 한국 안전정보",
@@ -1279,7 +1370,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "호주 Smartraveller 한국 여행안내",
@@ -1288,7 +1379,7 @@
         "ok": false,
         "state": "unknown",
         "status": "연결 실패",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "캐나다 한국 여행안내",
@@ -1297,7 +1388,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       },
       {
         "name": "주한미군 공식 발표",
@@ -1306,114 +1397,167 @@
         "ok": false,
         "state": "unknown",
         "status": "연결 실패",
-        "checkedAt": "2026. 12. 9. 오후 2:21"
+        "checkedAt": "2026. 12. 10. 오전 8:51"
       }
     ],
-    "uniqueSources": 12,
-    "topSource": "NK News",
+    "uniqueSources": 13,
+    "topSource": "Reuters",
     "topSourceShare": 17,
     "concentrationWarning": false,
     "articleCount": 30,
-    "checkedAt": "2026. 12. 9. 오후 2:21",
+    "checkedAt": "2026. 12. 10. 오전 8:51",
     "failedSources": [
-      "합동참모본부",
-      "대한민국 국방부",
       "IAEA DPRK",
       "미 국방부",
       "미 인도태평양사령부",
       "주한미군",
       "유엔군사령부",
       "일본 방위성",
+      "ICAO",
       "CTBTO"
     ]
   },
   "relatedInfo": [
     {
-      "title": "Latest North Korea News - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9acEJNamxIRHd1SW12eXkyQUV4WTdxOG1TZ0RzR0ZkVGFneVpSOVNrSmtod2hFMHprUEtRZW53Z1RwdHNZZ1hPV2NPTDc5UGJLazB4TUdZSQ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-09 01:36",
-      "titleKo": "최신 북한 뉴스 - NK 뉴스",
+      "title": "Korean Peninsula Update, December 9, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZERRVHFXaGU3R0JrTTZNeU9WdjdnMmdpZ0V3aXg5SlRCbFZtR2dGak8yWFNrMUd2WXhQRVlLTWczNW5zVjhVVkNVbWJXM3czWVg1MXFTVXVnTkR3WDgxU1ZEdTRvSWs3bU5KckZ1WEhUOElwRDN4N0p1clU1MEdYakpsVW9uOUpsazV5Zkphcm1fVl9Ganc?oc=5",
+      "source": "Institute for the Study of War",
+      "date": "2026-12-09 18:47",
+      "titleKo": "Korean Peninsula Update, December 9, 2026 - Institute for the Study of War",
       "confidence": "C",
       "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
+      "originKey": "institute-for-the-study-of-war",
       "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
+      "originalSource": "institute-for-the-study-of-war",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
       "scoreImpact": "위험도 미반영"
     },
     {
-      "title": "Logan Rolleigh on how the Ukraine war is reshaping North Korea’s military - NK News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXNfVTA3SVNFZUNuLUNNaDk2ZkVzc3NnOEg3NjJ0N2lRY0tEWHUxSDFhTVpPVFVtYXEyYVdDY0dCQzRTY3ZCdWdIM2VYYzFEQ0E5M1pyazB3dDhvNDRjYjB6eTJXQXhxVHFHNkg1QW93S3VBLUQwYWVvcFh2ZzVsb0FmTXpwa3h1YjlSaV9EOTdHVGhFNnIzcXh5RjVwMkE2LUdoZTZXcw?oc=5",
+      "title": "Map of North Korea’s Imports and Exports | NK PRO - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZkFacmdtSmdTejdONnhBV2NrMktPNkQtTlI2TVNJSlpMT3NaX0ZaT1BxQ2pBVFo2OTR1WVdDQVBOZ2Q0UVVBODlqQWdvNVNnRzFla1EtZw?oc=5",
       "source": "NK News",
-      "date": "2026-12-09 01:19",
-      "titleKo": "우크라이나 전쟁이 북한 군을 어떻게 변화시키고 있는지에 대한 로건 롤레이의 견해 - NK 뉴스",
+      "date": "2026-12-09 18:14",
+      "titleKo": "Map of North Korea’s Imports and Exports | NK PRO - NK News",
       "confidence": "C",
       "sourceType": "언론·전문보도",
       "originKey": "nk-news",
       "claimNature": "직접 발표·관측",
       "originalSource": "nk-news",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
       "scoreImpact": "위험도 미반영"
     },
     {
-      "title": "Seoul’s foreign minister nominee voices support for UN sanctions on North Korea - NK News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUJQQ211dE8yNlVzTGk1aU91RVdkdnc2QVFwWS1wX0lyYnY3UHcyUlVSM3N2emZKVURSeXQ5MDFzemtSVFQ4bVM4SGhxZkIzOUpCTXMyQ2JUYzZlb0cxTldIcnlERUdzbTd6MjRGbEJOaTliWHJBNjQ0UEV0VTcxY1hRVUVhTnNiQ3FHUkNtaUdTa1NGRzhqay1JQkhsdWJPSk1qbWdrZEVUWGcxbHRJ?oc=5",
+      "title": "North Korea turns to crowdfunding for warship construction program - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWVQbS1odlBfRjdnM25WdnBfRlJ3eHliTVh3LW42T1pWMzMxWFFOdnZQaTEyalVEWVUxSFk2MHVWMDZmX3pxeGN5Smh2cnVpVlNFa2JiLXdQblVjQXBnVTh0OEU3ODRNcDI5UFZQMm5NcHhZOWwzTU9qM2FpZFMzN3NCdDI2UzJnaFo3bENKbTBzaFQ3VW1mdVJ2T0lxenVpLWFv?oc=5",
+      "source": "AP News",
+      "date": "2026-12-09 11:57",
+      "titleKo": "North Korea turns to crowdfunding for warship construction program - AP News",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "ap-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "ap-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false,
+      "topic": "북한 관련",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "US-North Korea talks remain possible despite gaps: Seoul’s spy chief nominee - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDdJMFptOWJHeGhlZEhnQUxNSjhFWGM5NHg4STA3SWtGU1ZpRmlDc3JSMzMxMkVzWTVWTVh1MDk0RzJzX3BVS1k1RUdMcHpXWVd3MUFNRVJ3SGtrM25BYkdCLU9RMEFkX0dBejNiLUQxQS1rVkNmamZvcW41WDRTSWk0VWhjc3JpbEhlQTF0ZEg3WHg4d29FSU5Md3VyWW9USHhBV29BN3VJQQ?oc=5",
       "source": "NK News",
-      "date": "2026-12-08 09:15",
-      "titleKo": "외교부 장관 후보자, 북한에 대한 유엔 제재 지지 의사 밝혀 - NK 뉴스",
+      "date": "2026-12-09 10:41",
+      "titleKo": "US-North Korea talks remain possible despite gaps: Seoul’s spy chief nominee - NK News",
       "confidence": "C",
       "sourceType": "언론·전문보도",
       "originKey": "nk-news",
       "claimNature": "직접 발표·관측",
       "originalSource": "nk-news",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "접경·생활안전",
       "scoreImpact": "위험도 미반영"
     },
     {
-      "title": "North Korea turns to smartphone donation app to crowdfund warships - NK News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHBSZm5wWFlhSzMyaDVqdmlhVEltc0pZUkhWSEYwa2k1YlpGbTRsVDBoSEhSSDFSaWp6T0M2Yk5QNVFoUk1ueE0talJtNVRxeVZUUGZ0QWFNTTdDd3ZqeUR1Q1lpbjE3NS1RYmxZT2h0LWRkaXhTRDVtX3AtUzItc0h1bHdQb3lyQzZKQWYzRXktV19ScFVqNDBydnRzd1U?oc=5",
+      "title": "How North Korea and China told different stories about Kim Jong Un’s state visit - NK News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHNmSm1ZNktyX3NTZXR2VXMzMG1RVFY2WmRPMlpDQlhheGpiWEF6ME5yNlF6MVVKbkZVNnc1SkJJTGNtazV2VlgxMTdWQTJXRUJ4S3V6cURIUTBNZGpkT1JpcERrWWpLS3VMTVFKNXBDbnNXOFRtSWV6RlN2cjNhTlFFZVU4T2lXSmJUVEhLeHdUSVU0SXhON0tpdnRyYm9zLVdER0tqMGJnaGhJU3pIeQ?oc=5",
       "source": "NK News",
-      "date": "2026-12-08 09:10",
-      "titleKo": "북한, 전함 건조를 위한 크라우드펀딩에 스마트폰 기부 앱 활용 - NK 뉴스",
+      "date": "2026-12-09 09:41",
+      "titleKo": "How North Korea and China told different stories about Kim Jong Un’s state visit - NK News",
       "confidence": "C",
       "sourceType": "언론·전문보도",
       "originKey": "nk-news",
       "claimNature": "직접 발표·관측",
       "originalSource": "nk-news",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "대외관계",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "Top Seoul security official heads to US to discuss North Korea, alliance issues - NK News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXU5QmhXd0lDX0VFZFV3YlM5TndNbnhfQmp6dnZibXFyczNSNjJhVzNPUWc3My1yNmtfTGRGVElrdDk1NXV0c2lpWHpRYVNBeFJ6d0pueE5qWFZvZ0JIaVMyMGp5ZjNfQnBxdENEWXdNWnZiNUl5Ny12ME01UXpoM2YtYTZ1dy1seEdZNGxibko5N1Fmdk9vMzZjd21TR3hmTm1wMmRNck11V002V25r?oc=5",
+      "source": "NK News",
+      "date": "2026-12-09 09:15",
+      "titleKo": "Top Seoul security official heads to US to discuss North Korea, alliance issues - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
       "scoreImpact": "위험도 미반영"
     },
     {
-      "title": "North Korea airs new episodes of popular cartoon for first time in 14 years - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHBzTDQ2RWJxbERKQ0QwTkUyMnROMDZidXQ4bzZGeGZQS3BnOU42aHFhaGpsY3VqNlBfT2hkSFVtUEw2UzdyQUJGTkZOUzQyT2xnYVZkQkZoWUFMSndrRm1UcXRuX0xRdkw4ajF2a1djNGdHRUgxVjNHTG9YbjRUbXRSelZocWJ0bHRjZ1FXLVl2ZVRmRUMzaGNOczlZZk1XdERvMEg2Tkoya1k?oc=5",
-      "source": "NK News",
-      "date": "2026-12-08 07:54",
-      "titleKo": "북한, 14년 만에 인기 만화 새 에피소드 처음으로 방영 - NK 뉴스",
-      "confidence": "C",
+      "title": "Chinese Ambassador to North Korea Hopes Sinuiju-Dandong Will Lead Local Cooperation - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pVEdfcXFkaTFSUGFXajZHLXdIU3lXbTVpNEx0WW1DYm9VQzhwc2dRbmRreXNJTkgwNkRlY3pYNnRyQ1I1azlvSjhJMGJ2TFZOaF9qQVBCd2JPal8yUVRuSy1pdmczZ2FZM2JabHl3?oc=5",
+      "source": "news.sbs.co.kr",
+      "date": "2026-12-09 07:26",
+      "titleKo": "Chinese Ambassador to North Korea Hopes Sinuiju-Dandong Will Lead Local Cooperation - news.sbs.co.kr",
+      "confidence": "B",
       "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
+      "originKey": "news-sbs-co-kr",
       "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
+      "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false,
+      "topic": "북한 관련",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "이임 앞둔 정동영 통일장관 \"북한 안타까워…'제2의 트럼프'는 없다\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885018&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2026-12-09 06:00",
+      "titleKo": "이임 앞둔 정동영 통일장관 \"북한 안타까워…'제2의 트럼프'는 없다\"",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "sbs-뉴스",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
       "scoreImpact": "위험도 미반영"
@@ -1430,7 +1574,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "bbc",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 사회·경제",
@@ -1448,7 +1592,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "the-guardian",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1466,10 +1610,28 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 정치",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-06 07:36",
+      "titleKo": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "reuters",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "reuters",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false,
+      "topic": "대외관계",
       "scoreImpact": "위험도 미반영"
     },
     {
@@ -1484,7 +1646,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "bbc",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1502,7 +1664,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "financial-times",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1520,7 +1682,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "대외관계",
@@ -1538,7 +1700,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "radio-free-asia",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1556,7 +1718,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "대외관계",
@@ -1574,7 +1736,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "접경·생활안전",
@@ -1592,100 +1754,10 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "North Korea's Kim says China visit advanced ties to new stage, returns home - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWGlCZjFpT1JWVFhfZUtOVkVpUTQ2ZEg1WUl0OGtDbGlkX2ZpLVFKaVhKb0lLYlNnNnQyOWw5Wmx6UzdNU2h5V20zM0JYRjFOTVU5al9HTjdQQy1TVjlRSmVVd1hITEhWNE1QQW52bWlQTU5FNldUcGtaUkU4LVRuRnlnRFJJTkJTaXVtcng1VEoxN3g4M2RSSWNiT0hadWl3QXAtamFtZ0JOU2hQck5BMEtRd1Mwd254OGc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-03 22:24",
-      "titleKo": "북한의 김정은, 중국 방문으로 양국 관계가 새로운 단계로 발전했다고 밝히며 귀국 - 로이터",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "reuters",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "reuters",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false,
-      "topic": "대외관계",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEc3RUp2RXNkUDMxQW1jbjltdzBOaUNKVXZKRENUQ2Mxd0lEVTJxN29Kc1dYb2pqZXBQclRvQ1NfSFRISThSVll1X1JpQ2JUR05uMkR2SmlLS0E5N2pqQzhxX3N3UElCOEJ2SjZTTWhZX0tXZFNKUW96TGVzOFZyQWhGUmNSaTR6N01QTmVEY2cydkZJSnltaG00VW4?oc=5",
-      "source": "AP News",
-      "date": "2026-12-03 22:21",
-      "titleKo": "김정은, 이례적인 국빈 방문을 마치며 중국의 도시 개발을 둘러보다 - AP 뉴스",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "ap-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "ap-news",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false,
-      "topic": "대외관계",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "North Korea Warms Up to China, but Broader Foreign Policy Alignment Remains Unclear",
-      "url": "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/",
-      "source": "38 North",
-      "date": "2026-12-03 21:12",
-      "titleKo": "북한, 중국과의 관계 개선 움직임 보이지만, 더 광범위한 외교 정책 조율은 여전히 불확실",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "38-north",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "38-north",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "대외관계",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "Kim Jong Un’s cynical but skilful game - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYk1nQ1l4ZnV3NVg0RW5jQ19PbmxXNWladWNuLVZvdWQ5TWl0QjhiQWxScjBuekNGd3JQaHpFb2VTc24zM3RlcGFtY3dUcTdTZFY2U2xnTXR4ZHJpZXNTcERCNzM3dDlta0hJZF9rbnBZR1Yzc0tQR293bjZ2OExjeG1Fckc?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-03 18:23",
-      "titleKo": "김정은의 냉소적이지만 능숙한 게임 - 파이낸셜 타임스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "financial-times",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "financial-times",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "북한 정치",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "Rights Forgotten? North Korean Human Rights and the 120th Congress",
-      "url": "https://beyondparallel.csis.org/rights-forgotten-north-korean-human-rights-and-the-120th-congress/",
-      "source": "CSIS Beyond Parallel",
-      "date": "2026-12-03 17:24",
-      "titleKo": "잊힌 인권? 북한 인권과 제120대 의회",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "csis-beyond-parallel",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "csis-beyond-parallel",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "북한 사회·경제",
       "scoreImpact": "위험도 미반영"
     }
   ],
@@ -1696,7 +1768,7 @@
         "titleKo": "미국: 연결 실패",
         "url": "https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html",
         "source": "미국 국무부 한국 여행경보",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "D"
       },
       {
@@ -1704,7 +1776,7 @@
         "titleKo": "영국: 공식 대피 문구 없음",
         "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
         "source": "영국 FCDO 한국 여행안내",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "A"
       },
       {
@@ -1712,7 +1784,7 @@
         "titleKo": "일본: 공식 대피 문구 없음",
         "url": "https://www.anzen.mofa.go.jp/m/mbtravelspecificinfo_003.html",
         "source": "일본 외무성 한국 안전정보",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "A"
       },
       {
@@ -1720,7 +1792,7 @@
         "titleKo": "프랑스: 공식 대피 문구 없음",
         "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/coree-du-sud/conseils-aux-voyageurs-securite",
         "source": "프랑스 외교부 한국 안전정보",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "A"
       },
       {
@@ -1728,7 +1800,7 @@
         "titleKo": "독일: 공식 대피 문구 없음",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/korearepubliksicherheit-216132",
         "source": "독일 외무부 한국 안전정보",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "A"
       },
       {
@@ -1736,7 +1808,7 @@
         "titleKo": "호주: 연결 실패",
         "url": "https://www.smartraveller.gov.au/destinations/asia/south-korea-republic-korea",
         "source": "호주 Smartraveller 한국 여행안내",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "D"
       },
       {
@@ -1744,7 +1816,7 @@
         "titleKo": "캐나다: 공식 대피 문구 없음",
         "url": "https://travel.gc.ca/destinations/south-korea",
         "source": "캐나다 한국 여행안내",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "A"
       },
       {
@@ -1752,22 +1824,22 @@
         "titleKo": "주한미군: 연결 실패",
         "url": "https://www.usfk.mil/Media/Press-Products/Press-Releases/",
         "source": "주한미군 공식 발표",
-        "date": "2026. 12. 9. 오후 2:21",
+        "date": "2026. 12. 10. 오전 8:51",
         "confidence": "D"
       }
     ]
   },
   "anomalyIndex": {
-    "score": 0,
+    "score": 2,
     "maximum": 10,
-    "level": "안정",
+    "level": "관찰",
     "categories": [
       {
         "id": "military",
         "label": "군사 이동",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21",
+        "checkedAt": "2026. 12. 10. 오전 8:51",
         "evidence": []
       },
       {
@@ -1775,7 +1847,7 @@
         "label": "외교·대피",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21",
+        "checkedAt": "2026. 12. 10. 오전 8:51",
         "evidence": []
       },
       {
@@ -1783,7 +1855,7 @@
         "label": "국경·교통",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21",
+        "checkedAt": "2026. 12. 10. 오전 8:51",
         "evidence": []
       },
       {
@@ -1791,28 +1863,63 @@
         "label": "지휘·주민",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21",
+        "checkedAt": "2026. 12. 10. 오전 8:51",
         "evidence": []
       },
       {
         "id": "strategic",
         "label": "전략 활동",
-        "score": 0,
-        "status": "변화 없음",
-        "checkedAt": "2026. 12. 9. 오후 2:21",
-        "evidence": []
+        "score": 2,
+        "status": "확인",
+        "checkedAt": "2026. 12. 10. 오전 8:51",
+        "evidence": [
+          {
+            "label": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+            "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210073637MiH",
+            "grade": "B",
+            "source": "연합뉴스TV",
+            "sourceType": "주요 통신사 취재",
+            "originKey": "연합뉴스tv",
+            "publishedAt": "2026-12-09 22:36",
+            "checkedAt": "2026. 12. 10. 오전 8:51",
+            "claim": "미사일 시험 관련 근거",
+            "directReport": true
+          },
+          {
+            "label": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+            "grade": "B",
+            "source": "Reuters",
+            "sourceType": "주요 통신사 취재",
+            "originKey": "reuters",
+            "publishedAt": "2026-12-09 19:01",
+            "checkedAt": "2026. 12. 10. 오전 8:51",
+            "claim": "미사일 시험 관련 근거",
+            "directReport": true
+          },
+          {
+            "label": "North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul - NK News",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWExYSHR3bjFjaDJwMkNMNFgzQk5qQUpDM05PS2FIWk50VVFIT09SaFA5eWZ4V3Z2N1FNc3R2dnRwWmk1ZG12N01SRVBfVTJKLURxQV9sZTRIOWJkTGdvdXZvOGZWLVlhb2Q1MU5KUHRfbnJQT041WE1tVnZ6YVdfNEJvZ01ZSGk5cEpuQ295UzluUVZWQ2o5VnE1Q0dhbjg?oc=5",
+            "grade": "C",
+            "source": "NK News",
+            "sourceType": "언론·전문보도",
+            "originKey": "nk-news",
+            "publishedAt": "2026-12-09 10:56",
+            "checkedAt": "2026. 12. 10. 오전 8:51",
+            "claim": "미사일 시험 관련 근거",
+            "directReport": true
+          }
+        ]
       }
     ],
     "change": {
-      "added": [],
+      "added": [
+        "전략 활동"
+      ],
       "cleared": [],
-      "delta": 0
+      "delta": 2
     },
     "trend": [
-      {
-        "date": "2026-09-10",
-        "score": 0
-      },
       {
         "date": "2026-09-11",
         "score": 0
@@ -2168,12 +2275,34 @@
       {
         "date": "2026-12-09",
         "score": 0
+      },
+      {
+        "date": "2026-12-10",
+        "score": 2
       }
     ],
-    "checkedAt": "2026. 12. 9. 오후 2:21",
+    "checkedAt": "2026. 12. 10. 오전 8:51",
     "note": "공개자료의 이상 패턴을 보여주는 보조 지수이며 종합 위험점수에는 반영하지 않습니다."
   },
   "osintWatch": [
+    {
+      "title": "Korean Peninsula Update, December 9, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZERRVHFXaGU3R0JrTTZNeU9WdjdnMmdpZ0V3aXg5SlRCbFZtR2dGak8yWFNrMUd2WXhQRVlLTWczNW5zVjhVVkNVbWJXM3czWVg1MXFTVXVnTkR3WDgxU1ZEdTRvSWs3bU5KckZ1WEhUOElwRDN4N0p1clU1MEdYakpsVW9uOUpsazV5Zkphcm1fVl9Ganc?oc=5",
+      "source": "Institute for the Study of War",
+      "date": "2026-12-09 18:47",
+      "titleKo": "Korean Peninsula Update, December 9, 2026 - Institute for the Study of War",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "institute-for-the-study-of-war",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "institute-for-the-study-of-war",
+      "directReport": true,
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "전문 분석·OSINT",
+      "scoreImpact": "종합 위험점수 미반영"
+    },
     {
       "title": "Why Kim Jong Un could come running back to Trump",
       "url": "https://beyondparallel.csis.org/why-kim-jong-un-could-come-running-back-to-trump/",
@@ -2186,97 +2315,29 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "전문 분석·OSINT",
-      "scoreImpact": "종합 위험점수 미반영"
-    },
-    {
-      "title": "North Korea Warms Up to China, but Broader Foreign Policy Alignment Remains Unclear",
-      "url": "https://www.38north.org/2026/12/north-korea-warms-up-to-china-but-broader-foreign-policy-alignment-remains-unclear/",
-      "source": "38 North",
-      "date": "2026-12-03 21:12",
-      "titleKo": "북한, 중국과의 관계 개선 움직임 보이지만, 더 광범위한 외교 정책 조율은 여전히 불확실",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "38-north",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "38-north",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "전문 분석·OSINT",
-      "scoreImpact": "종합 위험점수 미반영"
-    },
-    {
-      "title": "Rights Forgotten? North Korean Human Rights and the 120th Congress",
-      "url": "https://beyondparallel.csis.org/rights-forgotten-north-korean-human-rights-and-the-120th-congress/",
-      "source": "CSIS Beyond Parallel",
-      "date": "2026-12-03 17:24",
-      "titleKo": "잊힌 인권? 북한 인권과 제120대 의회",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "csis-beyond-parallel",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "csis-beyond-parallel",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "전문 분석·OSINT",
-      "scoreImpact": "종합 위험점수 미반영"
-    },
-    {
-      "title": "Bridging Friendship and Friction: The Strategic Complexities of North Korea-China Relations - 38 North",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdm0wYTY3Q2FWWEFmYlVfZFNuUHNyX3FaX2dqLUZjMlIzTlRITWFoN2ZmcVhlOHZPTXBIQkQ5VEZVSEFWVUZ6THZxN21OLTJLLUFaZ21CSEtGVHRqZURaYURyOUoxVzg5WnR5VmE4YkhCcUZOODBIaExqT0hPMkRXZHIxX3dSd3dNRGRWWjZCM0VmUmpFaFlsRUVPZTJzYkpFSzJhaWxNbkdvc3FYQXF2OWJQYndVczVFbmVOQ01haGI?oc=5",
-      "source": "38 North",
-      "date": "2026-12-03 16:06",
-      "titleKo": "우정과 갈등의 다리 놓기: 북한-중국 관계의 전략적 복잡성 - 38 North",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "38-north",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "38-north",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "전문 분석·OSINT",
-      "scoreImpact": "종합 위험점수 미반영"
-    },
-    {
-      "title": "Why China Welcomed Kim Jong Un: Xi's Strategy Explained - Brandsynario",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NcmJ5eEhZU3BmUzNES01SWHc5TEUzRnJQbE03VEI1N1RYTjBSWVJVaWtvMFhERlA4Y3Roc1BCNDNIeTJrRy1xZjNFTDhacUk2U2c5UUJkYzZXTlJCSkwzNWJZMmpfQ2ozbEZHTHFBR3RpUQ?oc=5",
-      "source": "Brandsynario",
-      "date": "2026-12-03 09:16",
-      "titleKo": "중국이 김정은을 환영한 이유: 시진핑의 전략 설명 - Brandsynario",
-      "confidence": "C",
-      "sourceType": "전문기관 분석",
-      "originKey": "brandsynario",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "brandsynario",
-      "directReport": true,
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
       "scoreImpact": "종합 위험점수 미반영"
     }
   ],
-  "generatedAt": "2026-12-09T05:21:33.069Z",
+  "generatedAt": "2026-12-09T23:51:38.434Z",
   "judgment": {
     "confidence": "낮음",
-    "completeness": 20,
+    "completeness": 24,
     "largestGaps": [
       "대규모 병력 이동은 공개정보로 직접 탐지하기 어렵습니다.",
       "포병·미사일 부대 이동은 공개정보로 직접 탐지하기 어렵습니다.",
       "탄약·연료 전진배치은 공개정보로 직접 탐지하기 어렵습니다.",
       "야전병원 설치·확장은 공개정보로 직접 탐지하기 어렵습니다."
     ],
-    "support": [],
-    "upwardContributors": [],
+    "support": [
+      "미사일 시험: 2개 독립 원정보"
+    ],
+    "upwardContributors": [
+      "미사일 시험 +5"
+    ],
     "downwardContributors": [],
     "opposingEvidence": [
       "공개 검색 범위에서 신규 근거가 발견되지 않음",
@@ -2300,17 +2361,17 @@
     "disclaimer": "이 평가는 공개적으로 검증 가능한 자료를 기반으로 한다. 공개자료에서 확인되지 않았다는 것이 실제로 존재하지 않는다는 의미는 아니다. 공식 재난경보나 정부 지시가 발령되면 대시보드 판단보다 해당 지시를 우선한다."
   },
   "dataQuality": {
-    "completeness": 20,
+    "completeness": 24,
     "successfulIndicators": 7,
-    "retainedIndicators": 17,
-    "failedIndicators": 12,
-    "staleIndicators": 17,
+    "retainedIndicators": 16,
+    "failedIndicators": 11,
+    "staleIndicators": 16,
     "latestDirectObservation": "최신 직접 관측자료 없음",
-    "checkedAt": "2026. 12. 9. 오후 2:21",
+    "checkedAt": "2026. 12. 10. 오전 8:51",
     "collectionScope": {
       "targets": 50,
       "period": "최근 7일",
-      "lastSearch": "2026. 12. 9. 오후 2:21",
+      "lastSearch": "2026. 12. 10. 오전 8:51",
       "inaccessible": [
         "북한 내부 비공개 군사통신",
         "유료 상업위성 전체 영상",
@@ -2320,18 +2381,18 @@
     }
   },
   "ingestion": {
-    "collected": 679,
+    "collected": 578,
     "retained": 30,
-    "duplicatesAndReprints": 635,
-    "commentaryExcluded": 27,
-    "riskRelevant": 3,
-    "newIndependentInformation": 0
+    "duplicatesAndReprints": 530,
+    "commentaryExcluded": 19,
+    "riskRelevant": 11,
+    "newIndependentInformation": 3
   },
   "scoreModel": {
-    "baseScore": 0,
+    "baseScore": 5,
     "combinationBonus": 0,
     "opposingEvidenceDiscount": 0,
-    "informationGapPenalty": 16,
+    "informationGapPenalty": 15,
     "decisiveSignal": false,
     "thresholds": {
       "normal": [
@@ -2362,26 +2423,61 @@
       "id": "missile_test",
       "label": "미사일 시험",
       "weight": 5,
-      "verified": false,
+      "verified": true,
       "partiallyVerified": false,
-      "status": "공개자료상 미탐지",
-      "independentSourceCount": 0,
+      "status": "확인됨",
+      "independentSourceCount": 2,
       "directObservationCount": 0,
       "partyClaimCount": 0,
-      "judgmentConfidence": "중간",
+      "judgmentConfidence": "높음",
       "detectability": "높음",
       "informationGap": "공개 공식자료 범위 밖의 정보는 확인할 수 없습니다.",
-      "opposingEvidence": [
-        "공개 검색 범위에서 신규 근거가 발견되지 않음"
+      "opposingEvidence": [],
+      "checkedAt": "2026. 12. 10. 오전 8:51",
+      "sources": [
+        {
+          "label": "북한, 단거리 탄도미사일 발사 관련 보도 안 해",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261210073637MiH",
+          "grade": "B",
+          "source": "연합뉴스TV",
+          "sourceType": "주요 통신사 취재",
+          "originKey": "연합뉴스tv",
+          "publishedAt": "2026-12-09 22:36",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        },
+        {
+          "label": "North Korea fires multiple ballistic missiles towards sea, South Korea says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+          "grade": "B",
+          "source": "Reuters",
+          "sourceType": "주요 통신사 취재",
+          "originKey": "reuters",
+          "publishedAt": "2026-12-09 19:01",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        },
+        {
+          "label": "North Korea fires ‘several’ short-range ballistic missiles into sea: Seoul - NK News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWExYSHR3bjFjaDJwMkNMNFgzQk5qQUpDM05PS2FIWk50VVFIT09SaFA5eWZ4V3Z2N1FNc3R2dnRwWmk1ZG12N01SRVBfVTJKLURxQV9sZTRIOWJkTGdvdXZvOGZWLVlhb2Q1MU5KUHRfbnJQT041WE1tVnZ6YVdfNEJvZ01ZSGk5cEpuQ295UzluUVZWQ2o5VnE1Q0dhbjg?oc=5",
+          "grade": "C",
+          "source": "NK News",
+          "sourceType": "언론·전문보도",
+          "originKey": "nk-news",
+          "publishedAt": "2026-12-09 10:56",
+          "checkedAt": "2026. 12. 10. 오전 8:51",
+          "claim": "미사일 시험 관련 근거",
+          "directReport": true
+        }
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
-      "sources": [],
-      "change": "이전 상태 유지",
-      "collectionStatus": "이전 상태 유지",
-      "lastNewInformation": "확인된 신규 정보 없음",
+      "change": "공개자료상 미탐지 → 확인됨",
+      "collectionStatus": "신규 확인",
+      "lastNewInformation": "2026-12-09 22:36",
       "lastDirectObservation": "직접 관측 부족",
-      "sourceReliability": "확인 가능한 원정보 없음",
-      "stateReason": "확인 가능한 신규 원정보가 없으며 탐지 가능성을 함께 고려함"
+      "sourceReliability": "주요 통신사 취재",
+      "stateReason": "독립 원정보 2개 또는 발령권한 기관 자료로 확인"
     },
     {
       "id": "troop_movement",
@@ -2399,7 +2495,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2424,7 +2520,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2449,7 +2545,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2474,7 +2570,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2499,7 +2595,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2524,7 +2620,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2549,7 +2645,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2574,7 +2670,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2599,7 +2695,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2624,7 +2720,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2649,7 +2745,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2674,7 +2770,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2699,7 +2795,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2724,7 +2820,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2749,7 +2845,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2774,7 +2870,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2026. 12. 9. 오후 2:21",
+      "checkedAt": "2026. 12. 10. 오전 8:51",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2794,7 +2890,7 @@
     "officialGuidance": {
       "name": "국민안전24 비상시 국민행동요령",
       "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?actsHeaderTitle=%EB%B9%84%EC%83%81%EC%82%AC%ED%83%9C&category=stateOfEmergency&menuSn=4",
-      "checkedAt": "2026. 12. 9. 오후 2:21"
+      "checkedAt": "2026. 12. 10. 오전 8:51"
     }
   }
 }
