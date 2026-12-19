@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 19. 오전 9:08",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 19. 오전 9:39",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v16.6.0-canary.26",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 58,
+    "recentCount": 59,
     "sourceCount": 23,
     "officialCount": 32,
     "opportunityCount": 1
@@ -24,10 +24,10 @@
       "summary": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "latest": "2026-12-18 23:43",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": [
-        "음악·음성",
         "주요 기업",
+        "음악·음성",
         "영상"
       ]
     },
@@ -35,11 +35,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 3,
+      "count": 2,
       "summary": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
       "latest": "2026-12-18 14:18",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
       "latest": "2026-12-17 19:18",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": [
         "주요 기업"
       ]
@@ -61,11 +61,11 @@
       "id": "cyber",
       "code": "CYBER",
       "label": "사이버보안",
-      "count": 6,
-      "summary": "미 국무부, 사이버 보안 조사 중 시스템 오프라인 전환",
-      "latest": "2026-12-18 20:48",
+      "count": 7,
+      "summary": "Redis, GitHub 침해 사실 확인: 도용된 계정이 서명 키에 영향을 미침",
+      "latest": "2026-12-18 20:56",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": [
         "음악·음성"
       ]
@@ -78,7 +78,7 @@
       "summary": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "latest": "2026-12-18 23:22",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": []
     },
     {
@@ -89,7 +89,7 @@
       "summary": "임플란트에 전력을 공급하는 데 사용되는 식용 '배터리 국수'",
       "latest": "2026-12-18 17:00",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": [
         "주요 기업"
       ]
@@ -102,7 +102,7 @@
       "summary": "v16.6.0-canary.26",
       "latest": "2026-12-18 23:42",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T00:08:44.530Z",
+      "lastRefreshed": "2026-12-19T00:39:57.762Z",
       "themes": [
         "주요 기업"
       ]
@@ -211,6 +211,22 @@
         "layerLabel": "공식 발표·제품 원문"
       },
       {
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "source": "Hacker News",
+        "date": "2026-12-18 20:56",
+        "categoryId": "cyber",
+        "confidence": "D",
+        "stream": "community",
+        "category": "사이버보안",
+        "titleKo": "Redis, GitHub 침해 사실 확인: 도용된 계정이 서명 키에 영향을 미침",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
         "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
         "source": "NASA",
@@ -285,22 +301,6 @@
         "category": "인공지능",
         "titleKo": "v0.49.3",
         "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Gemini Helium in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-        "source": "GitHub Changelog",
-        "date": "2026-12-18 18:58",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "GitHub Copilot의 Gemini Helium",
-        "type": "오픈소스",
         "themes": [],
         "official": true,
         "sourceLayer": "official",
@@ -593,48 +593,16 @@
     ],
     "community": [
       {
-        "title": "Lies, Damned Lies, and AI Benchmarks",
-        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "source": "Hacker News",
-        "date": "2026-12-18 08:44",
+        "date": "2026-12-18 23:17",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "Lies, Damned Lies, and AI Benchmarks",
+        "titleKo": "Anthropic의 검증된 Rattle 파서의 버그 3개",
         "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "url": "https://github.com/jonathanmuller/NoModem",
-        "source": "Hacker News",
-        "date": "2026-12-18 05:40",
-        "categoryId": "chips",
-        "confidence": "D",
-        "stream": "community",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "NoModem – $5 ESP32-S3 기반 LTE: 모뎀 칩 없음, SIM 카드 없음",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-        "url": "https://github.com/web-casa/divemakeup",
-        "source": "Hacker News",
-        "date": "2026-12-18 05:30",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-        "type": "오픈소스",
         "themes": [
           "주요 기업"
         ],
@@ -643,31 +611,49 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-        "url": "https://www.gr.inc/releases/relic",
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
         "source": "Hacker News",
-        "date": "2026-12-18 04:32",
-        "categoryId": "ai",
+        "date": "2026-12-18 20:56",
+        "categoryId": "cyber",
         "confidence": "D",
         "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-        "type": "출시·업데이트",
+        "category": "사이버보안",
+        "titleKo": "Redis, GitHub 침해 사실 확인: 도용된 계정이 서명 키에 영향을 미침",
+        "type": "오픈소스",
         "themes": [],
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-        "url": "https://arxiv.org/abs/2612.26424",
+        "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
         "source": "Hacker News",
-        "date": "2026-12-18 02:53",
+        "date": "2026-12-18 20:30",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "Formally Verifying Signal's Security at the Machine-Code Level",
+        "titleKo": "오늘 저는 구글에서 사직했습니다. 저는 3년 동안 AI 해석 가능성 팀을 이끌었습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "source": "Hacker News",
+        "date": "2026-12-18 18:16",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "미국 주요 소매업체, 소비자 테스트에서 문제 발생 후 AI 챗봇 장난감 판매 중단",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -675,15 +661,31 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "AI companies said the quiet part out loud",
-        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+        "title": "Ask HN: What is the point of LICENCE in the AI age?",
+        "url": "https://news.ycombinator.com/item?id=50954030",
         "source": "Hacker News",
-        "date": "2026-12-17 21:33",
+        "date": "2026-12-18 16:59",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "AI 기업들이 속으로만 생각하던 부분을 공개적으로 밝혔습니다.",
+        "titleKo": "HN에 질문하기: AI 시대에 라이선스의 의미는 무엇인가요?",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "source": "Hacker News",
+        "date": "2026-12-18 16:33",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "제미니 헬륨",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -740,6 +742,24 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News",
+      "date": "2026-12-18 23:17",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Anthropic의 검증된 Rattle 파서의 버그 3개",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -862,6 +882,22 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "Hacker News",
+      "date": "2026-12-18 20:56",
+      "categoryId": "cyber",
+      "confidence": "D",
+      "stream": "community",
+      "category": "사이버보안",
+      "titleKo": "Redis, GitHub 침해 사실 확인: 도용된 계정이 서명 키에 영향을 미침",
+      "type": "오픈소스",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "State Department takes systems offline amid cybersecurity investigation",
       "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
       "source": "Ars Technica",
@@ -894,6 +930,24 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "Hacker News",
+      "date": "2026-12-18 20:30",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "오늘 저는 구글에서 사직했습니다. 저는 3년 동안 AI 해석 가능성 팀을 이끌었습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -1026,6 +1080,22 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "Hacker News",
+      "date": "2026-12-18 18:16",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "미국 주요 소매업체, 소비자 테스트에서 문제 발생 후 AI 챗봇 장난감 판매 중단",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
       "source": "The Hacker News",
@@ -1128,6 +1198,22 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "Hacker News",
+      "date": "2026-12-18 16:59",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "HN에 질문하기: AI 시대에 라이선스의 의미는 무엇인가요?",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
       "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
       "source": "NASA",
@@ -1174,6 +1260,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "date": "2026-12-18 16:33",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "제미니 헬륨",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -1329,22 +1431,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "Hacker News",
-      "date": "2026-12-18 08:44",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Lies, Damned Lies, and AI Benchmarks",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "llm-openai-via-codex 0.1a1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
       "source": "Simon Willison",
@@ -1361,40 +1447,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "Hacker News",
-      "date": "2026-12-18 05:40",
-      "categoryId": "chips",
-      "confidence": "D",
-      "stream": "community",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "NoModem – $5 ESP32-S3 기반 LTE: 모뎀 칩 없음, SIM 카드 없음",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "date": "2026-12-18 05:30",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "type": "오픈소스",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -1527,22 +1579,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "source": "Hacker News",
-      "date": "2026-12-18 04:32",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "New Software: ’Tis the Season",
       "url": "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/",
       "source": "CleanTechnica",
@@ -1593,22 +1629,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "source": "Hacker News",
-      "date": "2026-12-18 02:53",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -1805,22 +1825,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "source": "Hacker News",
-      "date": "2026-12-17 21:33",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "AI 기업들이 속으로만 생각하던 부분을 공개적으로 밝혔습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -2022,11 +2026,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 33,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 10,
-    "checkedAt": "2026. 12. 19. 오전 9:08",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 19. 오전 9:39",
+    "mode": "매시간 공식 레이더"
   }
 }
