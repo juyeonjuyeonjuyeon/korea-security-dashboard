@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 20. 오전 7:16",
-  "updateMode": "공식 채널 매시간 점검",
-  "headline": "APOD: 2026년 12월 19일 – 핀홀 파노라마 솔라그래프",
+  "updatedAt": "2026. 12. 20. 오전 8:45",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "headline": "v16.6.0-canary.27",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 23,
+    "recentCount": 20,
     "sourceCount": 22,
-    "officialCount": 30,
+    "officialCount": 31,
     "opportunityCount": 1
   },
   "summary": [
-    "새 출시: APOD: 2026년 12월 19일 – 핀홀 파노라마 솔라그래프",
+    "새 출시: v16.6.0-canary.27",
     "창작 기술: ChatGPT’s Skydive voice control is now on Windows",
     "행사·무료: What Is AI Token Abuse and How Can You Prevent It? - TechRepublic"
   ],
@@ -21,10 +21,10 @@
       "code": "AI",
       "label": "인공지능",
       "count": 33,
-      "summary": "Claude를 취소하고 AI 리서치를 계속 열어 둡니다.",
-      "latest": "2026-12-19 21:29",
+      "summary": "Claude API 요금 지불 안 함",
+      "latest": "2026-12-19 22:47",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": [
         "주요 기업",
         "기회",
@@ -39,7 +39,7 @@
       "summary": "탁월한 컴퓨터 칩 디네 직조",
       "latest": "2026-12-19 17:58",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,18 +52,18 @@
       "summary": "Humble, 자율주행 전기 운반 차량으로 2,400만 달러 조달 - The Robot Report",
       "latest": "2026-12-19 01:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": []
     },
     {
       "id": "cyber",
       "code": "CYBER",
       "label": "사이버보안",
-      "count": 7,
+      "count": 6,
       "summary": "사이버 보안 리더들은 괜찮지 않습니다.",
       "latest": "2026-12-19 02:45",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": [
         "음악·음성"
       ]
@@ -76,7 +76,7 @@
       "summary": "APOD: 2026년 12월 19일 – 핀홀 파노라마 솔라그래프",
       "latest": "2026-12-19 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": []
     },
     {
@@ -87,7 +87,7 @@
       "summary": "AI 호황과 불황 사이클의 가능성에 대한 게리 겐슬러의 견해",
       "latest": "2026-12-19 17:33",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": [
         "주요 기업"
       ]
@@ -96,11 +96,11 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 20,
-      "summary": "v16.6.0-canary.26",
-      "latest": "2026-12-18 23:42",
+      "count": 21,
+      "summary": "v16.6.0-canary.27",
+      "latest": "2026-12-19 23:39",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-19T22:16:00.033Z",
+      "lastRefreshed": "2026-12-19T23:45:06.235Z",
       "themes": [
         "주요 기업"
       ]
@@ -108,6 +108,22 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "v16.6.0-canary.27",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+        "source": "GitHub · Next.js",
+        "date": "2026-12-19 23:39",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v16.6.0-canary.27",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
         "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
@@ -155,6 +171,22 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Muse Glimmer 1.5 now available on AI Gateway",
+        "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+        "source": "Vercel Changelog",
+        "date": "2026-12-19 00:00",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "Muse Glimmer 1.5가 이제 AI Gateway에서 제공됩니다.",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
       },
       {
         "title": "v16.6.0-canary.26",
@@ -267,38 +299,6 @@
         "category": "우주·통신",
         "titleKo": "NASA 지원 미션으로 극저온 추진제 기술 테스트",
         "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "NASA Takes Quantum Communications to Skies",
-        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-        "source": "NASA",
-        "date": "2026-12-18 19:22",
-        "categoryId": "space",
-        "confidence": "A",
-        "stream": "release",
-        "category": "우주·통신",
-        "titleKo": "NASA, 양자 통신을 하늘로 끌어올리다",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "GitHub Copilot models deprecated on December 18, 2026",
-        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-        "source": "GitHub Changelog",
-        "date": "2026-12-18 19:18",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "2026년 12월 18일에 사용 중단되는 GitHub Copilot 모델",
-        "type": "오픈소스",
         "themes": [],
         "official": true,
         "sourceLayer": "official",
@@ -564,6 +564,22 @@
     ],
     "community": [
       {
+        "title": "Don't Pay Claude API Rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "source": "Hacker News",
+        "date": "2026-12-19 22:47",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Claude API 요금 지불 안 함",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "Cancel Claude and Keep AI Research Open",
         "url": "https://dumpclaude.com/",
         "source": "Hacker News",
@@ -645,28 +661,42 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "source": "Hacker News",
-        "date": "2026-12-19 13:39",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "전직 직원들은 OpenAI와 Anthropic이 안전보다 우위를 차지하는 것을 우선시했다고 말합니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "v16.6.0-canary.27",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+      "source": "GitHub · Next.js",
+      "date": "2026-12-19 23:39",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v16.6.0-canary.27",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Don't Pay Claude API Rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "date": "2026-12-19 22:47",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Claude API 요금 지불 안 함",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "Cancel Claude and Keep AI Research Open",
       "url": "https://dumpclaude.com/",
@@ -817,24 +847,6 @@
       "layerLabel": "커뮤니티 신호"
     },
     {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "Hacker News",
-      "date": "2026-12-19 13:39",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "전직 직원들은 OpenAI와 Anthropic이 안전보다 우위를 차지하는 것을 우선시했다고 말합니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge",
@@ -961,6 +973,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Muse Glimmer 1.5 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+      "source": "Vercel Changelog",
+      "date": "2026-12-19 00:00",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "Muse Glimmer 1.5가 이제 AI Gateway에서 제공됩니다.",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -1849,6 +1877,22 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
+      "title": "Kling 4.5 Preview now available on AI Gateway",
+      "url": "https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway",
+      "source": "Vercel Changelog",
+      "date": "2026-12-18 00:00",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "Kling 4.5 Preview now available on AI Gateway",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
       "title": "Run Android in Vercel Sandbox",
       "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
       "source": "Vercel Changelog",
@@ -1874,38 +1918,6 @@
       "stream": "release",
       "category": "소프트웨어·개발",
       "titleKo": "Seedance 2.6 now available on AI Gateway",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Observability Plus no longer counts cache writes as CDN Requests",
-      "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
-      "source": "Vercel Changelog",
-      "date": "2026-12-18 00:00",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Observability Plus no longer counts cache writes as CDN Requests",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Timelines and audit logs for Vercel Alerts",
-      "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
-      "source": "Vercel Changelog",
-      "date": "2026-12-18 00:00",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Timelines and audit logs for Vercel Alerts",
       "type": "출시·업데이트",
       "themes": [],
       "official": true,
@@ -1979,30 +1991,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "source": "The Hacker News",
-      "date": "2026-12-17 18:55",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "ThreatsDay: 18초 만에 이뤄지는 계정 탈취, AI 기반 은행 해킹, 100개 이상의 치명적 결함 및 기타 17가지 소식",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 38,
-    "total": 41,
+    "successful": 44,
+    "total": 47,
     "configuredTotal": 37,
     "officialSources": 9,
-    "checkedAt": "2026. 12. 20. 오전 7:16",
-    "mode": "매시간 공식 레이더"
+    "checkedAt": "2026. 12. 20. 오전 8:45",
+    "mode": "하루 2회 전체 수집"
   }
 }
