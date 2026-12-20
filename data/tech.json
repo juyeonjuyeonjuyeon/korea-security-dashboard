@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 21. 오전 12:00",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 21. 오전 3:33",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "APOD: 2026년 12월 20일 – 동지: 캘리포니아의 일몰이 펼쳐진 한 해",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 17,
+    "recentCount": 15,
     "sourceCount": 23,
     "officialCount": 31,
     "opportunityCount": 1
@@ -21,10 +21,10 @@
       "code": "AI",
       "label": "인공지능",
       "count": 32,
-      "summary": "웹사이트에서 Anthropic 트래픽 차단",
-      "latest": "2026-12-20 12:37",
+      "summary": "티모시 샬라메, AI 가드레일에 대한 호소로 SNL 마무리",
+      "latest": "2026-12-20 17:26",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.697Z",
       "themes": [
         "주요 기업",
         "음악·음성",
@@ -39,7 +39,7 @@
       "summary": "HN 소개: ESP-DECT, DECT 칩이 없는 $5짜리 ESP32-S3 기반 DECT 기지국",
       "latest": "2026-12-20 02:43",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.697Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "Humble, 자율주행 전기 운반 차량으로 2,400만 달러 조달 - The Robot Report",
       "latest": "2026-12-19 01:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.697Z",
       "themes": []
     },
     {
@@ -63,7 +63,7 @@
       "summary": "사이버 보안 리더들은 괜찮지 않습니다.",
       "latest": "2026-12-19 02:45",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.697Z",
       "themes": [
         "음악·음성"
       ]
@@ -76,7 +76,7 @@
       "summary": "APOD: 2026년 12월 20일 – 동지: 캘리포니아의 일몰이 펼쳐진 한 해",
       "latest": "2026-12-20 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.697Z",
       "themes": []
     },
     {
@@ -87,7 +87,7 @@
       "summary": "현대자동차그룹, IIT 봄베이 및 IIT 마드라스의 공동 연구 지원을 위해 배터리 연구 장비 기증 예정",
       "latest": "2026-12-20 02:41",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.698Z",
       "themes": []
     },
     {
@@ -98,7 +98,7 @@
       "summary": "v16.6.0-canary.27",
       "latest": "2026-12-19 23:39",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-20T15:00:46.223Z",
+      "lastRefreshed": "2026-12-20T18:33:26.698Z",
       "themes": [
         "주요 기업"
       ]
@@ -235,24 +235,6 @@
         "layerLabel": "공식 발표·제품 원문"
       },
       {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-        "source": "TechCrunch",
-        "date": "2026-12-18 22:19",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "type": "출시·업데이트",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
         "title": "v3.74.1",
         "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
         "source": "GitHub · OpenAI Python",
@@ -296,6 +278,22 @@
         "stream": "release",
         "category": "소프트웨어·개발",
         "titleKo": "Token Pass now starts at $5 for up to $100 in tokens",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+        "source": "NASA",
+        "date": "2026-12-18 20:21",
+        "categoryId": "space",
+        "confidence": "A",
+        "stream": "release",
+        "category": "우주·통신",
+        "titleKo": "NASA 지원 미션으로 극저온 추진제 기술 테스트",
         "type": "출시·업데이트",
         "themes": [],
         "official": true,
@@ -363,6 +361,38 @@
     ],
     "voices": [],
     "analysis": [
+      {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "source": "TechCrunch",
+        "date": "2026-12-20 17:26",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "티모시 샬라메, AI 가드레일에 대한 호소로 SNL 마무리",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "source": "TechCrunch",
+        "date": "2026-12-20 16:10",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "a16z의 마틴 카사도(Martin Casado), AI 분야에서 큰 성공을 거두고 자신만의 웨스트월드(Westworld)를 구축하다",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -526,38 +556,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Cybersecurity leaders are not alright",
-        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-        "source": "TechCrunch",
-        "date": "2026-12-19 02:45",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "사이버 보안 리더들은 괜찮지 않습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Humble brings in $24M for its autonomous electric hauler - The Robot Report",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0F6M1VoOWNNMG9vREREOEltczZRWEVsVFZPYUxOTnk5eDNCUXRZNUxmZUpFWVFjdWZreDU0eGR3aUp4SHZtVUlTc0NWVXZjdS00Z2IxQUZ1cG13OGU2c0U1T0dacTU5ZHNKcXFPTUk1cEoyVFdXYkZNUjZZcDczMVhKWEZzd0twTUlXc1lGS3U?oc=5",
-        "source": "The Robot Report",
-        "date": "2026-12-19 01:48",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "Humble, 자율주행 전기 운반 차량으로 2,400만 달러 조달 - The Robot Report",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
@@ -662,6 +660,38 @@
     ]
   },
   "news": [
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "date": "2026-12-20 17:26",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "티모시 샬라메, AI 가드레일에 대한 호소로 SNL 마무리",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "date": "2026-12-20 16:10",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "a16z의 마틴 카사도(Martin Casado), AI 분야에서 큰 성공을 거두고 자신만의 웨스트월드(Westworld)를 구축하다",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
@@ -1135,24 +1165,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "date": "2026-12-18 22:19",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "source": "Ars Technica",
@@ -1248,24 +1260,6 @@
       "titleKo": "미 국무부, 사이버 보안 조사 중 시스템 오프라인 전환",
       "type": "뉴스·분석",
       "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "date": "2026-12-18 20:48",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "앤트로픽은 AI 개발 속도를 조절하고자 합니다. 월스트리트는 가속화에 베팅하고 있습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1988,11 +1982,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 44,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 9,
-    "checkedAt": "2026. 12. 21. 오전 12:00",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 21. 오전 3:33",
+    "mode": "매시간 공식 레이더"
   }
 }
