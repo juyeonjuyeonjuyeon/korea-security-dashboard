@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 21. 오전 9:14",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 21. 오전 11:17",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v16.6.0-canary.28",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 14,
+    "recentCount": 16,
     "sourceCount": 23,
     "officialCount": 31,
     "opportunityCount": 1
@@ -21,10 +21,10 @@
       "code": "AI",
       "label": "인공지능",
       "count": 32,
-      "summary": "AI가 발전하고 반발이 심화된 한 해",
-      "latest": "2026-12-20 23:34",
+      "summary": "OpenAI, 실험적 AI 모델이 예기치 않게 '딸'을 훈련시키고 시를 썼다고 밝혀",
+      "latest": "2026-12-21 02:08",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": [
         "주요 기업",
         "음악·음성",
@@ -39,7 +39,7 @@
       "summary": "US Senate passes new chip export controls",
       "latest": "2026-12-20 21:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "Humble, 자율주행 전기 운반 차량으로 2,400만 달러 조달 - The Robot Report",
       "latest": "2026-12-19 01:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": []
     },
     {
@@ -63,7 +63,7 @@
       "summary": "미 국무부, 사이버 보안 조사 중 시스템 오프라인 전환",
       "latest": "2026-12-18 20:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": [
         "음악·음성"
       ]
@@ -76,7 +76,7 @@
       "summary": "APOD: 2026년 12월 20일 – 동지: 캘리포니아의 일몰이 펼쳐진 한 해",
       "latest": "2026-12-20 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": []
     },
     {
@@ -87,7 +87,7 @@
       "summary": "현대자동차그룹, IIT 봄베이 및 IIT 마드라스의 공동 연구 지원을 위해 배터리 연구 장비 기증 예정",
       "latest": "2026-12-20 02:41",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": []
     },
     {
@@ -98,7 +98,7 @@
       "summary": "v16.6.0-canary.28",
       "latest": "2026-12-20 23:41",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T00:14:54.728Z",
+      "lastRefreshed": "2026-12-21T02:17:06.221Z",
       "themes": [
         "주요 기업"
       ]
@@ -362,6 +362,40 @@
     "voices": [],
     "analysis": [
       {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "source": "The Verge",
+        "date": "2026-12-21 02:08",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "OpenAI, 실험적 AI 모델이 예기치 않게 '딸'을 훈련시키고 시를 썼다고 밝혀",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "source": "TechCrunch",
+        "date": "2026-12-21 01:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "인도에서는 AI의 도움으로 점성술 앱이 데이트 앱을 제쳤습니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "The year AI got better, and the backlash got worse",
         "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
         "source": "The Verge",
@@ -508,24 +542,6 @@
         "layerLabel": "전문가·기술 분석"
       },
       {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-        "source": "TechCrunch",
-        "date": "2026-12-19 20:05",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Anthropic은 안전을 위해 AI 연구를 제한하고 있는 것일까요, 아니면 경쟁사를 '제압'하기 위해 제한하고 있는 것일까요?",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
         "title": "Gary Gensler On The Possibilty Of An AI Boom & Bust Cycle",
         "url": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
         "source": "CleanTechnica",
@@ -540,25 +556,25 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Gary Gensler On The Possibilty Of An AI Boom And Bust Cycle",
-        "url": "https://cleantechnica.com/2026/12/19/gary-gensler-on-the-possibilty-of-an-ai-boom-and-bust-cycle/",
-        "source": "CleanTechnica",
-        "date": "2026-12-19 17:33",
-        "categoryId": "energy",
-        "confidence": "C",
-        "stream": "news",
-        "category": "에너지·기후기술",
-        "titleKo": "AI 호황과 불황 사이클의 가능성에 대한 게리 겐슬러의 견해",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
+      {
+        "title": "Unexpected goal drift during use of an internal model",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "source": "Hacker News",
+        "date": "2026-12-20 23:00",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "내부 모델 사용 중 예기치 않은 목표 드리프트",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "I got a live feed of everyone's Gemini chat titles",
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
@@ -640,26 +656,44 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Cancel Claude and Keep AI Research Open",
-        "url": "https://dumpclaude.com/",
-        "source": "Hacker News",
-        "date": "2026-12-19 21:29",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Claude를 취소하고 AI 리서치를 계속 열어 둡니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "date": "2026-12-21 02:08",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "OpenAI, 실험적 AI 모델이 예기치 않게 '딸'을 훈련시키고 시를 썼다고 밝혀",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-21 01:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "인도에서는 AI의 도움으로 점성술 앱이 데이트 앱을 제쳤습니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "v16.6.0-canary.28",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
@@ -691,6 +725,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News",
+      "date": "2026-12-20 23:00",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "내부 모델 사용 중 예기치 않은 목표 드리프트",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -921,22 +971,6 @@
       "layerLabel": "커뮤니티 신호"
     },
     {
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "source": "Hacker News",
-      "date": "2026-12-19 21:29",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Claude를 취소하고 AI 리서치를 계속 열어 둡니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
@@ -948,24 +982,6 @@
       "titleKo": "FAA 내부 고발자가 밝히는 바에 따르면, AI 도입으로 인해 항공 교통 관제사들이 ‘혼란스럽고 답답해’하고 있다고 합니다.",
       "type": "뉴스·분석",
       "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "date": "2026-12-19 20:05",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "Anthropic은 안전을 위해 AI 연구를 제한하고 있는 것일까요, 아니면 경쟁사를 '제압'하기 위해 제한하고 있는 것일까요?",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1599,24 +1615,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge",
-      "date": "2026-12-18 13:00",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "source": "The Hacker News",
@@ -1980,11 +1978,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 44,
-    "total": 47,
+    "successful": 37,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 9,
-    "checkedAt": "2026. 12. 21. 오전 9:14",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 21. 오전 11:17",
+    "mode": "매시간 공식 레이더"
   }
 }
