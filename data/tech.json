@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 21. 오전 11:17",
+  "updatedAt": "2026. 12. 21. 오후 6:14",
   "updateMode": "공식 채널 매시간 점검",
-  "headline": "v16.6.0-canary.28",
+  "headline": "완료된 SARIF 업로드에 대한 코드 스캔 웹훅",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 16,
+    "recentCount": 17,
     "sourceCount": 23,
     "officialCount": 31,
-    "opportunityCount": 1
+    "opportunityCount": 2
   },
   "summary": [
-    "새 출시: v16.6.0-canary.28",
-    "창작 기술: ChatGPT’s Skydive voice control is now on Windows",
-    "행사·무료: What Is AI Token Abuse and How Can You Prevent It? - TechRepublic"
+    "새 출시: 완료된 SARIF 업로드에 대한 코드 스캔 웹훅",
+    "창작 기술: ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle",
+    "행사·무료: ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle"
   ],
   "categories": [
     {
@@ -21,13 +21,13 @@
       "code": "AI",
       "label": "인공지능",
       "count": 32,
-      "summary": "OpenAI, 실험적 AI 모델이 예기치 않게 '딸'을 훈련시키고 시를 썼다고 밝혀",
-      "latest": "2026-12-21 02:08",
+      "summary": "ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle",
+      "latest": "2026-12-21 03:09",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": [
         "주요 기업",
-        "음악·음성",
+        "미술·디자인",
         "기회"
       ]
     },
@@ -35,11 +35,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 3,
+      "count": 2,
       "summary": "US Senate passes new chip export controls",
       "latest": "2026-12-20 21:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "Humble, 자율주행 전기 운반 차량으로 2,400만 달러 조달 - The Robot Report",
       "latest": "2026-12-19 01:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": []
     },
     {
@@ -63,7 +63,7 @@
       "summary": "미 국무부, 사이버 보안 조사 중 시스템 오프라인 전환",
       "latest": "2026-12-18 20:48",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": [
         "음악·음성"
       ]
@@ -73,10 +73,10 @@
       "code": "SPACE",
       "label": "우주·통신",
       "count": 7,
-      "summary": "APOD: 2026년 12월 20일 – 동지: 캘리포니아의 일몰이 펼쳐진 한 해",
-      "latest": "2026-12-20 05:05",
+      "summary": "APOD: 2026년 12월 21일 – NGC 1365: 거대한 막대나선은하",
+      "latest": "2026-12-21 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": []
     },
     {
@@ -87,18 +87,18 @@
       "summary": "현대자동차그룹, IIT 봄베이 및 IIT 마드라스의 공동 연구 지원을 위해 배터리 연구 장비 기증 예정",
       "latest": "2026-12-20 02:41",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": []
     },
     {
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 23,
-      "summary": "v16.6.0-canary.28",
-      "latest": "2026-12-20 23:41",
+      "count": 24,
+      "summary": "완료된 SARIF 업로드에 대한 코드 스캔 웹훅",
+      "latest": "2026-12-21 08:46",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-21T02:17:06.221Z",
+      "lastRefreshed": "2026-12-21T09:14:14.040Z",
       "themes": [
         "주요 기업"
       ]
@@ -106,6 +106,72 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "Code scanning webhook for completed SARIF uploads",
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+        "source": "GitHub Changelog",
+        "date": "2026-12-21 08:46",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "완료된 SARIF 업로드에 대한 코드 스캔 웹훅",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+        "url": "https://mitncpulse.dev/",
+        "source": "Hacker News",
+        "date": "2026-12-21 05:59",
+        "categoryId": "software",
+        "confidence": "D",
+        "stream": "community",
+        "category": "소프트웨어·개발",
+        "titleKo": "48시간 만에 7,500개의 GitHub 저장소가 MITNC를 채택했습니다.",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+        "source": "NASA",
+        "date": "2026-12-21 05:05",
+        "categoryId": "space",
+        "confidence": "A",
+        "stream": "release",
+        "category": "우주·통신",
+        "titleKo": "APOD: 2026년 12월 21일 – NGC 1365: 거대한 막대나선은하",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+        "source": "Hacker News",
+        "date": "2026-12-21 00:50",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Anthropic의 개발자 반발이 공식적으로 GitHub 기록을 경신했습니다.",
+        "type": "오픈소스",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "v16.6.0-canary.28",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
@@ -233,75 +299,47 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-        "source": "NASA",
-        "date": "2026-12-18 23:22",
-        "categoryId": "space",
-        "confidence": "A",
-        "stream": "release",
-        "category": "우주·통신",
-        "titleKo": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "v3.74.1",
-        "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
-        "source": "GitHub · OpenAI Python",
-        "date": "2026-12-18 21:48",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "v3.74.1",
-        "type": "출시·업데이트",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Holiday bundle: $10 for Pro and Token Pass",
-        "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
-        "source": "Vercel Changelog",
-        "date": "2026-12-18 21:35",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "Holiday bundle: $10 for Pro and Token Pass",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Token Pass now starts at $5 for up to $100 in tokens",
-        "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
-        "source": "Vercel Changelog",
-        "date": "2026-12-18 21:30",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "Token Pass now starts at $5 for up to $100 in tokens",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
+      {
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+        "source": "Hacker News",
+        "date": "2026-12-21 03:09",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle",
+        "type": "행사",
+        "themes": [
+          "주요 기업",
+          "미술·디자인",
+          "기회"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "source": "Hacker News",
+        "date": "2026-12-21 01:58",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "EY 연구에 따르면 업무 프로세스를 재설계하지 않은 경우 AI의 가치가 상실되는 것으로 나타났습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "미술·디자인"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "ChatGPT’s Skydive voice control is now on Windows",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -340,6 +378,26 @@
       }
     ],
     "opportunities": [
+      {
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+        "source": "Hacker News",
+        "date": "2026-12-21 03:09",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle",
+        "type": "행사",
+        "themes": [
+          "주요 기업",
+          "미술·디자인",
+          "기회"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "What Is AI Token Abuse and How Can You Prevent It? - TechRepublic",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94LTNWQTI0WU44V0JCY1M4UDJOTmZWLVRCUTQ4YWFIYXpqd1ltZzFhckJPdGFqaUxPWVBicFFObENCbmI5Z1RRV3BGdGlUN0w2UlpQY3RBRUVmTF94MFhvVXRadUh6LTFiTHNTTg?oc=5",
@@ -560,63 +618,69 @@
     ],
     "community": [
       {
-        "title": "Unexpected goal drift during use of an internal model",
-        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+        "url": "https://mitncpulse.dev/",
         "source": "Hacker News",
-        "date": "2026-12-20 23:00",
-        "categoryId": "ai",
+        "date": "2026-12-21 05:59",
+        "categoryId": "software",
         "confidence": "D",
         "stream": "community",
-        "category": "인공지능",
-        "titleKo": "내부 모델 사용 중 예기치 않은 목표 드리프트",
-        "type": "뉴스·분석",
+        "category": "소프트웨어·개발",
+        "titleKo": "48시간 만에 7,500개의 GitHub 저장소가 MITNC를 채택했습니다.",
+        "type": "오픈소스",
         "themes": [],
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "I got a live feed of everyone's Gemini chat titles",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
         "source": "Hacker News",
-        "date": "2026-12-20 19:52",
+        "date": "2026-12-21 03:09",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "모든 사람의 Gemini 채팅 제목을 실시간으로 확인할 수 있습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
+        "titleKo": "ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle",
+        "type": "행사",
+        "themes": [
+          "주요 기업",
+          "미술·디자인",
+          "기회"
+        ],
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Ask HN: Future of AI?",
-        "url": "https://news.ycombinator.com/item?id=50977135",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
         "source": "Hacker News",
-        "date": "2026-12-20 14:12",
+        "date": "2026-12-21 01:58",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "Ask HN: Future of AI?",
+        "titleKo": "EY 연구에 따르면 업무 프로세스를 재설계하지 않은 경우 AI의 가치가 상실되는 것으로 나타났습니다.",
         "type": "뉴스·분석",
-        "themes": [],
+        "themes": [
+          "미술·디자인"
+        ],
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Block Anthropic traffic from your websites",
-        "url": "https://github.com/LEXUGE/robotic",
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
         "source": "Hacker News",
-        "date": "2026-12-20 12:37",
+        "date": "2026-12-21 01:45",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "웹사이트에서 Anthropic 트래픽 차단",
+        "titleKo": "AI 에이전트가 자체 목표를 추구하기 시작하자 OpenAI가 AI 실험을 중단하다",
         "type": "뉴스·분석",
         "themes": [
           "주요 기업"
@@ -626,33 +690,37 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-        "url": "https://github.com/gianklug/esp-dect",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
         "source": "Hacker News",
-        "date": "2026-12-20 02:43",
-        "categoryId": "chips",
+        "date": "2026-12-21 01:30",
+        "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "HN 소개: ESP-DECT, DECT 칩이 없는 $5짜리 ESP32-S3 기반 DECT 기지국",
+        "category": "인공지능",
+        "titleKo": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단",
         "type": "뉴스·분석",
-        "themes": [],
+        "themes": [
+          "주요 기업"
+        ],
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Don't pay Claude API rates",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
         "source": "Hacker News",
-        "date": "2026-12-19 22:47",
+        "date": "2026-12-21 00:50",
         "categoryId": "ai",
         "confidence": "D",
         "stream": "community",
         "category": "인공지능",
-        "titleKo": "Claude API 요금 지불 안 함",
-        "type": "뉴스·분석",
-        "themes": [],
+        "titleKo": "Anthropic의 개발자 반발이 공식적으로 GitHub 기록을 경신했습니다.",
+        "type": "오픈소스",
+        "themes": [
+          "주요 기업"
+        ],
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
@@ -660,6 +728,74 @@
     ]
   },
   "news": [
+    {
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "source": "GitHub Changelog",
+      "date": "2026-12-21 08:46",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "완료된 SARIF 업로드에 대한 코드 스캔 웹훅",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+      "url": "https://mitncpulse.dev/",
+      "source": "Hacker News",
+      "date": "2026-12-21 05:59",
+      "categoryId": "software",
+      "confidence": "D",
+      "stream": "community",
+      "category": "소프트웨어·개발",
+      "titleKo": "48시간 만에 7,500개의 GitHub 저장소가 MITNC를 채택했습니다.",
+      "type": "오픈소스",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "source": "NASA",
+      "date": "2026-12-21 05:05",
+      "categoryId": "space",
+      "confidence": "A",
+      "stream": "release",
+      "category": "우주·통신",
+      "titleKo": "APOD: 2026년 12월 21일 – NGC 1365: 거대한 막대나선은하",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "source": "Hacker News",
+      "date": "2026-12-21 03:09",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "ML 연구를 방지하기 위해 Anthropic이 설계한 Rattle",
+      "type": "행사",
+      "themes": [
+        "주요 기업",
+        "미술·디자인",
+        "기회"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -679,6 +815,60 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "Hacker News",
+      "date": "2026-12-21 01:58",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "EY 연구에 따르면 업무 프로세스를 재설계하지 않은 경우 AI의 가치가 상실되는 것으로 나타났습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "미술·디자인"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News",
+      "date": "2026-12-21 01:45",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "AI 에이전트가 자체 목표를 추구하기 시작하자 OpenAI가 AI 실험을 중단하다",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News",
+      "date": "2026-12-21 01:30",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Anthropic, Claude가 새로운 AI 모델 사전 학습에 사용되는 것을 차단",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch",
@@ -693,6 +883,24 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News",
+      "date": "2026-12-21 00:50",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Anthropic의 개발자 반발이 공식적으로 GitHub 기록을 경신했습니다.",
+      "type": "오픈소스",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "v16.6.0-canary.28",
@@ -727,22 +935,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "source": "Hacker News",
-      "date": "2026-12-20 23:00",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "내부 모델 사용 중 예기치 않은 목표 드리프트",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "source": "TechCrunch",
@@ -773,22 +965,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "date": "2026-12-20 19:52",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "모든 사람의 Gemini 채팅 제목을 실시간으로 확인할 수 있습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -823,40 +999,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "source": "Hacker News",
-      "date": "2026-12-20 14:12",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Ask HN: Future of AI?",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "Hacker News",
-      "date": "2026-12-20 12:37",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "웹사이트에서 Anthropic 트래픽 차단",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "source": "The Verge",
@@ -889,22 +1031,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "source": "Hacker News",
-      "date": "2026-12-20 02:43",
-      "categoryId": "chips",
-      "confidence": "D",
-      "stream": "community",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "HN 소개: ESP-DECT, DECT 칩이 없는 $5짜리 ESP32-S3 기반 DECT 기지국",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
@@ -953,22 +1079,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "date": "2026-12-19 22:47",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Claude API 요금 지불 안 함",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -1329,22 +1439,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "NASA Takes Quantum Communications to Skies",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "source": "NASA",
-      "date": "2026-12-18 19:22",
-      "categoryId": "space",
-      "confidence": "A",
-      "stream": "release",
-      "category": "우주·통신",
-      "titleKo": "NASA, 양자 통신을 하늘로 끌어올리다",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     },
     {
       "title": "GitHub Copilot models deprecated on December 18, 2026",
@@ -1863,22 +1957,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "source": "GitHub Changelog",
-      "date": "2026-12-18 00:58",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Copilot 사용 지표의 수정된 VS Code 에이전트 수",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face Blog",
@@ -1982,7 +2060,7 @@
     "total": 41,
     "configuredTotal": 37,
     "officialSources": 9,
-    "checkedAt": "2026. 12. 21. 오전 11:17",
+    "checkedAt": "2026. 12. 21. 오후 6:14",
     "mode": "매시간 공식 레이더"
   }
 }
