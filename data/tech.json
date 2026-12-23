@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 23. 오전 11:32",
+  "updatedAt": "2026. 12. 23. 오후 7:21",
   "updateMode": "공식 채널 매시간 점검",
-  "headline": "v3.76.0",
+  "headline": "v16.6.0-canary.30",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 63,
-    "sourceCount": 24,
-    "officialCount": 24,
+    "recentCount": 56,
+    "sourceCount": 23,
+    "officialCount": 26,
     "opportunityCount": 1
   },
   "summary": [
-    "새 출시: v3.76.0",
+    "새 출시: v16.6.0-canary.30",
     "창작 기술: NASA의 화성 오디세이 궤도선이 촬영한 마지막 이미지에는 큐리오시티가 탐사한 분화구가 포함되어 있습니다.",
     "행사·무료: 이제 웹 분석 사용자 지정 이벤트가 최대 64개의 속성을 지원합니다.",
     "인물 발언: 엔비디아, 위기 상황에서 기업 운영을 유지하기 위한 임시 팀 구성 - 로이터"
@@ -21,11 +21,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 27,
-      "summary": "Cloudflare의 책임감 있는 AI 페이지에서 더 이상 사용자의 데이터를 사용하여 LLM을 훈련시키지 않는다고 명시하지 않음",
-      "latest": "2026-12-23 00:28",
+      "count": 25,
+      "summary": "Anthropic의 에이전트 제어 및 모니터링 시스템에 대한 독립적 평가",
+      "latest": "2026-12-23 06:40",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": [
         "주요 기업"
       ]
@@ -38,7 +38,7 @@
       "summary": "Anthropic 연구 결과가 양자 컴퓨팅에 대한 우려를 완화하면서 비트코인 가격이 상승 - CNBC",
       "latest": "2026-12-22 23:17",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": [
         "주요 기업"
       ]
@@ -51,7 +51,7 @@
       "summary": "특별한 도우미: 헬리콥터 나무 가지치기 장치와 전기톱을 장착한 철도 로봇",
       "latest": "2026-12-22 20:54",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": []
     },
     {
@@ -62,7 +62,7 @@
       "summary": "해커들이 PyMilvus 릴리스 파이프라인을 악용하여 클라우드 및 AI 개발자 자격 증명을 노리는 사례",
       "latest": "2026-12-22 14:53",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": [
         "주요 기업"
       ]
@@ -72,10 +72,10 @@
       "code": "SPACE",
       "label": "우주·통신",
       "count": 19,
-      "summary": "NASA, 열 문제로 인해 우주 정거장에서 긴급 우주 유영 계획",
-      "latest": "2026-12-22 23:14",
+      "summary": "APOD: 2026년 12월 23일 – SNR G156.2+5.7에서 사라진 시체",
+      "latest": "2026-12-23 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -85,22 +85,22 @@
       "id": "energy",
       "code": "ENERGY",
       "label": "에너지·기후기술",
-      "count": 2,
-      "summary": "XPENG, 광저우에서 일반 대중을 대상으로 YOYO 로보택시 서비스 개시",
-      "latest": "2026-12-23 01:56",
+      "count": 3,
+      "summary": "로봇과 로보택시의 만남: 현대차그룹, 라스베이거스에서 모셔널의 자율주행 서비스 운영을 기념하는 캠페인 티저 공개",
+      "latest": "2026-12-23 02:38",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": []
     },
     {
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 21,
-      "summary": "v3.76.0",
-      "latest": "2026-12-23 00:37",
+      "count": 22,
+      "summary": "v16.6.0-canary.30",
+      "latest": "2026-12-23 10:08",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-23T02:32:31.000Z",
+      "lastRefreshed": "2026-12-23T10:21:05.948Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -109,6 +109,72 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "v16.6.0-canary.30",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
+        "source": "GitHub · Next.js",
+        "date": "2026-12-23 10:08",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v16.6.0-canary.30",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "v16.6.0-canary.32",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+        "source": "GitHub · Next.js",
+        "date": "2026-12-23 08:09",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v16.6.0-canary.32",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+        "source": "NASA",
+        "date": "2026-12-23 05:05",
+        "categoryId": "space",
+        "confidence": "A",
+        "stream": "release",
+        "category": "우주·통신",
+        "titleKo": "APOD: 2026년 12월 23일 – SNR G156.2+5.7에서 사라진 시체",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "v3.76.1",
+        "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+        "source": "GitHub · OpenAI Python",
+        "date": "2026-12-23 03:12",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v3.76.1",
+        "type": "출시·업데이트",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "v3.76.0",
         "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
@@ -123,22 +189,6 @@
         "themes": [
           "주요 기업"
         ],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "v16.6.0-canary.32",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
-        "source": "GitHub · Next.js",
-        "date": "2026-12-22 23:17",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "v16.6.0-canary.32",
-        "type": "출시·업데이트",
-        "themes": [],
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
@@ -256,56 +306,6 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "v2.25.0",
-        "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
-        "source": "GitHub · Anthropic SDK",
-        "date": "2026-12-22 18:33",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "v2.25.0",
-        "type": "출시·업데이트",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "How we built UDP flood protection for Cloudflare Realtime",
-        "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-        "source": "Cloudflare Blog",
-        "date": "2026-12-22 18:28",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "Cloudflare Realtime을 위한 UDP 플러드 방지 기능을 구축한 방법",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-        "source": "Cloudflare Blog",
-        "date": "2026-12-22 17:10",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "최전선에서 얻은 교훈: AI 기반 사이버 공격으로부터 방어하기",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
@@ -368,15 +368,15 @@
         "layerLabel": "주요 언론 확인"
       },
       {
-        "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg.com",
+        "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
-        "source": "Bloomberg.com",
+        "source": "Bloomberg",
         "date": "2026-12-22 15:35",
         "categoryId": "chips",
         "confidence": "C",
         "stream": "people",
         "category": "반도체·컴퓨팅",
-        "titleKo": "젠슨 황, 엔비디아가 비상 사태를 대비한 승계 계획을 수립했다고 밝힘 - Bloomberg.com",
+        "titleKo": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg",
         "type": "인물 발언",
         "themes": [
           "주요 기업"
@@ -387,6 +387,22 @@
       }
     ],
     "analysis": [
+      {
+        "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+        "url": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
+        "source": "CleanTechnica",
+        "date": "2026-12-23 02:38",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "로봇과 로보택시의 만남: 현대차그룹, 라스베이거스에서 모셔널의 자율주행 서비스 운영을 기념하는 캠페인 티저 공개",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
         "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
@@ -570,27 +586,27 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
+      }
+    ],
+    "community": [
       {
-        "title": "Mathematicians challenge OpenAI to show its receipts",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-        "source": "The Verge",
-        "date": "2026-12-22 19:54",
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "source": "Hacker News",
+        "date": "2026-12-23 06:40",
         "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
+        "confidence": "D",
+        "stream": "community",
         "category": "인공지능",
-        "titleKo": "수학자들이 OpenAI에 영수증 공개를 요구하다",
+        "titleKo": "Anthropic의 에이전트 제어 및 모니터링 시스템에 대한 독립적 평가",
         "type": "뉴스·분석",
         "themes": [
           "주요 기업"
         ],
         "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      }
-    ],
-    "community": [
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
         "url": "https://news.ycombinator.com/item?id=51016411",
@@ -617,6 +633,22 @@
         "stream": "community",
         "category": "인공지능",
         "titleKo": "AI는 이전에 알려진 것보다 기후에 더 나쁜 영향을 미칩니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "My challenge to everyone making TLA+ model checkers",
+        "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+        "source": "Hacker News",
+        "date": "2026-12-22 20:30",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "TLA+ 모델 검사기를 만드는 모든 사람에게 드리는 도전 과제",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -658,42 +690,110 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "I do not consent to be governed by AI corporations",
-        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-        "source": "Hacker News",
-        "date": "2026-12-22 19:28",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "저는 AI 기업의 지배를 받는 데 동의하지 않습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Ask HN: Are you going to stop using Claude at work?",
-        "url": "https://news.ycombinator.com/item?id=51010756",
-        "source": "Hacker News",
-        "date": "2026-12-22 18:13",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "HN에 질문하기: 직장에서 Claude 사용을 중단할 예정이신가요?",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "v16.6.0-canary.30",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
+      "source": "GitHub · Next.js",
+      "date": "2026-12-23 10:08",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v16.6.0-canary.30",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "v16.6.0-canary.32",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+      "source": "GitHub · Next.js",
+      "date": "2026-12-23 08:09",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v16.6.0-canary.32",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "Hacker News",
+      "date": "2026-12-23 06:40",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Anthropic의 에이전트 제어 및 모니터링 시스템에 대한 독립적 평가",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "NASA",
+      "date": "2026-12-23 05:05",
+      "categoryId": "space",
+      "confidence": "A",
+      "stream": "release",
+      "category": "우주·통신",
+      "titleKo": "APOD: 2026년 12월 23일 – SNR G156.2+5.7에서 사라진 시체",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "v3.76.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+      "source": "GitHub · OpenAI Python",
+      "date": "2026-12-23 03:12",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v3.76.1",
+      "type": "출시·업데이트",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+      "url": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
+      "source": "CleanTechnica",
+      "date": "2026-12-23 02:38",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "로봇과 로보택시의 만남: 현대차그룹, 라스베이거스에서 모셔널의 자율주행 서비스 운영을 기념하는 캠페인 티저 공개",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
       "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
@@ -777,22 +877,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "v16.6.0-canary.32",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
-      "source": "GitHub · Next.js",
-      "date": "2026-12-22 23:17",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v16.6.0-canary.32",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     },
     {
       "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
@@ -1043,6 +1127,22 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "source": "Hacker News",
+      "date": "2026-12-22 20:30",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "TLA+ 모델 검사기를 만드는 모든 사람에게 드리는 도전 과제",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
       "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "source": "NASA",
@@ -1167,22 +1267,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "Hacker News",
-      "date": "2026-12-22 19:28",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "저는 AI 기업의 지배를 받는 데 동의하지 않습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "v2.25.0",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
       "source": "GitHub · Anthropic SDK",
@@ -1215,22 +1299,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "source": "Hacker News",
-      "date": "2026-12-22 18:13",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "HN에 질문하기: 직장에서 Claude 사용을 중단할 예정이신가요?",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -1417,15 +1485,15 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg.com",
+      "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-22 15:35",
       "categoryId": "chips",
       "confidence": "C",
       "stream": "people",
       "category": "반도체·컴퓨팅",
-      "titleKo": "젠슨 황, 엔비디아가 비상 사태를 대비한 승계 계획을 수립했다고 밝힘 - Bloomberg.com",
+      "titleKo": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies - Bloomberg",
       "type": "인물 발언",
       "themes": [
         "주요 기업"
@@ -1515,22 +1583,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "v16.6.0-canary.30",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
-      "source": "GitHub · Next.js",
-      "date": "2026-12-22 13:09",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "v16.6.0-canary.30",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
       "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
       "source": "The Hacker News",
@@ -1563,6 +1615,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Vercel Sandbox deletion now waits for shutdown",
+      "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+      "source": "Vercel Changelog",
+      "date": "2026-12-22 11:51",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "Vercel Sandbox deletion now waits for shutdown",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
     },
     {
       "title": "AI in science: 5 existential questions, answered",
@@ -1781,22 +1849,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "source": "NASA",
-      "date": "2026-12-21 23:43",
-      "categoryId": "space",
-      "confidence": "A",
-      "stream": "release",
-      "category": "우주·통신",
-      "titleKo": "큐리오시티 블로그, 솔 5104~5110: '발레 그란데'의 퇴적학적 특징 촬영",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "v16.6.0-canary.29",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.29",
       "source": "GitHub · Next.js",
@@ -1985,66 +2037,14 @@
       "official": false,
       "sourceLayer": "verified",
       "layerLabel": "주요 언론 확인"
-    },
-    {
-      "title": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source": "Ars Technica",
-      "date": "2026-12-21 21:08",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "AI가 우리보다 더 똑똑해질 수 있다면, 여전히 인간을 특별하게 만드는 것은 무엇일까요?",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "What’s new in AI infrastructure and orchestration in December - Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEJLWXRCYmZVWWdnRnoyMUh4dWktaWJEV1NJenBuRTNfMWQyd1RXTkx0V0wycnJFbmxxNHFnZFBsWFZKdl9SN1dXUjFTbVJ4Q1VYbjZCM0ZPMWNDcmRoM3R3ZmZNTUt4TE9vdHpEQTZFSF9oUXg5aXVZWEZhTGVJeURWOXBJaHF4MzE0N21TMW0tZmNTTUtXT19MUl8?oc=5",
-      "source": "Google Cloud",
-      "date": "2026-12-21 20:46",
-      "categoryId": "software",
-      "confidence": "C",
-      "stream": "news",
-      "category": "소프트웨어·개발",
-      "titleKo": "12월 AI 인프라 및 오케스트레이션의 새로운 소식 - Google Cloud",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Tl9Eel9oX3N1dkpxNEI5QnpMV09fSzBFQ1ZaUnhCY1QtZE5XOW1uSXZITk8wdHYtZjFsN3gzenNhRkZXNGsxUnFxcnBCM2pDaE1HdUtRS0RrMUU?oc=5",
-      "source": "BBC",
-      "date": "2026-12-21 20:46",
-      "categoryId": "ai",
-      "confidence": "B",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "마이크로소프트 사장, 새로운 AI 모델로 인해 발생하는 '지속적으로 증가하는 세금' 지적 - BBC",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "verified",
-      "layerLabel": "주요 언론 확인"
     }
   ],
   "sourceHealth": {
-    "successful": 37,
+    "successful": 36,
     "total": 41,
     "configuredTotal": 37,
     "officialSources": 7,
-    "checkedAt": "2026. 12. 23. 오전 11:32",
+    "checkedAt": "2026. 12. 23. 오후 7:21",
     "mode": "매시간 공식 레이더"
   }
 }
