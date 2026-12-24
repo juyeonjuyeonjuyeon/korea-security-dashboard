@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 24. 오전 10:12",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 24. 오후 12:25",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v0.50.0",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 52,
+    "recentCount": 50,
     "sourceCount": 23,
     "officialCount": 29,
     "opportunityCount": 1
@@ -21,11 +21,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 27,
-      "summary": "v0.50.0",
-      "latest": "2026-12-23 23:44",
+      "count": 26,
+      "summary": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "latest": "2026-12-23 23:53",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -39,7 +39,7 @@
       "summary": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "latest": "2026-12-23 20:02",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,7 +52,7 @@
       "summary": "럭셔리 전기차와 로보택시가 나란히 탄생하는 루시드 공장 내부",
       "latest": "2026-12-23 14:24",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
       "themes": []
     },
     {
@@ -63,7 +63,7 @@
       "summary": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
       "latest": "2026-12-23 21:15",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
       "themes": [
         "주요 기업"
       ]
@@ -76,7 +76,7 @@
       "summary": "큐리오시티 블로그, 5111~5124솔: 화성에서 즐거운 연말연시 보내기",
       "latest": "2026-12-23 22:42",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -86,12 +86,14 @@
       "id": "energy",
       "code": "ENERGY",
       "label": "에너지·기후기술",
-      "count": 5,
-      "summary": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas",
-      "latest": "2026-12-23 18:20",
+      "count": 6,
+      "summary": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+      "latest": "2026-12-24 03:05",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
-      "themes": []
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
+      "themes": [
+        "주요 기업"
+      ]
     },
     {
       "id": "software",
@@ -101,7 +103,7 @@
       "summary": "Vercel Drives are now accessible without a Sandbox",
       "latest": "2026-12-23 20:52",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-24T01:12:38.329Z",
+      "lastRefreshed": "2026-12-24T03:25:20.575Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -404,6 +406,40 @@
     ],
     "analysis": [
       {
+        "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+        "url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
+        "source": "CleanTechnica",
+        "date": "2026-12-24 03:05",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+        "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
+        "source": "CleanTechnica",
+        "date": "2026-12-24 01:36",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
         "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
         "source": "TechCrunch",
@@ -575,43 +611,25 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-        "source": "Ars Technica",
-        "date": "2026-12-23 17:22",
-        "categoryId": "chips",
-        "confidence": "C",
-        "stream": "news",
-        "category": "반도체·컴퓨팅",
-        "titleKo": "트럼프 전 대통령이 '대규모 무역 전쟁'을 경고하면서 2027년에는 반도체 부족 사태가 더욱 악화될 것으로 예상됩니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-        "source": "MIT Technology Review",
-        "date": "2026-12-23 17:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "연방 감시 카메라 영상이 국경 사망 사건의 진상을 밝힐 수 있습니다. 하지만 현지 수사관들은 이를 볼 수 없습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
+      {
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "source": "Hacker News",
+        "date": "2026-12-23 23:53",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
         "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
@@ -695,28 +713,60 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Tell HN: Anthropic doesn't need you forever",
-        "url": "https://news.ycombinator.com/item?id=51025030",
-        "source": "Hacker News",
-        "date": "2026-12-23 16:13",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Tell HN: Anthropic doesn't need you forever",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+      "url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
+      "source": "CleanTechnica",
+      "date": "2026-12-24 03:05",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+      "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
+      "source": "CleanTechnica",
+      "date": "2026-12-24 01:36",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "date": "2026-12-23 23:53",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "v0.50.0",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
@@ -1169,24 +1219,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "source": "Hacker News",
-      "date": "2026-12-23 16:13",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Tell HN: Anthropic doesn't need you forever",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
@@ -1693,22 +1725,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "PJM Energy Auction Caps at Record High Energy Prices",
-      "url": "https://cleantechnica.com/2026/12/22/pjm-energy-auction-caps-at-record-high-energy-prices/",
-      "source": "CleanTechnica",
-      "date": "2026-12-22 22:43",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "PJM 에너지 경매, 사상 최고 수준의 에너지 가격으로 상한에 도달",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
       "source": "NASA",
@@ -2043,30 +2059,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-22 13:10",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "다운로드: 올해 최악의 기술과 생물학의 AI 평가",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 33,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 8,
-    "checkedAt": "2026. 12. 24. 오전 10:12",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 24. 오후 12:25",
+    "mode": "매시간 공식 레이더"
   }
 }
