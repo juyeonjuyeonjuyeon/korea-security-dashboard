@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 26. 오전 1:12",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 26. 오전 5:37",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "APOD: 2026년 12월 25일 – 별 형성 영역 S106: 천상의 눈 천사",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 22,
+    "recentCount": 18,
     "sourceCount": 24,
     "officialCount": 22,
     "opportunityCount": 1
   },
   "summary": [
     "새 출시: APOD: 2026년 12월 25일 – 별 형성 영역 S106: 천상의 눈 천사",
-    "창작 기술: OpenAI Codex가 이제 MIDI, 악보 및 코드를 통해 오리지널 음악을 작곡하는 것을 거부합니다.",
+    "창작 기술: Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
     "행사·무료: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "인물 발언: AI now smarter than humans in some ways, says Sam Altman. Should it be capped? - Forbes India"
   ],
@@ -22,13 +22,12 @@
       "code": "AI",
       "label": "인공지능",
       "count": 29,
-      "summary": "(왜) AI 모델은 부정직한가요?",
-      "latest": "2026-12-25 05:00",
+      "summary": "추론 협업은 사용자가 제어하는 AI입니다.",
+      "latest": "2026-12-25 15:49",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.864Z",
       "themes": [
         "주요 기업",
-        "음악·음성",
         "영상"
       ]
     },
@@ -40,7 +39,7 @@
       "summary": "트럼프 전 대통령이 '대규모 무역 전쟁'을 경고하면서 2027년에는 반도체 부족 사태가 더욱 악화될 것으로 예상됩니다.",
       "latest": "2026-12-23 17:22",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.864Z",
       "themes": [
         "주요 기업"
       ]
@@ -53,7 +52,7 @@
       "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China - Nikkei Asia",
       "latest": "2026-12-24 16:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.864Z",
       "themes": []
     },
     {
@@ -61,11 +60,12 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 8,
-      "summary": "PaperCut, 인터넷에 연결된 NG/MF 서버를 겨냥한 AI 생성 공격에 대해 경고",
-      "latest": "2026-12-24 16:02",
+      "summary": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
+      "latest": "2026-12-25 15:53",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.864Z",
       "themes": [
+        "미술·디자인",
         "주요 기업"
       ]
     },
@@ -73,11 +73,11 @@
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
-      "count": 13,
-      "summary": "APOD: 2026년 12월 25일 – 별 형성 영역 S106: 천상의 눈 천사",
-      "latest": "2026-12-25 05:05",
+      "count": 14,
+      "summary": "새로운 색상 공간, Evenlab",
+      "latest": "2026-12-25 05:54",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.865Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -91,7 +91,7 @@
       "summary": "2개월이 지난 지금, 테슬라의 로보택시는 여전히 주당 20%씩 성장하고 있을까요?",
       "latest": "2026-12-25 04:34",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.865Z",
       "themes": [
         "주요 기업"
       ]
@@ -100,11 +100,11 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 19,
+      "count": 18,
       "summary": "구석기 시대 개발자(2022)",
       "latest": "2026-12-25 13:35",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T16:12:17.206Z",
+      "lastRefreshed": "2026-12-25T20:37:19.865Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -310,23 +310,22 @@
     ],
     "creative": [
       {
-        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "url": "https://github.com/openai/codex/issues/70477",
-        "source": "Hacker News",
-        "date": "2026-12-24 20:02",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "OpenAI Codex가 이제 MIDI, 악보 및 코드를 통해 오리지널 음악을 작곡하는 것을 거부합니다.",
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News",
+        "date": "2026-12-25 15:53",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
         "type": "뉴스·분석",
         "themes": [
-          "주요 기업",
-          "음악·음성"
+          "미술·디자인"
         ],
         "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
       },
       {
         "title": "Building vgpu, a WebGPU library designed by and for agents",
@@ -405,6 +404,24 @@
       }
     ],
     "analysis": [
+      {
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News",
+        "date": "2026-12-25 15:53",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "미술·디자인"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "(Why) Are AI Models Dishonest?",
         "url": "https://arxiv.org/abs/2612.37768",
@@ -588,25 +605,43 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-        "source": "The Verge",
-        "date": "2026-12-24 16:13",
-        "categoryId": "software",
-        "confidence": "C",
-        "stream": "news",
-        "category": "소프트웨어·개발",
-        "titleKo": "Rabbit R1, OS3 소프트웨어 개편으로 '재탄생'",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
+      {
+        "title": "Inference Cooperative is AI under users' control",
+        "url": "https://docs.inference.coop/",
+        "source": "Hacker News",
+        "date": "2026-12-25 15:49",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "추론 협업은 사용자가 제어하는 AI입니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "source": "Hacker News",
+        "date": "2026-12-25 15:34",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "HN에 질문하기: Anthropic은 RL 환경을 구축하기 위해 Claude 추적 정보를 사용하지 않기로 선택한 사용자의 정보를 사용하나요?",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
@@ -640,6 +675,22 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
+        "title": "Evenlab, a new color space",
+        "url": "https://meetevenlab.vercel.app/",
+        "source": "Hacker News",
+        "date": "2026-12-25 05:54",
+        "categoryId": "space",
+        "confidence": "D",
+        "stream": "community",
+        "category": "우주·통신",
+        "titleKo": "새로운 색상 공간, Evenlab",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "Zerotier Data Security Incident",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
         "source": "Hacker News",
@@ -654,63 +705,62 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-        "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-        "source": "Hacker News",
-        "date": "2026-12-24 22:16",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Anthropic은 $265.62를 받고 48시간 후에 제 계정을 차단했으며, 환불을 거부했습니다 [pdf]",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "url": "https://github.com/openai/codex/issues/70477",
-        "source": "Hacker News",
-        "date": "2026-12-24 20:02",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "OpenAI Codex가 이제 MIDI, 악보 및 코드를 통해 오리지널 음악을 작곡하는 것을 거부합니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업",
-          "음악·음성"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "The App Store and the end of software scarcity",
-        "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-        "source": "Hacker News",
-        "date": "2026-12-24 17:56",
-        "categoryId": "software",
-        "confidence": "D",
-        "stream": "community",
-        "category": "소프트웨어·개발",
-        "titleKo": "앱 스토어와 소프트웨어 부족 현상의 종식",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25 15:53",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "미술·디자인"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "date": "2026-12-25 15:49",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "추론 협업은 사용자가 제어하는 AI입니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "date": "2026-12-25 15:34",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "HN에 질문하기: Anthropic은 RL 환경을 구축하기 위해 Claude 추적 정보를 사용하지 않기로 선택한 사용자의 정보를 사용하나요?",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
@@ -737,6 +787,22 @@
       "stream": "community",
       "category": "소프트웨어·개발",
       "titleKo": "The Grug Brained Developer",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "source": "Hacker News",
+      "date": "2026-12-25 05:54",
+      "categoryId": "space",
+      "confidence": "D",
+      "stream": "community",
+      "category": "우주·통신",
+      "titleKo": "새로운 색상 공간, Evenlab",
       "type": "뉴스·분석",
       "themes": [],
       "official": false,
@@ -942,43 +1008,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-24 22:16",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Anthropic은 $265.62를 받고 48시간 후에 제 계정을 차단했으며, 환불을 거부했습니다 [pdf]",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "date": "2026-12-24 20:02",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "OpenAI Codex가 이제 MIDI, 악보 및 코드를 통해 오리지널 음악을 작곡하는 것을 거부합니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업",
-        "음악·음성"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "Automations cron trigger and more in Copilot for JetBrains",
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "source": "GitHub Changelog",
@@ -1009,22 +1038,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "The App Store and the end of software scarcity",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "source": "Hacker News",
-      "date": "2026-12-24 17:56",
-      "categoryId": "software",
-      "confidence": "D",
-      "stream": "community",
-      "category": "소프트웨어·개발",
-      "titleKo": "앱 스토어와 소프트웨어 부족 현상의 종식",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
@@ -1858,22 +1871,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23 15:29",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "공격자가 AI를 사용하여 5개의 게임 및 소프트웨어 다운로드 사이트를 탈취해 Windows 악성 소프트웨어를 유포하다",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space - NASA (.gov)",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10Q2FTWE9EU0pZNTcweHpDRU5zYXM1NWpfZzF6MnB1X2Y4cUJjUjJ5WnZNQmN6NVdqd3RhVnJMREVfM1NzZmFEckUxaGtqUWt1WVFJYUkyMVZTVEVjY3dNajVoVVp3N2w3bkZFREg4U3JoZlhveEZV?oc=5",
       "source": "NASA (.gov)",
@@ -2047,11 +2044,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 37,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 7,
-    "checkedAt": "2026. 12. 26. 오전 1:12",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 26. 오전 5:37",
+    "mode": "매시간 공식 레이더"
   }
 }
