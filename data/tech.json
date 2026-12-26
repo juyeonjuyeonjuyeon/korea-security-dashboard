@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 26. 오전 5:37",
-  "updateMode": "공식 채널 매시간 점검",
-  "headline": "APOD: 2026년 12월 25일 – 별 형성 영역 S106: 천상의 눈 천사",
+  "updatedAt": "2026. 12. 26. 오전 9:57",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "headline": "v16.6.0-canary.36",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 18,
+    "recentCount": 19,
     "sourceCount": 24,
-    "officialCount": 22,
+    "officialCount": 23,
     "opportunityCount": 1
   },
   "summary": [
-    "새 출시: APOD: 2026년 12월 25일 – 별 형성 영역 S106: 천상의 눈 천사",
+    "새 출시: v16.6.0-canary.36",
     "창작 기술: Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
     "행사·무료: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "인물 발언: AI now smarter than humans in some ways, says Sam Altman. Should it be capped? - Forbes India"
@@ -22,10 +22,10 @@
       "code": "AI",
       "label": "인공지능",
       "count": 29,
-      "summary": "추론 협업은 사용자가 제어하는 AI입니다.",
-      "latest": "2026-12-25 15:49",
+      "summary": "2026년은 AI 페이스 퀴팅이 유행한 해였습니다.",
+      "latest": "2026-12-25 23:25",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T20:37:19.864Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -39,7 +39,7 @@
       "summary": "트럼프 전 대통령이 '대규모 무역 전쟁'을 경고하면서 2027년에는 반도체 부족 사태가 더욱 악화될 것으로 예상됩니다.",
       "latest": "2026-12-23 17:22",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T20:37:19.864Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": [
         "주요 기업"
       ]
@@ -52,18 +52,18 @@
       "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China - Nikkei Asia",
       "latest": "2026-12-24 16:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T20:37:19.864Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": []
     },
     {
       "id": "cyber",
       "code": "CYBER",
       "label": "사이버보안",
-      "count": 8,
-      "summary": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
-      "latest": "2026-12-25 15:53",
+      "count": 9,
+      "summary": "인터폴 주도 사이버 사기 단속 작전, 1억 4,200만 달러 압수 및 용의자 5,760명 식별",
+      "latest": "2026-12-25 22:10",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T20:37:19.864Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -73,11 +73,11 @@
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
-      "count": 14,
-      "summary": "새로운 색상 공간, Evenlab",
-      "latest": "2026-12-25 05:54",
+      "count": 13,
+      "summary": "우주비행사들이 ISS 수리를 위해 크리스마스 이브에 우주 유영을 실시하다",
+      "latest": "2026-12-25 18:32",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T20:37:19.865Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -91,7 +91,7 @@
       "summary": "2개월이 지난 지금, 테슬라의 로보택시는 여전히 주당 20%씩 성장하고 있을까요?",
       "latest": "2026-12-25 04:34",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-25T20:37:19.865Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": [
         "주요 기업"
       ]
@@ -101,10 +101,10 @@
       "code": "DEV",
       "label": "소프트웨어·개발",
       "count": 18,
-      "summary": "구석기 시대 개발자(2022)",
-      "latest": "2026-12-25 13:35",
+      "summary": "v16.6.0-canary.36",
+      "latest": "2026-12-25 23:46",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-25T20:37:19.865Z",
+      "lastRefreshed": "2026-12-26T00:57:40.649Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -113,6 +113,22 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "v16.6.0-canary.36",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
+        "source": "GitHub · Next.js",
+        "date": "2026-12-25 23:46",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v16.6.0-canary.36",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
         "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
@@ -123,6 +139,22 @@
         "stream": "release",
         "category": "우주·통신",
         "titleKo": "APOD: 2026년 12월 25일 – 별 형성 영역 S106: 천상의 눈 천사",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "Kimi K3.2 Flash now available on AI Gateway",
+        "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+        "source": "Vercel Changelog",
+        "date": "2026-12-25 00:00",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "Kimi K3.2 Flash가 이제 AI Gateway에서 제공됩니다.",
         "type": "출시·업데이트",
         "themes": [],
         "official": true,
@@ -274,38 +306,6 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-        "source": "NASA",
-        "date": "2026-12-23 22:42",
-        "categoryId": "space",
-        "confidence": "A",
-        "stream": "release",
-        "category": "우주·통신",
-        "titleKo": "큐리오시티 블로그, 5111~5124솔: 화성에서 즐거운 연말연시 보내기",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Vercel Drives are now accessible without a Sandbox",
-        "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
-        "source": "Vercel Changelog",
-        "date": "2026-12-23 20:52",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "Vercel Drives are now accessible without a Sandbox",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
@@ -404,6 +404,38 @@
       }
     ],
     "analysis": [
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "source": "TechCrunch",
+        "date": "2026-12-25 23:25",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "2026년은 AI 페이스 퀴팅이 유행한 해였습니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "source": "The Hacker News",
+        "date": "2026-12-25 22:10",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "인터폴 주도 사이버 사기 단속 작전, 1억 4,200만 달러 압수 및 용의자 5,760명 식별",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
         "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -571,43 +603,43 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
+      }
+    ],
+    "community": [
       {
-        "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
-        "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
-        "source": "CleanTechnica",
-        "date": "2026-12-24 17:50",
-        "categoryId": "energy",
-        "confidence": "C",
-        "stream": "news",
-        "category": "에너지·기후기술",
-        "titleKo": "테슬라 모델 3와 트랙터 트레일러 간 치명적인 충돌 사고로 인한 부당 사망 소송",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "source": "Hacker News",
+        "date": "2026-12-25 19:58",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "앤트로픽 직원이 규칙 및 가드레일에 대한 Opus 5.6의 편집증을 확인했습니다.",
         "type": "뉴스·분석",
         "themes": [
           "주요 기업"
         ],
         "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
       },
       {
-        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-        "source": "TechCrunch",
-        "date": "2026-12-24 16:38",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Maven Pet은 반려견의 생체 신호를 추적하여 AI로 분석할 수 있도록 해줍니다.",
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "source": "Hacker News",
+        "date": "2026-12-25 18:32",
+        "categoryId": "space",
+        "confidence": "D",
+        "stream": "community",
+        "category": "우주·통신",
+        "titleKo": "우주비행사들이 ISS 수리를 위해 크리스마스 이브에 우주 유영을 실시하다",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      }
-    ],
-    "community": [
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Inference Cooperative is AI under users' control",
         "url": "https://docs.inference.coop/",
@@ -643,6 +675,22 @@
         "layerLabel": "커뮤니티 신호"
       },
       {
+        "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+        "url": "https://news.ycombinator.com/item?id=51050386",
+        "source": "Hacker News",
+        "date": "2026-12-25 15:19",
+        "categoryId": "cyber",
+        "confidence": "D",
+        "stream": "community",
+        "category": "사이버보안",
+        "titleKo": "HN에 질문하기: 사이버 공격 및 데이터 유출 – 어떻게 대처하시나요?",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
         "source": "Hacker News",
@@ -657,58 +705,92 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "The Grug Brained Developer",
-        "url": "https://grugbrain.dev/",
-        "source": "Hacker News",
-        "date": "2026-12-25 13:35",
-        "categoryId": "software",
-        "confidence": "D",
-        "stream": "community",
-        "category": "소프트웨어·개발",
-        "titleKo": "The Grug Brained Developer",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Evenlab, a new color space",
-        "url": "https://meetevenlab.vercel.app/",
-        "source": "Hacker News",
-        "date": "2026-12-25 05:54",
-        "categoryId": "space",
-        "confidence": "D",
-        "stream": "community",
-        "category": "우주·통신",
-        "titleKo": "새로운 색상 공간, Evenlab",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Zerotier Data Security Incident",
-        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "source": "Hacker News",
-        "date": "2026-12-25 02:49",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Zerotier Data Security Incident",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "v16.6.0-canary.36",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
+      "source": "GitHub · Next.js",
+      "date": "2026-12-25 23:46",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v16.6.0-canary.36",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-25 23:25",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "2026년은 AI 페이스 퀴팅이 유행한 해였습니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25 22:10",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "인터폴 주도 사이버 사기 단속 작전, 1억 4,200만 달러 압수 및 용의자 5,760명 식별",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "date": "2026-12-25 19:58",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "앤트로픽 직원이 규칙 및 가드레일에 대한 Opus 5.6의 편집증을 확인했습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "date": "2026-12-25 18:32",
+      "categoryId": "space",
+      "confidence": "D",
+      "stream": "community",
+      "category": "우주·통신",
+      "titleKo": "우주비행사들이 ISS 수리를 위해 크리스마스 이브에 우주 유영을 실시하다",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -762,6 +844,22 @@
       "layerLabel": "커뮤니티 신호"
     },
     {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "source": "Hacker News",
+      "date": "2026-12-25 15:19",
+      "categoryId": "cyber",
+      "confidence": "D",
+      "stream": "community",
+      "category": "사이버보안",
+      "titleKo": "HN에 질문하기: 사이버 공격 및 데이터 유출 – 어떻게 대처하시나요?",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
       "source": "Hacker News",
@@ -771,38 +869,6 @@
       "stream": "community",
       "category": "소프트웨어·개발",
       "titleKo": "구석기 시대 개발자(2022)",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "The Grug Brained Developer",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News",
-      "date": "2026-12-25 13:35",
-      "categoryId": "software",
-      "confidence": "D",
-      "stream": "community",
-      "category": "소프트웨어·개발",
-      "titleKo": "The Grug Brained Developer",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "source": "Hacker News",
-      "date": "2026-12-25 05:54",
-      "categoryId": "space",
-      "confidence": "D",
-      "stream": "community",
-      "category": "우주·통신",
-      "titleKo": "새로운 색상 공간, Evenlab",
       "type": "뉴스·분석",
       "themes": [],
       "official": false,
@@ -940,22 +1006,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "source": "Hacker News",
-      "date": "2026-12-25 02:49",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Zerotier Data Security Incident",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
       "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
       "source": "CleanTechnica",
@@ -972,6 +1022,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "source": "Vercel Changelog",
+      "date": "2026-12-25 00:00",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "Kimi K3.2 Flash가 이제 AI Gateway에서 제공됩니다.",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
     },
     {
       "title": "v16.6.0-canary.35",
@@ -1605,24 +1671,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23 19:36",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "type": "오픈소스",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Tesla delivers its first Cybercab to a private customer",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "source": "TechCrunch",
@@ -1652,24 +1700,6 @@
       "titleKo": "NASA, 아르테미스 III 로켓 테스트 준비 및 우주선 제작 진행 - NASA(.gov)",
       "type": "뉴스·분석",
       "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "date": "2026-12-23 18:51",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1855,22 +1885,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "MCP Observability now shows response sizes",
-      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
-      "source": "Vercel Changelog",
-      "date": "2026-12-23 15:39",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "MCP Observability now shows response sizes",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space - NASA (.gov)",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10Q2FTWE9EU0pZNTcweHpDRU5zYXM1NWpfZzF6MnB1X2Y4cUJjUjJ5WnZNQmN6NVdqd3RhVnJMREVfM1NzZmFEckUxaGtqUWt1WVFJYUkyMVZTVEVjY3dNajVoVVp3N2w3bkZFREg4U3JoZlhveEZV?oc=5",
       "source": "NASA (.gov)",
@@ -2023,32 +2037,14 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "SpaceX completes first full recovery of Starship rocket - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0TlNFMjBqUkI2eVNfNWFaVGk0VVp0QU5vcXNxckpZeEdzR2wwVktOOUQxNjc3MG1POVNpdzRfQlk0SWpWMnJXUE0zYWtUczFVbERGd0pxdzU?oc=5",
-      "source": "BBC",
-      "date": "2026-12-23 01:19",
-      "categoryId": "space",
-      "confidence": "B",
-      "stream": "news",
-      "category": "우주·통신",
-      "titleKo": "SpaceX completes first full recovery of Starship rocket - BBC",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "verified",
-      "layerLabel": "주요 언론 확인"
     }
   ],
   "sourceHealth": {
-    "successful": 37,
-    "total": 41,
+    "successful": 43,
+    "total": 47,
     "configuredTotal": 37,
     "officialSources": 7,
-    "checkedAt": "2026. 12. 26. 오전 5:37",
-    "mode": "매시간 공식 레이더"
+    "checkedAt": "2026. 12. 26. 오전 9:57",
+    "mode": "하루 2회 전체 수집"
   }
 }
