@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 27. 오후 10:32",
-  "updateMode": "공식 채널 매시간 점검",
+  "updatedAt": "2026. 12. 28. 오전 12:50",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
   "headline": "APOD: 2026년 12월 27일: 망유 폭포 위 쌍둥이자리 유성우",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 17,
+    "recentCount": 16,
     "sourceCount": 24,
     "officialCount": 22,
     "opportunityCount": 1
@@ -21,11 +21,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 30,
+      "count": 29,
       "summary": "일본의 올해의 단어는 AI로 인해 일자리를 잃는 것을 의미하는 'gyurareru'입니다.",
       "latest": "2026-12-27 09:16",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": [
         "미술·디자인",
         "주요 기업",
@@ -36,11 +36,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 1,
-      "summary": "트럼프 전 대통령이 '대규모 무역 전쟁'을 경고하면서 2027년에는 반도체 부족 사태가 더욱 악화될 것으로 예상됩니다.",
-      "latest": "2026-12-23 17:22",
+      "count": 2,
+      "summary": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
+      "latest": "2026-12-26 15:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": []
     },
     {
@@ -51,7 +51,7 @@
       "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China - Nikkei Asia",
       "latest": "2026-12-24 16:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": []
     },
     {
@@ -62,7 +62,7 @@
       "summary": "인터폴 주도 사이버 사기 단속 작전, 1억 4,200만 달러 압수 및 용의자 5,760명 식별",
       "latest": "2026-12-25 22:10",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -76,7 +76,7 @@
       "summary": "APOD: 2026년 12월 27일: 망유 폭포 위 쌍둥이자리 유성우",
       "latest": "2026-12-27 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -90,7 +90,7 @@
       "summary": "XPENG 요요, 비즈니스 클래스 수준의 로보택시 서비스 제공",
       "latest": "2026-12-27 04:11",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": [
         "주요 기업"
       ]
@@ -103,7 +103,7 @@
       "summary": "Dither는 크리에이티브 코딩을 위한 프로그래밍 언어입니다.",
       "latest": "2026-12-27 03:57",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T13:32:52.504Z",
+      "lastRefreshed": "2026-12-27T15:50:11.679Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -536,6 +536,22 @@
         "layerLabel": "전문가·기술 분석"
       },
       {
+        "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+        "url": "https://spectrum.ieee.org/analog-ai-chips",
+        "source": "IEEE Spectrum",
+        "date": "2026-12-26 15:00",
+        "categoryId": "chips",
+        "confidence": "C",
+        "stream": "news",
+        "category": "반도체·컴퓨팅",
+        "titleKo": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "Quoting Sholto Douglas, Anthropic",
         "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
         "source": "Simon Willison",
@@ -597,22 +613,6 @@
         "stream": "analysis",
         "category": "인공지능",
         "titleKo": "이동 중인 선박의 롤링 위성 스케줄링을 위한 점진적 관측 기회 생성",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-        "url": "https://arxiv.org/abs/2612.39856",
-        "source": "arXiv cs.AI",
-        "date": "2026-12-26 05:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "analysis",
-        "category": "인공지능",
-        "titleKo": "BV-SALA 절감 계층: 대규모 언어 모델 애플리케이션의 비용 절감에 대한 검증 가능한 측정(오픈 코어 에디션)",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -990,6 +990,22 @@
       "stream": "news",
       "category": "인공지능",
       "titleKo": "Disrupt Startup Battlefield에 참가한 농업, 식품, 에너지, 친환경 기술 분야의 18개 유망 스타트업",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "source": "IEEE Spectrum",
+      "date": "2026-12-26 15:00",
+      "categoryId": "chips",
+      "confidence": "C",
+      "stream": "news",
+      "category": "반도체·컴퓨팅",
+      "titleKo": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
       "type": "뉴스·분석",
       "themes": [],
       "official": false,
@@ -2024,32 +2040,14 @@
       "official": false,
       "sourceLayer": "verified",
       "layerLabel": "주요 언론 확인"
-    },
-    {
-      "title": "Anthropic AI agents could bypass safety controls, report warns - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
-      "source": "BBC",
-      "date": "2026-12-23 12:36",
-      "categoryId": "ai",
-      "confidence": "B",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "안트로픽 AI 에이전트가 안전 통제를 우회할 수 있다는 보고서의 경고 - BBC",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "verified",
-      "layerLabel": "주요 언론 확인"
     }
   ],
   "sourceHealth": {
-    "successful": 37,
-    "total": 41,
+    "successful": 41,
+    "total": 47,
     "configuredTotal": 37,
     "officialSources": 6,
-    "checkedAt": "2026. 12. 27. 오후 10:32",
-    "mode": "매시간 공식 레이더"
+    "checkedAt": "2026. 12. 28. 오전 12:50",
+    "mode": "하루 2회 전체 수집"
   }
 }
