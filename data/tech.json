@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 27. 오전 9:24",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
-  "headline": "v16.6.0-canary.37",
+  "updatedAt": "2026. 12. 27. 오후 2:56",
+  "updateMode": "공식 채널 매시간 점검",
+  "headline": "이제 AI Gateway에서 자동 라우팅을 사용할 수 있습니다.",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 20,
+    "recentCount": 15,
     "sourceCount": 24,
     "officialCount": 22,
     "opportunityCount": 1
   },
   "summary": [
-    "새 출시: v16.6.0-canary.37",
+    "새 출시: 이제 AI Gateway에서 자동 라우팅을 사용할 수 있습니다.",
     "창작 기술: 나노 의료 기초 모델의 설계 및 분석",
     "행사·무료: SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "인물 발언: AI now smarter than humans in some ways, says Sam Altman. Should it be capped? - Forbes India"
@@ -22,10 +22,10 @@
       "code": "AI",
       "label": "인공지능",
       "count": 31,
-      "summary": "북한의 암호화폐 해킹은 AI와 사회 공학에 의해 이루어지는 것으로 알려져 있습니다.",
-      "latest": "2026-12-26 21:30",
+      "summary": "미국 법안, 특정 AI 모델 다운로드 시 신원 확인 의무화",
+      "latest": "2026-12-26 23:38",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": [
         "주요 기업",
         "미술·디자인",
@@ -40,7 +40,7 @@
       "summary": "트럼프 전 대통령이 '대규모 무역 전쟁'을 경고하면서 2027년에는 반도체 부족 사태가 더욱 악화될 것으로 예상됩니다.",
       "latest": "2026-12-23 17:22",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": []
     },
     {
@@ -51,7 +51,7 @@
       "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China - Nikkei Asia",
       "latest": "2026-12-24 16:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": []
     },
     {
@@ -62,7 +62,7 @@
       "summary": "인터폴 주도 사이버 사기 단속 작전, 1억 4,200만 달러 압수 및 용의자 5,760명 식별",
       "latest": "2026-12-25 22:10",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -76,7 +76,7 @@
       "summary": "Disrupt Startup Battlefield에 참가한 자동차, 운송, 우주, 방위 기술 분야의 유망 스타트업 17곳",
       "latest": "2026-12-26 16:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -87,10 +87,10 @@
       "code": "ENERGY",
       "label": "에너지·기후기술",
       "count": 6,
-      "summary": "2개월이 지난 지금, 테슬라의 로보택시는 여전히 주당 20%씩 성장하고 있을까요?",
-      "latest": "2026-12-25 04:34",
+      "summary": "XPENG 요요, 비즈니스 클래스 로보택시 서비스 제공",
+      "latest": "2026-12-27 04:11",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": [
         "주요 기업"
       ]
@@ -100,10 +100,10 @@
       "code": "DEV",
       "label": "소프트웨어·개발",
       "count": 18,
-      "summary": "v16.6.0-canary.37",
+      "summary": "이제 AI Gateway에서 자동 라우팅을 사용할 수 있습니다.",
       "latest": "2026-12-26 23:44",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-27T00:24:30.631Z",
+      "lastRefreshed": "2026-12-27T05:56:52.565Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -112,6 +112,22 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "Auto Routing is now available on AI Gateway",
+        "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+        "source": "Vercel Changelog",
+        "date": "2026-12-26 23:44",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "이제 AI Gateway에서 자동 라우팅을 사용할 수 있습니다.",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "v16.6.0-canary.37",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
@@ -289,24 +305,6 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "Building vgpu, a WebGPU library designed by and for agents",
-        "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
-        "source": "Vercel Changelog",
-        "date": "2026-12-24 07:00",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "에이전트를 위해 에이전트에 의해 설계된 WebGPU 라이브러리인 vgpu 구축",
-        "type": "출시·업데이트",
-        "themes": [
-          "미술·디자인"
-        ],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
@@ -423,6 +421,40 @@
       }
     ],
     "analysis": [
+      {
+        "title": "XPENG YoYo Offers Business Class Robotaxi Service",
+        "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+        "source": "CleanTechnica",
+        "date": "2026-12-27 04:11",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "XPENG 요요, 비즈니스 클래스 로보택시 서비스 제공",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+        "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+        "source": "CleanTechnica",
+        "date": "2026-12-27 03:24",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "SpaceX는 다른 어떤 기업보다 빠르게 데이터 센터를 구축하고 있습니다. 이들이 기후에 도움이 될까요, 아니면 해가 될까요?",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -586,41 +618,25 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-        "url": "https://arxiv.org/abs/2612.39937",
-        "source": "arXiv cs.AI",
-        "date": "2026-12-26 05:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "analysis",
-        "category": "인공지능",
-        "titleKo": "대규모 언어 모델을 위한 정책 기반 자동화 레드팀 프레임워크",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "source": "TechCrunch",
-        "date": "2026-12-25 23:25",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "2026년은 AI 페이스 퀴팅이 유행한 해였습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
+      {
+        "title": "US bill would require identity checks to download certain AI models",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "source": "Hacker News",
+        "date": "2026-12-26 23:38",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "미국 법안, 특정 AI 모델 다운로드 시 신원 확인 의무화",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Ask HN: How are you hoping to build a business in the AI era?",
         "url": "https://news.ycombinator.com/item?id=51063812",
@@ -704,26 +720,60 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "We are investigating a security incident affecting the Gem platform",
-        "url": "https://status.gem.com",
-        "source": "Hacker News",
-        "date": "2026-12-26 14:28",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Gem 플랫폼에 영향을 미치는 보안 사고를 조사하고 있습니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "XPENG YoYo Offers Business Class Robotaxi Service",
+      "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+      "source": "CleanTechnica",
+      "date": "2026-12-27 04:11",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "XPENG 요요, 비즈니스 클래스 로보택시 서비스 제공",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+      "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+      "source": "CleanTechnica",
+      "date": "2026-12-27 03:24",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "SpaceX는 다른 어떤 기업보다 빠르게 데이터 센터를 구축하고 있습니다. 이들이 기후에 도움이 될까요, 아니면 해가 될까요?",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Auto Routing is now available on AI Gateway",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "source": "Vercel Changelog",
+      "date": "2026-12-26 23:44",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "이제 AI Gateway에서 자동 라우팅을 사용할 수 있습니다.",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
     {
       "title": "v16.6.0-canary.37",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
@@ -739,6 +789,22 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News",
+      "date": "2026-12-26 23:38",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "미국 법안, 특정 AI 모델 다운로드 시 신원 확인 의무화",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -905,22 +971,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com",
-      "source": "Hacker News",
-      "date": "2026-12-26 14:28",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Gem 플랫폼에 영향을 미치는 보안 사고를 조사하고 있습니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -1653,22 +1703,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
-      "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
-      "source": "CleanTechnica",
-      "date": "2026-12-24 01:36",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "v0.50.0",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
       "source": "GitHub · ComfyUI",
@@ -1756,22 +1790,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Vercel Drives are now accessible without a Sandbox",
-      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
-      "source": "Vercel Changelog",
-      "date": "2026-12-23 20:52",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Vercel Drives are now accessible without a Sandbox",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation/",
       "source": "Cloudflare Blog",
@@ -1829,22 +1847,6 @@
       "stream": "news",
       "category": "인공지능",
       "titleKo": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas",
-      "url": "https://cleantechnica.com/2026/12/23/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas/",
-      "source": "CleanTechnica",
-      "date": "2026-12-23 18:20",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas",
       "type": "뉴스·분석",
       "themes": [],
       "official": false,
@@ -2053,11 +2055,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 37,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 6,
-    "checkedAt": "2026. 12. 27. 오전 9:24",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 27. 오후 2:56",
+    "mode": "매시간 공식 레이더"
   }
 }
