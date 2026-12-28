@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 28. 오전 9:41",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 28. 오전 11:54",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v16.6.0-canary.38",
   "metrics": {
     "articleCount": 80,
@@ -25,7 +25,7 @@
       "summary": "Google, Gemini가 암호화를 약화시키는 것을 방지하기 위한 가드레일 추가 예정",
       "latest": "2026-12-27 19:32",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": [
         "주요 기업",
         "기회",
@@ -40,7 +40,7 @@
       "summary": "트럼프, 공화당에 반도체 수출 법안이 대만 공격을 '불가피하게' 만들 것이라고 경고",
       "latest": "2026-12-27 22:15",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": []
     },
     {
@@ -51,7 +51,7 @@
       "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China - Nikkei Asia",
       "latest": "2026-12-24 16:12",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": []
     },
     {
@@ -62,7 +62,7 @@
       "summary": "보다폰, \"사이버 공격으로 일부 고객에 대한 제한적인 정보가 유출됐다\"고 밝혀",
       "latest": "2026-12-27 17:18",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": [
         "미술·디자인",
         "주요 기업"
@@ -76,7 +76,7 @@
       "summary": "APOD: 2026년 12월 27일: 망유 폭포 위 쌍둥이자리 유성우",
       "latest": "2026-12-27 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": [
         "주요 기업",
         "기회"
@@ -86,11 +86,11 @@
       "id": "energy",
       "code": "ENERGY",
       "label": "에너지·기후기술",
-      "count": 6,
-      "summary": "XPENG 요요, 비즈니스 클래스 수준의 로보택시 서비스 제공",
-      "latest": "2026-12-27 04:11",
+      "count": 7,
+      "summary": "Linux 기반 M4 Max: 최대 2.8배 긴 배터리 수명",
+      "latest": "2026-12-28 00:56",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": [
         "주요 기업"
       ]
@@ -99,11 +99,11 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 20,
+      "count": 19,
       "summary": "v16.6.0-canary.38",
       "latest": "2026-12-27 23:53",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-28T00:41:07.083Z",
+      "lastRefreshed": "2026-12-28T02:54:25.053Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -642,6 +642,22 @@
     ],
     "community": [
       {
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "source": "Hacker News",
+        "date": "2026-12-28 00:56",
+        "categoryId": "energy",
+        "confidence": "D",
+        "stream": "community",
+        "category": "에너지·기후기술",
+        "titleKo": "Linux 기반 M4 Max: 최대 2.8배 긴 배터리 수명",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "AI debt insurance cost surges to record level",
         "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
         "source": "Hacker News",
@@ -651,6 +667,22 @@
         "stream": "community",
         "category": "인공지능",
         "titleKo": "AI 부채 보험료가 사상 최고 수준으로 급등",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Things AI won't do in 2027",
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "Hacker News",
+        "date": "2026-12-27 19:18",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "2027년에 AI가 하지 않을 일",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -704,44 +736,26 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-        "url": "https://tinyapps.org/",
-        "source": "Hacker News",
-        "date": "2026-12-27 13:45",
-        "categoryId": "software",
-        "confidence": "D",
-        "stream": "community",
-        "category": "소프트웨어·개발",
-        "titleKo": "Tinyapps.org: Windows 및 Mac용 <1.44MB 소프트웨어 카탈로그",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "source": "Hacker News",
-        "date": "2026-12-27 13:29",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Nvidia의 AI 칩은 2023년 1%에서 증가한 전 세계 EUV 용량의 6~9%를 사용합니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "date": "2026-12-28 00:56",
+      "categoryId": "energy",
+      "confidence": "D",
+      "stream": "community",
+      "category": "에너지·기후기술",
+      "titleKo": "Linux 기반 M4 Max: 최대 2.8배 긴 배터리 수명",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "v16.6.0-canary.38",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
@@ -803,6 +817,22 @@
       "stream": "community",
       "category": "인공지능",
       "titleKo": "AI 부채 보험료가 사상 최고 수준으로 급등",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "Hacker News",
+      "date": "2026-12-27 19:18",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "2027년에 AI가 하지 않을 일",
       "type": "뉴스·분석",
       "themes": [],
       "official": false,
@@ -885,40 +915,6 @@
       "titleKo": "Gemini를 위한 전용 암호 분석 보호 장치",
       "type": "뉴스·분석",
       "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "date": "2026-12-27 13:45",
-      "categoryId": "software",
-      "confidence": "D",
-      "stream": "community",
-      "category": "소프트웨어·개발",
-      "titleKo": "Tinyapps.org: Windows 및 Mac용 <1.44MB 소프트웨어 카탈로그",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "date": "2026-12-27 13:29",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Nvidia의 AI 칩은 2023년 1%에서 증가한 전 세계 EUV 용량의 6~9%를 사용합니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
       "official": false,
       "sourceLayer": "community",
       "layerLabel": "커뮤니티 신호"
@@ -2066,11 +2062,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 37,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 6,
-    "checkedAt": "2026. 12. 28. 오전 9:41",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 28. 오전 11:54",
+    "mode": "매시간 공식 레이더"
   }
 }
