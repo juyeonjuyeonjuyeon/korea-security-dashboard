@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 29. 오후 12:30",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
-  "headline": "v16.6.0-canary.39",
+  "updatedAt": "2026. 12. 29. 오후 1:41",
+  "updateMode": "공식 채널 매시간 점검",
+  "headline": "해커들이 Ansible Galaxy를 침해하고 사용자의 GitHub OAuth 토큰을 겨냥한 코드를 심었습니다.",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 32,
+    "recentCount": 33,
     "sourceCount": 24,
     "officialCount": 21,
     "opportunityCount": 1
   },
   "summary": [
-    "새 출시: v16.6.0-canary.39",
+    "새 출시: 해커들이 Ansible Galaxy를 침해하고 사용자의 GitHub OAuth 토큰을 겨냥한 코드를 심었습니다.",
     "창작 기술: 대규모 음악 축제에서의 모기 흡혈 선호도",
     "행사·무료: Claude에서 부정행위 방지 테스트 제거하기",
     "인물 발언: AI now smarter than humans in some ways, says Sam Altman. Should it be capped? - Forbes India"
@@ -25,7 +25,7 @@
       "summary": "Claude에서 부정행위 방지 테스트 제거하기",
       "latest": "2026-12-29 01:18",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": [
         "기회",
         "주요 기업",
@@ -40,7 +40,7 @@
       "summary": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
       "latest": "2026-12-26 15:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": []
     },
     {
@@ -51,7 +51,7 @@
       "summary": "2026년 가장 인기 있는 로봇 관련 이야기 10가지",
       "latest": "2026-12-28 20:03",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": []
     },
     {
@@ -59,13 +59,12 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 9,
-      "summary": "⚡ 요약: iPhone 0-Day, Halo2Shell, 검열되지 않은 AI 모델, W3C 침해, Coinbase 해킹 등",
-      "latest": "2026-12-28 17:00",
+      "summary": "보안팀이 AI에 작업 대신 목표를 부여하면 어떻게 될까요?",
+      "latest": "2026-12-29 03:18",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": [
-        "주요 기업",
-        "미술·디자인"
+        "주요 기업"
       ]
     },
     {
@@ -76,7 +75,7 @@
       "summary": "NASA, 아르테미스 협정 파트너들이 달 탐사에 가속도를 붙입니다",
       "latest": "2026-12-28 20:58",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": [
         "주요 기업"
       ]
@@ -89,7 +88,7 @@
       "summary": "Envision Energy, DHL과 파트너십을 맺고 튀르키예의 풍력 발전 O&M(운영 및 유지보수) 공급망 역량 강화",
       "latest": "2026-12-29 00:00",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": [
         "주요 기업"
       ]
@@ -102,7 +101,7 @@
       "summary": "v16.6.0-canary.39",
       "latest": "2026-12-28 23:45",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-29T03:30:07.847Z",
+      "lastRefreshed": "2026-12-29T04:41:15.426Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -111,6 +110,22 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "source": "The Hacker News",
+        "date": "2026-12-29 03:17",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "해커들이 Ansible Galaxy를 침해하고 사용자의 GitHub OAuth 토큰을 겨냥한 코드를 심었습니다.",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "v16.6.0-canary.39",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
@@ -288,22 +303,6 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "v16.6.0-canary.36",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
-        "source": "GitHub · Next.js",
-        "date": "2026-12-25 23:46",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "v16.6.0-canary.36",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
@@ -335,24 +334,6 @@
         "stream": "analysis",
         "category": "인공지능",
         "titleKo": "나노 의료 기초 모델의 설계 및 분석",
-        "type": "뉴스·분석",
-        "themes": [
-          "미술·디자인"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-        "source": "The Hacker News",
-        "date": "2026-12-25 15:53",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
         "type": "뉴스·분석",
         "themes": [
           "미술·디자인"
@@ -419,6 +400,38 @@
       }
     ],
     "analysis": [
+      {
+        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+        "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+        "source": "The Hacker News",
+        "date": "2026-12-29 03:18",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "보안팀이 AI에 작업 대신 목표를 부여하면 어떻게 될까요?",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "source": "The Hacker News",
+        "date": "2026-12-29 03:17",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "해커들이 Ansible Galaxy를 침해하고 사용자의 GitHub OAuth 토큰을 겨냥한 코드를 심었습니다.",
+        "type": "오픈소스",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye",
         "url": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/",
@@ -580,40 +593,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-        "source": "The Hacker News",
-        "date": "2026-12-28 15:47",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "OpenAI와 Anthropic에 이어 Google도 암호화 해독을 위한 Gemini 사용을 금지",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Big scientific publisher down for five days due to cybersecurity incident",
-        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-        "source": "Ars Technica",
-        "date": "2026-12-28 15:13",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "사이버 보안 사고로 인해 대형 과학 출판사가 5일간 운영 중단",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
@@ -722,6 +701,38 @@
     ]
   },
   "news": [
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29 03:18",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "보안팀이 AI에 작업 대신 목표를 부여하면 어떻게 될까요?",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29 03:17",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "해커들이 Ansible Galaxy를 침해하고 사용자의 GitHub OAuth 토큰을 겨냥한 코드를 심었습니다.",
+      "type": "오픈소스",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
@@ -1577,40 +1588,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25 22:10",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "인터폴 주도 사이버 사기 단속 작전, 1억 4,200만 달러 압수 및 용의자 5,760명 식별",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25 15:53",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "Adminer가 치명적인 사전 인증 RCE 결함을 수정했지만, 공식 Docker 이미지는 여전히 취약한 버전을 제공하고 있습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "미술·디자인"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
       "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
       "source": "CleanTechnica",
@@ -2044,11 +2021,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 6,
-    "checkedAt": "2026. 12. 29. 오후 12:30",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 29. 오후 1:41",
+    "mode": "매시간 공식 레이더"
   }
 }
