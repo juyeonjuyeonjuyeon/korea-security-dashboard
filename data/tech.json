@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 31. 오전 1:47",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 31. 오전 2:44",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "눈 덮인 시카고",
   "metrics": {
     "articleCount": 80,
@@ -12,7 +12,7 @@
   },
   "summary": [
     "새 출시: 눈 덮인 시카고",
-    "창작 기술: Datasette 동영상 어드벤트 캘린더 회고",
+    "창작 기술: 터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
     "인물 발언: Beyond AI breakthroughs: Satya Nadella says technology must make people's lives better - CNBC TV18"
   ],
   "categories": [
@@ -20,11 +20,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 31,
+      "count": 30,
       "summary": "Google 문서에서 AI 팝업을 없애는 방법",
       "latest": "2026-12-30 15:27",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": [
         "주요 기업",
         "영상",
@@ -39,7 +39,7 @@
       "summary": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
       "latest": "2026-12-26 15:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": []
     },
     {
@@ -50,18 +50,18 @@
       "summary": "2026년 10억 달러 이상의 가치를 지닌 10건의 로봇 공학 투자 거래",
       "latest": "2026-12-29 22:19",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": []
     },
     {
       "id": "cyber",
       "code": "CYBER",
       "label": "사이버보안",
-      "count": 9,
-      "summary": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "latest": "2026-12-30 02:38",
+      "count": 10,
+      "summary": "2026년 최악의 해킹, 침해 및 사이버 공격",
+      "latest": "2026-12-30 17:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": [
         "주요 기업"
       ]
@@ -74,7 +74,7 @@
       "summary": "눈 덮인 시카고",
       "latest": "2026-12-30 16:33",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": [
         "주요 기업"
       ]
@@ -87,7 +87,7 @@
       "summary": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
       "latest": "2026-12-30 03:47",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": [
         "주요 기업"
       ]
@@ -100,7 +100,7 @@
       "summary": "v16.6.0-canary.40",
       "latest": "2026-12-29 23:44",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T16:47:03.537Z",
+      "lastRefreshed": "2026-12-30T17:44:07.136Z",
       "themes": [
         "영상",
         "주요 기업"
@@ -308,6 +308,24 @@
     ],
     "creative": [
       {
+        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "source": "Hacker News",
+        "date": "2026-12-30 13:37",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
+        "type": "뉴스·분석",
+        "themes": [
+          "영상"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "Datasette video advent calendar retrospective",
         "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
         "source": "Simon Willison",
@@ -324,24 +342,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "We have forgotten that privacy is a means, not a goal [video]",
-        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-        "source": "Hacker News",
-        "date": "2026-12-29 19:14",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "우리는 프라이버시가 목적이 아니라 수단이라는 사실을 잊었습니다[동영상]",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       },
       {
         "title": "Design and Analysis of Nano Medical Foundation Models",
@@ -382,6 +382,22 @@
       }
     ],
     "analysis": [
+      {
+        "title": "The worst hacks, breaches, and cyberattacks of 2026",
+        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "source": "TechCrunch",
+        "date": "2026-12-30 17:05",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "2026년 최악의 해킹, 침해 및 사이버 공격",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "How to get the AI pop-ups in your Google Docs to go away",
         "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -565,27 +581,27 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "source": "The Verge",
-        "date": "2026-12-29 23:02",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "메타의 AI 책임자가 인간을 '멍청하다'고 표현하고 인간이 일하지 않는 AI 이후 사회를 예측했습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
+      {
+        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "source": "Hacker News",
+        "date": "2026-12-30 13:37",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
+        "type": "뉴스·분석",
+        "themes": [
+          "영상"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
@@ -665,28 +681,26 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "We have forgotten that privacy is a means, not a goal [video]",
-        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-        "source": "Hacker News",
-        "date": "2026-12-29 19:14",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "우리는 프라이버시가 목적이 아니라 수단이라는 사실을 잊었습니다[동영상]",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "date": "2026-12-30 17:05",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "2026년 최악의 해킹, 침해 및 사이버 공격",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "Snowy Chicago",
       "url": "https://www.nasa.gov/image-article/snowy-chicago/",
@@ -754,6 +768,24 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "source": "Hacker News",
+      "date": "2026-12-30 13:37",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
+      "type": "뉴스·분석",
+      "themes": [
+        "영상"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
@@ -1136,24 +1168,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "source": "Hacker News",
-      "date": "2026-12-29 19:14",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "우리는 프라이버시가 목적이 아니라 수단이라는 사실을 잊었습니다[동영상]",
-      "type": "뉴스·분석",
-      "themes": [
-        "영상"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "SpaceX Asks to Launch Satellite Network for Moon Communications - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNYa2o2c3lHZjBRSFF3SnNjcnhmOXotWVVoNXdwck9pS1NBSE4wUTVwWVFYSDM1MGNjeV9hZVcwaE9vMklaa2dqeDh3cGVVWkdiUDBuYkZvekRjZ2FwUTJsVnk1djM0N1R1ZzZodnJpVnMyLW9vbzZtWUE1LW1NaGgwNGlVWkRXZUlhdm9JamhoUFZRYlZ0XzZVZ3BuNTVzTnNNTlBMdGVIT0t2bTNiWlVPMk8?oc=5",
       "source": "Bloomberg.com",
@@ -1221,22 +1235,6 @@
       "themes": [
         "주요 기업"
       ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "date": "2026-12-29 15:45",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "2027년에는 AI 사용 비용이 저렴해지고 구축 비용이 높아질 것입니다.",
-      "type": "뉴스·분석",
-      "themes": [],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -2013,11 +2011,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 4,
-    "checkedAt": "2026. 12. 31. 오전 1:47",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 31. 오전 2:44",
+    "mode": "매시간 공식 레이더"
   }
 }
