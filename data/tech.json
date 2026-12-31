@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 31. 오전 10:31",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2026. 12. 31. 오후 3:42",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v16.6.0-canary.41",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 25,
+    "recentCount": 24,
     "sourceCount": 24,
     "officialCount": 17,
     "opportunityCount": 0
   },
   "summary": [
     "새 출시: v16.6.0-canary.41",
-    "창작 기술: 터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
+    "창작 기술: Datasette 동영상 어드벤트 캘린더 회고",
     "인물 발언: Beyond AI breakthroughs: Satya Nadella says technology must make people's lives better - CNBC TV18"
   ],
   "categories": [
@@ -21,13 +21,12 @@
       "code": "AI",
       "label": "인공지능",
       "count": 30,
-      "summary": "이런 AI의 미래를 바란 사람은 아무도 없었습니다.",
-      "latest": "2026-12-30 20:14",
+      "summary": "Anthropic Claude Desktop 개인정보 보호 집단 소송 고소장",
+      "latest": "2026-12-31 05:56",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
       "themes": [
         "주요 기업",
-        "영상",
         "미술·디자인"
       ]
     },
@@ -39,7 +38,7 @@
       "summary": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
       "latest": "2026-12-28 08:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
       "themes": []
     },
     {
@@ -50,7 +49,7 @@
       "summary": "데모가 출시되지 않는 이유: Anyware Robotics의 물리적 AI 배포 엔진 내부 살펴보기",
       "latest": "2026-12-30 21:19",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
       "themes": []
     },
     {
@@ -58,10 +57,10 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 10,
-      "summary": "AI 지원 해커들이 Halo2Shell 공개 몇 주 전에 HaloPSA 티켓 API를 악용했습니다.",
-      "latest": "2026-12-31 01:14",
+      "summary": "NSA, CISA, AI 발견 후 3가지 암호화 시스템에 대한 즉각적인 조치 촉구",
+      "latest": "2026-12-31 02:17",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
       "themes": [
         "주요 기업"
       ]
@@ -74,7 +73,7 @@
       "summary": "2026년 NASA 엔지니어링 및 안전 센터 명예상",
       "latest": "2026-12-30 20:20",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
       "themes": [
         "주요 기업"
       ]
@@ -84,13 +83,11 @@
       "code": "ENERGY",
       "label": "에너지·기후기술",
       "count": 6,
-      "summary": "토요타의 기술 개발: 로봇 기술 및 공장 자동화",
-      "latest": "2026-12-30 20:51",
+      "summary": "아다니의 배터리 구축 주도로 인도의 태양광 발전 설비 증가율이 28%로 사상 최고치를 기록하다",
+      "latest": "2026-12-31 02:55",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
-      "themes": [
-        "주요 기업"
-      ]
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
+      "themes": []
     },
     {
       "id": "software",
@@ -100,7 +97,7 @@
       "summary": "v16.6.0-canary.41",
       "latest": "2026-12-30 23:42",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T01:31:34.702Z",
+      "lastRefreshed": "2026-12-31T06:42:52.826Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -119,6 +116,22 @@
         "stream": "release",
         "category": "소프트웨어·개발",
         "titleKo": "v16.6.0-canary.41",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+        "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+        "source": "Vercel Changelog",
+        "date": "2026-12-30 23:23",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "Kimi K3.2 Flash가 AI Gateway의 검증된 ZDR에서 이제 사용 가능",
         "type": "출시·업데이트",
         "themes": [],
         "official": true,
@@ -242,6 +255,22 @@
         "layerLabel": "공식 발표·제품 원문"
       },
       {
+        "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+        "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "source": "Vercel Changelog",
+        "date": "2026-12-30 05:00",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "양자 내성 암호화에 대한 NSA 지침에 대한 Vercel의 대응",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
         "title": "Counting Down to 2027: Two",
         "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
         "source": "NASA",
@@ -272,61 +301,9 @@
         "official": true,
         "sourceLayer": "official",
         "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "SpaceX Asks to Launch Satellite Network for Moon Communications - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNYa2o2c3lHZjBRSFF3SnNjcnhmOXotWVVoNXdwck9pS1NBSE4wUTVwWVFYSDM1MGNjeV9hZVcwaE9vMklaa2dqeDh3cGVVWkdiUDBuYkZvekRjZ2FwUTJsVnk1djM0N1R1ZzZodnJpVnMyLW9vbzZtWUE1LW1NaGgwNGlVWkRXZUlhdm9JamhoUFZRYlZ0XzZVZ3BuNTVzTnNNTlBMdGVIT0t2bTNiWlVPMk8?oc=5",
-        "source": "Bloomberg.com",
-        "date": "2026-12-29 16:51",
-        "categoryId": "space",
-        "confidence": "C",
-        "stream": "news",
-        "category": "우주·통신",
-        "titleKo": "SpaceX, 달 통신을 위한 위성 네트워크 발사 요청 - Bloomberg.com",
-        "type": "출시·업데이트",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "China reports record 99 space launches in 2026 - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUgyUFpkcWhFX2Y3LTFGS0pTVEItSldFMTNzeVU3dFJuOWVFV1RDdVpoSGNFUUl0YTdKV0ZDRmNmX3dTSnVnaXgwWlBndDhUcUVCSDBzczZFcmVWVGlYX3o4dnVYbC1ZT2JQcGtySHh4MWh1RklkUUJCRnlrY1BkTzFlV2RWX1dNSndfN19EX19fR1pwS1lPTm9DUzJwSmZXZ2dqNA?oc=5",
-        "source": "Reuters",
-        "date": "2026-12-29 08:34",
-        "categoryId": "space",
-        "confidence": "B",
-        "stream": "news",
-        "category": "우주·통신",
-        "titleKo": "중국, 2026년 우주 발사 99회로 사상 최대 기록 전망 - 로이터 통신",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "verified",
-        "layerLabel": "주요 언론 확인"
       }
     ],
     "creative": [
-      {
-        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-        "source": "Hacker News",
-        "date": "2026-12-30 13:37",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
       {
         "title": "Datasette video advent calendar retrospective",
         "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
@@ -384,6 +361,38 @@
       }
     ],
     "analysis": [
+      {
+        "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+        "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+        "source": "CleanTechnica",
+        "date": "2026-12-31 02:55",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "아다니의 배터리 구축 주도로 인도의 태양광 발전 설비 증가율이 28%로 사상 최고치를 기록하다",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "source": "The Hacker News",
+        "date": "2026-12-31 02:17",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "NSA, CISA, AI 발견 후 3가지 암호화 시스템에 대한 즉각적인 조치 촉구",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
         "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
@@ -549,43 +558,77 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
+      }
+    ],
+    "community": [
       {
-        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-        "source": "The Hacker News",
-        "date": "2026-12-30 02:38",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "source": "TechCrunch",
-        "date": "2026-12-30 00:02",
+        "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+        "url": "https://www.hallattorneys.com/dockets/anthropic",
+        "source": "Hacker News",
+        "date": "2026-12-31 05:56",
         "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
+        "confidence": "D",
+        "stream": "community",
         "category": "인공지능",
-        "titleKo": "메타는 AI에 대한 긍정적인 이야기를 홍보해 왔지만, 비공개적으로는 AI 최고 책임자가 다른 그림을 그렸습니다.",
+        "titleKo": "Anthropic Claude Desktop 개인정보 보호 집단 소송 고소장",
         "type": "뉴스·분석",
         "themes": [
           "주요 기업"
         ],
         "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      }
-    ],
-    "community": [
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Request Your Claude Data",
+        "url": "https://declauding.org/",
+        "source": "Hacker News",
+        "date": "2026-12-31 04:22",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Claude 데이터 요청",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "source": "Hacker News",
+        "date": "2026-12-31 01:14",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "앤트로픽은 스파이웨어 Umber Finch를 다른 스파이웨어인 Glistening Summit으로 교체했습니다.",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+        "url": "https://arxiv.org/abs/2612.40127",
+        "source": "Hacker News",
+        "date": "2026-12-30 22:34",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "모델이 인간이 강력하게 거부하는 것을 선호할 때: 개방형 영역에서의 수정",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
       {
         "title": "Nobody asked for this AI future",
         "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -617,78 +660,76 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "SpaceX used Anthropic AI to train Grok",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "source": "Hacker News",
-        "date": "2026-12-30 18:09",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "SpaceX는 Grok를 훈련시키기 위해 Anthropic AI를 사용했습니다.",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Shrooms.md – recreational drugs for your agent",
-        "url": "https://github.com/xraymemory/shrooms.md",
-        "source": "Hacker News",
-        "date": "2026-12-30 16:34",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Shrooms.md – 에이전트를 위한 기분 전환용 약물",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-        "source": "Hacker News",
-        "date": "2026-12-30 13:37",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
-        "type": "뉴스·분석",
-        "themes": [
-          "영상"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Show HN: Websites that closed for the holidays for security reasons",
-        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-        "source": "Hacker News",
-        "date": "2026-12-30 10:37",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "HN 보기: 보안상의 이유로 연휴 기간 동안 운영을 중단한 웹사이트",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "source": "Hacker News",
+      "date": "2026-12-31 05:56",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Anthropic Claude Desktop 개인정보 보호 집단 소송 고소장",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "source": "Hacker News",
+      "date": "2026-12-31 04:22",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Claude 데이터 요청",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "source": "CleanTechnica",
+      "date": "2026-12-31 02:55",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "아다니의 배터리 구축 주도로 인도의 태양광 발전 설비 증가율이 28%로 사상 최고치를 기록하다",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "date": "2026-12-31 02:17",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "NSA, CISA, AI 발견 후 3가지 암호화 시스템에 대한 즉각적인 조치 촉구",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
       "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
@@ -706,6 +747,24 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "date": "2026-12-31 01:14",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "앤트로픽은 스파이웨어 Umber Finch를 다른 스파이웨어인 Glistening Summit으로 교체했습니다.",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
       "title": "v16.6.0-canary.41",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
       "source": "GitHub · Next.js",
@@ -720,6 +779,38 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "source": "Vercel Changelog",
+      "date": "2026-12-30 23:23",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "Kimi K3.2 Flash가 AI Gateway의 검증된 ZDR에서 이제 사용 가능",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News",
+      "date": "2026-12-30 22:34",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "모델이 인간이 강력하게 거부하는 것을 선호할 때: 개방형 영역에서의 수정",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
@@ -868,24 +959,6 @@
       "layerLabel": "공식 발표·제품 원문"
     },
     {
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "date": "2026-12-30 18:09",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "SpaceX는 Grok를 훈련시키기 위해 Anthropic AI를 사용했습니다.",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
       "source": "TechCrunch",
@@ -900,22 +973,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "source": "Hacker News",
-      "date": "2026-12-30 16:34",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Shrooms.md – 에이전트를 위한 기분 전환용 약물",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "Snowy Chicago",
@@ -970,24 +1027,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "source": "Hacker News",
-      "date": "2026-12-30 13:37",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "터미널 온라인 지문 인식: 거짓말, 악질적인 거짓말, 그리고 Term=Xterm-256color [동영상]",
-      "type": "뉴스·분석",
-      "themes": [
-        "영상"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
       "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "source": "The Verge",
@@ -1004,22 +1043,6 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "source": "Hacker News",
-      "date": "2026-12-30 10:37",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "HN 보기: 보안상의 이유로 연휴 기간 동안 운영을 중단한 웹사이트",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "AI agents could be tasked with running disinformation drives, experts warn - The Guardian",
@@ -1047,6 +1070,22 @@
       "stream": "release",
       "category": "우주·통신",
       "titleKo": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "source": "Vercel Changelog",
+      "date": "2026-12-30 05:00",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "양자 내성 암호화에 대한 NSA 지침에 대한 Vercel의 대응",
       "type": "출시·업데이트",
       "themes": [],
       "official": true,
@@ -1392,22 +1431,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29 12:03",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "CISA, SonicWall, Movable Type 및 Rocket Software 취약점을 악용하는 활성 공격에 대해 경고",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Israel Plans One Million Drones in Robotics Warfare Push - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjREWF8yWkF2ZGg2V3BWUjdFR2x6UXRHRlQzSHFJVHVYc2dRNGp5YWwzNzZuOThrMUNvaV9ONzJrTERXVHNsWEQxaXNTQ1ZzRTNtRkRaUU9zb1I4cnM3SHg2TkRGeGZvWU5Eb3l2SkpWN0pleTVDM0h3bUZTeE5PczgzLTNLZzg4ZmVGOTJxVFVocVFfdWwzeWl0SDB3UGpOdG1SR3llQVB6U0U?oc=5",
       "source": "Bloomberg.com",
@@ -1718,24 +1741,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
-      "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
-      "source": "CleanTechnica",
-      "date": "2026-12-27 03:24",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "SpaceX는 다른 어떤 기업보다 빠르게 데이터 센터를 구축하고 있습니다. 이들이 기후에 도움이 될까요, 아니면 해가 될까요?",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Auto Routing is now available on AI Gateway",
       "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
       "source": "Vercel Changelog",
@@ -1982,46 +1987,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Kimi K3.2 Flash now available on AI Gateway",
-      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
-      "source": "Vercel Changelog",
-      "date": "2026-12-25 00:00",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Kimi K3.2 Flash가 이제 AI Gateway에서 제공됩니다.",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Automations cron trigger and more in Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-      "source": "GitHub Changelog",
-      "date": "2026-12-24 19:35",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "JetBrains용 Copilot의 자동화 cron 트리거 및 기타 기능",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     }
   ],
   "sourceHealth": {
-    "successful": 43,
-    "total": 47,
+    "successful": 37,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 5,
-    "checkedAt": "2026. 12. 31. 오전 10:31",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2026. 12. 31. 오후 3:42",
+    "mode": "매시간 공식 레이더"
   }
 }
