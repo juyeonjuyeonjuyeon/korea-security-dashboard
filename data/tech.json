@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026. 12. 31. 오전 8:43",
-  "updateMode": "공식 채널 매시간 점검",
+  "updatedAt": "2026. 12. 31. 오전 10:31",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
   "headline": "v16.6.0-canary.41",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 26,
+    "recentCount": 25,
     "sourceCount": 24,
-    "officialCount": 18,
+    "officialCount": 17,
     "opportunityCount": 0
   },
   "summary": [
@@ -24,7 +24,7 @@
       "summary": "이런 AI의 미래를 바란 사람은 아무도 없었습니다.",
       "latest": "2026-12-30 20:14",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": [
         "주요 기업",
         "영상",
@@ -35,11 +35,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 1,
-      "summary": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
-      "latest": "2026-12-26 15:00",
+      "count": 2,
+      "summary": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
+      "latest": "2026-12-28 08:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": []
     },
     {
@@ -50,7 +50,7 @@
       "summary": "데모가 출시되지 않는 이유: Anyware Robotics의 물리적 AI 배포 엔진 내부 살펴보기",
       "latest": "2026-12-30 21:19",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": []
     },
     {
@@ -58,10 +58,10 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 10,
-      "summary": "2026년 최악의 해킹, 침해 및 사이버 공격",
-      "latest": "2026-12-30 17:05",
+      "summary": "AI 지원 해커들이 Halo2Shell 공개 몇 주 전에 HaloPSA 티켓 API를 악용했습니다.",
+      "latest": "2026-12-31 01:14",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": [
         "주요 기업"
       ]
@@ -74,7 +74,7 @@
       "summary": "2026년 NASA 엔지니어링 및 안전 센터 명예상",
       "latest": "2026-12-30 20:20",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": [
         "주요 기업"
       ]
@@ -87,7 +87,7 @@
       "summary": "토요타의 기술 개발: 로봇 기술 및 공장 자동화",
       "latest": "2026-12-30 20:51",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": [
         "주요 기업"
       ]
@@ -96,11 +96,11 @@
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 15,
+      "count": 14,
       "summary": "v16.6.0-canary.41",
       "latest": "2026-12-30 23:42",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-30T23:43:36.205Z",
+      "lastRefreshed": "2026-12-31T01:31:34.702Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -385,6 +385,22 @@
     ],
     "analysis": [
       {
+        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "source": "The Hacker News",
+        "date": "2026-12-31 01:14",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "AI 지원 해커들이 Halo2Shell 공개 몇 주 전에 HaloPSA 티켓 API를 악용했습니다.",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
         "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
         "source": "The Robot Report",
@@ -410,6 +426,22 @@
         "stream": "news",
         "category": "에너지·기후기술",
         "titleKo": "토요타의 기술 개발: 로봇 기술 및 공장 자동화",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
+        "source": "The Guardian",
+        "date": "2026-12-30 20:12",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "news",
+        "category": "인공지능",
+        "titleKo": "전문가에 따르면, AI는 2027년에 '놀라운' 의료 발전을 가져오겠지만, 인간은 통제력을 잃을 위험에 처해 있다고 합니다. - 가디언",
         "type": "뉴스·분석",
         "themes": [],
         "official": false,
@@ -446,22 +478,6 @@
         "themes": [
           "주요 기업"
         ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
-        "source": "The Guardian",
-        "date": "2026-12-30 14:36",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "전문가에 따르면, AI는 2027년에 '놀라운' 의료 발전을 가져오겠지만, 인간은 통제력을 잃을 위험에 처해 있다고 합니다. - 가디언",
-        "type": "뉴스·분석",
-        "themes": [],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
@@ -564,22 +580,6 @@
         "themes": [
           "주요 기업"
         ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-        "source": "The Verge",
-        "date": "2026-12-29 23:24",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "트럼프의 쿠바 제재로 주요 에너지 수송 경로가 위험에 처하다",
-        "type": "뉴스·분석",
-        "themes": [],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
@@ -690,6 +690,22 @@
   },
   "news": [
     {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "date": "2026-12-31 01:14",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "AI 지원 해커들이 Halo2Shell 공개 몇 주 전에 HaloPSA 티켓 API를 악용했습니다.",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
       "title": "v16.6.0-canary.41",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
       "source": "GitHub · Next.js",
@@ -786,6 +802,22 @@
       "official": false,
       "sourceLayer": "community",
       "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
+      "source": "The Guardian",
+      "date": "2026-12-30 20:12",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "news",
+      "category": "인공지능",
+      "titleKo": "전문가에 따르면, AI는 2027년에 '놀라운' 의료 발전을 가져오겠지만, 인간은 통제력을 잃을 위험에 처해 있다고 합니다. - 가디언",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
     },
     {
       "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
@@ -915,22 +947,6 @@
       "themes": [
         "주요 기업"
       ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
-      "source": "The Guardian",
-      "date": "2026-12-30 14:36",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "news",
-      "category": "인공지능",
-      "titleKo": "전문가에 따르면, AI는 2027년에 '놀라운' 의료 발전을 가져오겠지만, 인간은 통제력을 잃을 위험에 처해 있다고 합니다. - 가디언",
-      "type": "뉴스·분석",
-      "themes": [],
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
@@ -1458,22 +1474,6 @@
       "layerLabel": "주요 언론 확인"
     },
     {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29 03:18",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "보안팀이 AI에 작업 대신 목표를 부여하면 어떻게 될까요?",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye",
       "url": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/",
       "source": "CleanTechnica",
@@ -1602,6 +1602,22 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVliSW95NnN4dG02UXJsWlVkQ0lvOTR2X2dyYkpxX3dZQWRHb0taNXBDWjN2c2trRGgzQi02Y185RGltUS0ybUNuMW1CYXRpeWRnZnJKaU90QlB1UHNmcHV1UG9RSzY0ejBoZ3FIY2hzY2t3NHBZc1RrVl9iVVdFcHFwbmI3Qm1JUzdpaFE0WTFJdWlOcTJ0NXNmdlEteGNQSWdJeTRwZ3B2UDctdF83dmRrQQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-28 08:00",
+      "categoryId": "chips",
+      "confidence": "B",
+      "stream": "news",
+      "category": "반도체·컴퓨팅",
+      "titleKo": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "verified",
+      "layerLabel": "주요 언론 확인"
     },
     {
       "title": "Microsoft Agent Framework Attack: Check These Two Python Package Versions - TechRepublic",
@@ -1998,30 +2014,14 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
-      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
-      "source": "Vercel Changelog",
-      "date": "2026-12-24 19:00",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Z.ai의 GLM 5.4가 이제 Vercel Token Pass에서 제공됩니다.",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
     }
   ],
   "sourceHealth": {
-    "successful": 38,
-    "total": 41,
+    "successful": 43,
+    "total": 47,
     "configuredTotal": 37,
     "officialSources": 5,
-    "checkedAt": "2026. 12. 31. 오전 8:43",
-    "mode": "매시간 공식 레이더"
+    "checkedAt": "2026. 12. 31. 오전 10:31",
+    "mode": "하루 2회 전체 수집"
   }
 }
