@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027. 1. 1. 오전 6:55",
-  "updateMode": "공식 채널 매시간 점검",
-  "headline": "소식: NASA가 전하는 2027년 1월 천체 관측 팁",
+  "updatedAt": "2027. 1. 1. 오전 10:49",
+  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "headline": "v16.6.0-canary.42",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 22,
+    "recentCount": 20,
     "sourceCount": 25,
-    "officialCount": 17,
+    "officialCount": 18,
     "opportunityCount": 0
   },
   "summary": [
-    "새 출시: 소식: NASA가 전하는 2027년 1월 천체 관측 팁",
+    "새 출시: v16.6.0-canary.42",
     "창작 기술: Datasette 동영상 어드벤트 캘린더 회고",
     "인물 발언: Beyond AI breakthroughs: Satya Nadella says technology must make people's lives better - CNBC TV18"
   ],
@@ -20,11 +20,11 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 30,
-      "summary": "AI는 전문가조차 이상하게 여기는 수학을 만들어 내고 있습니다.",
-      "latest": "2026-12-31 19:27",
+      "count": 29,
+      "summary": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "latest": "2026-12-31 22:05",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -38,7 +38,7 @@
       "summary": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
       "latest": "2026-12-28 08:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": []
     },
     {
@@ -49,7 +49,7 @@
       "summary": "귀사에서 로봇을 도입할 준비가 되었나요?",
       "latest": "2026-12-31 21:14",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": []
     },
     {
@@ -60,7 +60,7 @@
       "summary": "GitHub, CI/CD 워크플로를 손상시킬 수 있는 결함을 서둘러 수정하며 일시적으로 Actions 중단",
       "latest": "2026-12-31 11:54",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": [
         "주요 기업"
       ]
@@ -73,7 +73,7 @@
       "summary": "소식: NASA가 전하는 2027년 1월 천체 관측 팁",
       "latest": "2026-12-31 17:00",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": [
         "주요 기업"
       ]
@@ -86,18 +86,18 @@
       "summary": "Sans AI 서체는 AI에 강합니다.",
       "latest": "2026-12-31 19:08",
       "cadence": "격주",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": []
     },
     {
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 13,
-      "summary": "v16.6.0-canary.41",
-      "latest": "2026-12-30 23:42",
+      "count": 14,
+      "summary": "v16.6.0-canary.42",
+      "latest": "2026-12-31 23:44",
       "cadence": "매일",
-      "lastRefreshed": "2026-12-31T21:55:14.539Z",
+      "lastRefreshed": "2027-01-01T01:49:07.481Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -106,6 +106,22 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "v16.6.0-canary.42",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+        "source": "GitHub · Next.js",
+        "date": "2026-12-31 23:44",
+        "categoryId": "software",
+        "confidence": "A",
+        "stream": "release",
+        "category": "소프트웨어·개발",
+        "titleKo": "v16.6.0-canary.42",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
       {
         "title": "What’s Up: January 2027 Skywatching Tips from NASA",
         "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
@@ -285,22 +301,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-        "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-        "source": "Vercel Changelog",
-        "date": "2026-12-30 05:00",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "양자 내성 암호화에 대한 NSA 지침에 대한 Vercel의 대응",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
       }
     ],
     "creative": [
@@ -558,6 +558,56 @@
     ],
     "community": [
       {
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "source": "Hacker News",
+        "date": "2026-12-31 22:05",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Ask HN: Good Alternatives to Claude?",
+        "url": "https://news.ycombinator.com/item?id=51139409",
+        "source": "Hacker News",
+        "date": "2026-12-31 22:05",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Ask HN: Good Alternatives to Claude?",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212",
+        "source": "Hacker News",
+        "date": "2026-12-31 21:12",
+        "categoryId": "ai",
+        "confidence": "D",
+        "stream": "community",
+        "category": "인공지능",
+        "titleKo": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "type": "뉴스·분석",
+        "themes": [
+          "주요 기업"
+        ],
+        "official": false,
+        "sourceLayer": "community",
+        "layerLabel": "커뮤니티 신호"
+      },
+      {
         "title": "Every new Democrat in the House has campaign money from people at Anthropic",
         "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
         "source": "Hacker News",
@@ -606,60 +656,58 @@
         "official": false,
         "sourceLayer": "community",
         "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-        "source": "Hacker News",
-        "date": "2026-12-31 15:09",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "OpenAI, 3개월 만에 Anthropic이 창립 이래로 손실한 금액보다 더 많은 금액을 손실",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "Hacker News",
-        "date": "2026-12-31 15:01",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "ChatGPT 데스크톱은 학습 및 분석 기능을 끈 상태에서 로컬 코드를 업로드합니다.",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
-      },
-      {
-        "title": "Unrequested \"safety\" changes by Claude",
-        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-        "source": "Hacker News",
-        "date": "2026-12-31 13:49",
-        "categoryId": "ai",
-        "confidence": "D",
-        "stream": "community",
-        "category": "인공지능",
-        "titleKo": "Claude의 요청되지 않은 '안전' 변경 사항",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "community",
-        "layerLabel": "커뮤니티 신호"
       }
     ]
   },
   "news": [
+    {
+      "title": "v16.6.0-canary.42",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+      "source": "GitHub · Next.js",
+      "date": "2026-12-31 23:44",
+      "categoryId": "software",
+      "confidence": "A",
+      "stream": "release",
+      "category": "소프트웨어·개발",
+      "titleKo": "v16.6.0-canary.42",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News",
+      "date": "2026-12-31 22:05",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "date": "2026-12-31 22:05",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Ask HN: Good Alternatives to Claude?",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
+    },
     {
       "title": "Is your organization ready for robots?",
       "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
@@ -675,6 +723,24 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "date": "2026-12-31 21:12",
+      "categoryId": "ai",
+      "confidence": "D",
+      "stream": "community",
+      "category": "인공지능",
+      "titleKo": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "type": "뉴스·분석",
+      "themes": [
+        "주요 기업"
+      ],
+      "official": false,
+      "sourceLayer": "community",
+      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -805,56 +871,6 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "source": "Hacker News",
-      "date": "2026-12-31 15:09",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "OpenAI, 3개월 만에 Anthropic이 창립 이래로 손실한 금액보다 더 많은 금액을 손실",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "date": "2026-12-31 15:01",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "ChatGPT 데스크톱은 학습 및 분석 기능을 끈 상태에서 로컬 코드를 업로드합니다.",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
-    },
-    {
-      "title": "Unrequested \"safety\" changes by Claude",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "source": "Hacker News",
-      "date": "2026-12-31 13:49",
-      "categoryId": "ai",
-      "confidence": "D",
-      "stream": "community",
-      "category": "인공지능",
-      "titleKo": "Claude의 요청되지 않은 '안전' 변경 사항",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "community",
-      "layerLabel": "커뮤니티 신호"
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1963,30 +1979,14 @@
       "official": false,
       "sourceLayer": "analysis",
       "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.39937",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-26 05:00",
-      "categoryId": "ai",
-      "confidence": "C",
-      "stream": "analysis",
-      "category": "인공지능",
-      "titleKo": "대규모 언어 모델을 위한 정책 기반 자동화 레드팀 프레임워크",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 38,
-    "total": 41,
+    "successful": 44,
+    "total": 47,
     "configuredTotal": 37,
     "officialSources": 6,
-    "checkedAt": "2027. 1. 1. 오전 6:55",
-    "mode": "매시간 공식 레이더"
+    "checkedAt": "2027. 1. 1. 오전 10:49",
+    "mode": "하루 2회 전체 수집"
   }
 }
