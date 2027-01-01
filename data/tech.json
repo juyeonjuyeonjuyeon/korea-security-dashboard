@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027. 1. 1. 오전 10:49",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
+  "updatedAt": "2027. 1. 1. 오전 11:49",
+  "updateMode": "공식 채널 매시간 점검",
   "headline": "v16.6.0-canary.42",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 20,
+    "recentCount": 19,
     "sourceCount": 25,
     "officialCount": 18,
     "opportunityCount": 0
@@ -24,7 +24,7 @@
       "summary": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "latest": "2026-12-31 22:05",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": [
         "주요 기업",
         "미술·디자인"
@@ -38,7 +38,7 @@
       "summary": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
       "latest": "2026-12-28 08:00",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": []
     },
     {
@@ -49,7 +49,7 @@
       "summary": "귀사에서 로봇을 도입할 준비가 되었나요?",
       "latest": "2026-12-31 21:14",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": []
     },
     {
@@ -57,10 +57,10 @@
       "code": "CYBER",
       "label": "사이버보안",
       "count": 11,
-      "summary": "GitHub, CI/CD 워크플로를 손상시킬 수 있는 결함을 서둘러 수정하며 일시적으로 Actions 중단",
-      "latest": "2026-12-31 11:54",
+      "summary": "ThreatsDay: FBI 데이터 유출, 기록적인 OpenSSH 수정, AI 기반 랜섬웨어 및 기타 17가지 소식",
+      "latest": "2027-01-01 02:03",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": [
         "주요 기업"
       ]
@@ -73,7 +73,7 @@
       "summary": "소식: NASA가 전하는 2027년 1월 천체 관측 팁",
       "latest": "2026-12-31 17:00",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": [
         "주요 기업"
       ]
@@ -86,7 +86,7 @@
       "summary": "Sans AI 서체는 AI에 강합니다.",
       "latest": "2026-12-31 19:08",
       "cadence": "격주",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": []
     },
     {
@@ -97,7 +97,7 @@
       "summary": "v16.6.0-canary.42",
       "latest": "2026-12-31 23:44",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-01T01:49:07.481Z",
+      "lastRefreshed": "2027-01-01T02:49:21.385Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -362,6 +362,22 @@
     ],
     "analysis": [
       {
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+        "source": "The Hacker News",
+        "date": "2027-01-01 02:03",
+        "categoryId": "cyber",
+        "confidence": "C",
+        "stream": "news",
+        "category": "사이버보안",
+        "titleKo": "ThreatsDay: FBI 데이터 유출, 기록적인 OpenSSH 수정, AI 기반 랜섬웨어 및 기타 17가지 소식",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
         "title": "Is your organization ready for robots?",
         "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
         "source": "The Robot Report",
@@ -538,22 +554,6 @@
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Tech Development at Toyota: Robotics & Factory Automation",
-        "url": "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation/",
-        "source": "CleanTechnica",
-        "date": "2026-12-30 20:51",
-        "categoryId": "energy",
-        "confidence": "C",
-        "stream": "news",
-        "category": "에너지·기후기술",
-        "titleKo": "토요타의 기술 개발: 로봇 기술 및 공장 자동화",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
       }
     ],
     "community": [
@@ -660,6 +660,22 @@
     ]
   },
   "news": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01 02:03",
+      "categoryId": "cyber",
+      "confidence": "C",
+      "stream": "news",
+      "category": "사이버보안",
+      "titleKo": "ThreatsDay: FBI 데이터 유출, 기록적인 OpenSSH 수정, AI 기반 랜섬웨어 및 기타 17가지 소식",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "v16.6.0-canary.42",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
@@ -1453,24 +1469,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29 16:11",
-      "categoryId": "cyber",
-      "confidence": "C",
-      "stream": "news",
-      "category": "사이버보안",
-      "titleKo": "구글, 크리스마스 사이버 공격으로 해커들이 제미니 4 AI 모델 코드를 훔쳤다고 확인",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "PlayStation has been training AI on your personal data for months",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "source": "The Verge",
@@ -1982,11 +1980,11 @@
     }
   ],
   "sourceHealth": {
-    "successful": 44,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
     "officialSources": 6,
-    "checkedAt": "2027. 1. 1. 오전 10:49",
-    "mode": "하루 2회 전체 수집"
+    "checkedAt": "2027. 1. 1. 오전 11:49",
+    "mode": "매시간 공식 레이더"
   }
 }
