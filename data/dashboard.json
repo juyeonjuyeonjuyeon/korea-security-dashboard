@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2027. 1. 1. 오전 10:48",
+  "updatedAt": "2027. 1. 2. 오전 2:03",
   "risk": {
     "score": 0,
     "level": "평상시",
@@ -26,7 +26,7 @@
     "cleared": 0,
     "statusChange": "동일",
     "items": [
-      "미사일 관련 보도 확인 · 교차검증 기준 적용",
+      "새로운 미사일 시험 확인 없음",
       "대사관·주한미군 변화는 공식 확인 시에만 반영"
     ]
   },
@@ -70,7 +70,7 @@
   "officialAlert": {
     "status": "현재 공식 긴급 경보 없음",
     "level": "normal",
-    "checkedAt": "2027. 1. 1. 오전 10:48"
+    "checkedAt": "2027. 1. 2. 오전 2:03"
   },
   "signals": [
     {
@@ -78,36 +78,25 @@
       "label": "미사일 시험",
       "weight": 5,
       "verified": false,
-      "partiallyVerified": true,
-      "status": "일부 확인",
+      "partiallyVerified": false,
+      "status": "공개자료상 미탐지",
       "independentSourceCount": 0,
       "directObservationCount": 0,
       "partyClaimCount": 0,
-      "judgmentConfidence": "낮음",
+      "judgmentConfidence": "중간",
       "detectability": "높음",
       "informationGap": "공개 공식자료 범위 밖의 정보는 확인할 수 없습니다.",
-      "opposingEvidence": [],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "sources": [
-        {
-          "label": "러시아, 우크라이나 에너지 시설에 대한 야간 공격에서 북한 미사일 발사: 키이우 - NK 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbE1RYUxUVkdJVXdwYm5OV1k4N0p6eVpOcHVjODRXUkJIWWk3dzNXMkttSmpZQTB0VG5MaHkyaDRYbm1Ia0NxcWhLbm1pNkxkUmJRalRXTUIzWGhaeGpDbWxJa2RjaE9nN2hhbkVUSGdHVGs5OEV6VnFiR2MycVlsV1JzNDVrVU5YeFlBSFRrMVJqN1Y5dlVkYlBjaUpYNmV6UjhSc0xyTGk4Y25BUHVQdA?oc=5",
-          "grade": "C",
-          "source": "NK News",
-          "sourceType": "언론·전문보도",
-          "originKey": "nk-news",
-          "publishedAt": "2026-12-31 08:28",
-          "checkedAt": "2027. 1. 1. 오전 10:48",
-          "claim": "미사일 시험 관련 근거",
-          "directReport": true
-        }
+      "opposingEvidence": [
+        "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "change": "이전 상태 유지",
-      "collectionStatus": "신규 확인",
-      "lastNewInformation": "2026-12-31 08:28",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "sources": [],
+      "change": "일부 확인 → 공개자료상 미탐지",
+      "collectionStatus": "이전 상태 유지",
+      "lastNewInformation": "확인된 신규 정보 없음",
       "lastDirectObservation": "직접 관측 부족",
-      "sourceReliability": "언론·전문보도",
-      "stateReason": "관련 공개자료는 있으나 독립 교차검증 기준 미충족"
+      "sourceReliability": "확인 가능한 원정보 없음",
+      "stateReason": "확인 가능한 신규 원정보가 없으며 탐지 가능성을 함께 고려함"
     },
     {
       "id": "troop_movement",
@@ -125,7 +114,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -150,7 +139,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -175,7 +164,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -200,7 +189,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -225,7 +214,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -250,7 +239,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -275,7 +264,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -300,7 +289,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -325,7 +314,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -350,7 +339,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -375,7 +364,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -400,7 +389,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -425,7 +414,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -450,7 +439,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -475,7 +464,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -500,7 +489,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -636,7 +625,7 @@
     ],
     [
       "북한 군사활동",
-      "검토중",
+      "미확인",
       "unknown"
     ],
     [
@@ -647,35 +636,147 @@
   ],
   "news": [
     {
-      "title": "김정은, 군수공장 현지지도…\"방공미사일로 탄도미사일 요격 성공\"",
-      "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101101901ZPm",
+      "title": "\"탄도탄 요격 성공\" 첫 주장…북한, '대형함' 선체도 공개",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2027-01-01 12:22",
+      "titleKo": "\"탄도탄 요격 성공\" 첫 주장…북한, '대형함' 선체도 공개",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "주장·인용",
+      "originalSource": "sbs-뉴스",
+      "directReport": false,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false
+    },
+    {
+      "title": "김정은, 새해 첫날 '탄도미사일 요격' 이례적 주장",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101194116Vaw",
       "source": "연합뉴스TV",
-      "date": "2027-01-01 01:19",
-      "titleKo": "김정은, 군수공장 현지지도…\"방공미사일로 탄도미사일 요격 성공\"",
+      "date": "2027-01-01 10:41",
+      "titleKo": "김정은, 새해 첫날 '탄도미사일 요격' 이례적 주장",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "연합뉴스tv",
+      "claimNature": "주장·인용",
+      "originalSource": "연합뉴스tv",
+      "directReport": false,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": true
+    },
+    {
+      "title": "北, 올해도 대대적 신년공연…김정은·주애 관람석 가운데",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101173625ajF",
+      "source": "연합뉴스TV",
+      "date": "2027-01-01 08:36",
+      "titleKo": "北, 올해도 대대적 신년공연…김정은·주애 관람석 가운데",
       "confidence": "B",
       "sourceType": "주요 통신사 취재",
       "originKey": "연합뉴스tv",
       "claimNature": "직접 발표·관측",
       "originalSource": "연합뉴스tv",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": true
+      "riskRelevant": false
     },
     {
-      "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
-      "source": "Reuters",
-      "date": "2027-01-01 00:48",
-      "titleKo": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
+      "title": "김정은, 지난해 12년 만에 가장 바빴다…딸 주애 동행도 39회 역대 최다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919657&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2027-01-01 08:06",
+      "titleKo": "김정은, 지난해 12년 만에 가장 바빴다…딸 주애 동행도 39회 역대 최다",
       "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "kcna",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
       "claimNature": "직접 발표·관측",
-      "originalSource": "kcna",
+      "originalSource": "sbs-뉴스",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false
+    },
+    {
+      "title": "US bans imports of North Korean vehicles under law targeting China - NK News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1pWZ3pjdWwxQWpoRkNBUm1qbkN1VWdjUnNaWWJmWThOQ25vTU1Dc296ZUpBellHVXliNEw2SkZHaGc3MUJOMGdhSG1TRHRzSlhfdVhlLXRkTTFOQzI2dW8yYjV3LWJvUEZIZVdTOUFldkJ3eEZBMHZBVndMcHV1VkNQQURtQV93Qk8xT1dERUstX3JJMGJEYXBSVWxUYmc?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 07:43",
+      "titleKo": "US bans imports of North Korean vehicles under law targeting China - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "Kim Jong Un hints construction push is testing limits of North Korean economy - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlhzdDBDM1JUOXNGeFpFNUtBczdzV2xwenlvNmJiemktZ3A0X1pXZ09Zay1pZ1dPbThjZE11VExJZ2FlUE1xeVowYXFyRkx1RXkwQjU4cUpReVExT0pYTFUxelRmWHJ0QmUxUEVIV0VZbW5XMXhXR0tRcW0wUkVBZDRidkUySGVhOUozaG5mXzlOTHJFV3dnbGlnRmstRnlsdE1HblJvTDY?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 07:31",
+      "titleKo": "Kim Jong Un hints construction push is testing limits of North Korean economy - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "Kim Jong Un rings in new year after touting progress in 2026 - NK News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnZWZ0tfdkN2V01IdVdWWHhXOVVrNk1IeUtUM2N2VXEteFJReFBZT3FiN3g5Y3VNUDZCSVRCV09hcnNHSW1OVmllUjg1NjVFUUtUSDBBSmd5clJ6UFQ1cE1oaWNjMi0xQ0h6WndTLXVZVnlnNFdJMTZpRFpzM0J1TEJ1SWJ1anNJMmVVbEl4V0QwZw?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 06:16",
+      "titleKo": "Kim Jong Un rings in new year after touting progress in 2026 - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "Major holidays in April set to dominate North Korean calendar in 2027 - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmFBTnhTMk1CeWtpYkI2eWdYa3ZDdnR1dVJSOE02UEVaT1lEdk1aV01hMklINGUzbWtlcVZOUF8wMVVrUzB2MEliN293NkI5ZEZJZmltSlN0WDZibzBDaXdCZWthV083dEU3V2FHUE1OMFd6LTZmb2lFbkYxNjIwa1NJR3JTbF9DeEVFb19hZkVfOXM2cU1iVkVaWmpKNklzb3o0?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 06:01",
+      "titleKo": "Major holidays in April set to dominate North Korean calendar in 2027 - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false
+    },
+    {
+      "title": "Lee Jae Myung vows to pursue talks with North Korea for peace in new year - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEREUGVldHpmTExfSnY5R21KTFl0SlcwOUw3LVRZd1ZWbWRFVXJIM2xGWG1FaHFBLUZ0SkJGajZQdHVPZEJkODFpdS1CMFQwS0FoQ0FDZkxVM0lrM0NsQzdmc1htTnhkRUd1ZlpZdERXVFpzQXNmdjdvUUxSZ0pSRE1PWHlQTHEwRjRvUlhDTVg4eW53NEt0bVpIajlHeDd1Zm5DdVp5bno?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 03:09",
+      "titleKo": "Lee Jae Myung vows to pursue talks with North Korea for peace in new year - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
       "riskRelevant": false
     },
     {
@@ -690,7 +791,23 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "sbs-뉴스",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false
+    },
+    {
+      "title": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHMzbmpuZWUxbGpJOFBMMXNhell4cklGM0FrMXBXTjEtMEJxdUh3aW1OWTlzQ3ZtNVV3LWtvU3g5SHZVT05HbmRqTkkwT2N2SU5LU28zY08tcDVNZUlxcGxLVzM4eWdMVXc1dEFUdTdjQ0ZnWlUxNzNrWXgtbF9YcGNEZzYtTXd5amFOOWNYUHkzYUdyc01YVjQzNDh5a1VERjlMcUV0aWFoR0F2VnlTdnlpaWlnTnAzbVUtd0VCS2pHeXJBbzlnOWNWRlA?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-31 23:38",
+      "titleKo": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports - Reuters",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "kcna",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "kcna",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -706,88 +823,8 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQzcyRWFfaG1WT3pubkkwelYxMHp5czVRTmJBTEJSNmYtQndfUDU4bFFIY1NGa0lqY2xmRGdoU0lfWUJ2cHItdC1CZ3JNNmtUQ2dZbGVTUUJ1aUJIbGV5TzFoekk1Y3lMVUowck5xSUFkRWxWMzZBT2wzaUJrR0kzeDBJa1lrX3liREh2NkV2cG13ekc2cHBINDJQS1VXM0ZRLURPeTY0LVJiUQ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 14:24",
-      "titleKo": "한국군에 북한 인근 해안 방어를 위한 초계정 4척 인도 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "Russia fired North Korean missiles in night attack on Ukraine energy sites: Kyiv - NK News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbE1RYUxUVkdJVXdwYm5OV1k4N0p6eVpOcHVjODRXUkJIWWk3dzNXMkttSmpZQTB0VG5MaHkyaDRYbm1Ia0NxcWhLbm1pNkxkUmJRalRXTUIzWGhaeGpDbWxJa2RjaE9nN2hhbkVUSGdHVGs5OEV6VnFiR2MycVlsV1JzNDVrVU5YeFlBSFRrMVJqN1Y5dlVkYlBjaUpYNmV6UjhSc0xyTGk4Y25BUHVQdA?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 08:28",
-      "titleKo": "러시아, 우크라이나 에너지 시설에 대한 야간 공격에서 북한 미사일 발사: 키이우 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": true
-    },
-    {
-      "title": "How North Korea’s crypto crime empire reached lucrative new heights in 2026 - NK News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzlaSDlETHA5Vjh2TlFjVW9JcVVZM2VKMWZZdU5IdkpSbG1mdlpqYTRob3d6NklGR0NUeVNORWxqV1UwTWlqRFY4SV9oakhWTG1iNzVrT2Jwc3BMWUdtYmpzMVAyZFp4ZlVMekJCb0l0UnRaaUFHT0g4U2lyRFdHWXNBMUpHNDFfd3J5Rk4tSTJCSE5uX08zdy03UDBfa2J2cV9LNw?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 08:27",
-      "titleKo": "2026년 북한의 암호화폐 범죄 제국이 새로운 수익성을 달성한 방법 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "Cambodia arrests North Korean man for allegedly laundering $1.2B in bitcoin - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHg4WXZpWTRoVVhodk81dGdkZm8xU2xUeVNTeTRjVm1LUTkxa1J3MEVXVUQ4RXVVRC1DbjdzOXoyLU0zVmlSd09PeTNPOVowdGVqWUpoOEhBRjU5T2d1S0Jaa1dMT2t3ZklCcDJFcUVra0FfMjZJWmhhUmF5VkthQ2NtNGpmSksyOEVRZG9paGFjOTBBUlA1UlZBWVZjUnFFYndHOHFjdHo3QQ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 07:31",
-      "titleKo": "캄보디아, 비트코인 12억 달러 자금 세탁 혐의로 북한인 체포 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false
-    },
-    {
-      "title": "Kim Jong Un’s daughter doubles public appearances in 2026, focusing on military - NK News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEo1R1luYndNc0oxM01URlVCdzdYSDZYN1luc0hzYU1KbE1CQllCaThnc29Ta2RfOTJ2ZVdBTFUteWdSMFRjVTd6WWpib0R3RmNUa2IyU0NrMWg3OWJTLU01TTRUNEZRd0NsY0ZvakhRaS1EbUN4R1duVm45QklSQXRkZGFvVFVzY0hhNGo5c0hOYkxFaDlsMDZ2bkRGVlpvdGtSd3JYQUcxdTZfQ3c?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 06:05",
-      "titleKo": "김정은 딸, 2026년 공개 활동 2배 증가, 군사 분야에 집중 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
       "riskRelevant": false
     },
     {
@@ -802,7 +839,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -818,7 +855,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "institute-for-the-study-of-war",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -834,7 +871,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "sbs-뉴스",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -850,7 +887,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "financial-times",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -866,7 +903,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "ap-news",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -882,7 +919,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "financial-times",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -898,7 +935,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -914,7 +951,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "radio-free-asia",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -930,7 +967,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -946,7 +983,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -962,55 +999,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "The North Koreans risking all on the perilous journey to reach South Korea - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1hGREVfa3dVTnhxZjBVYS1vbHEwTnA5OUVBWm1Ddy1jUHpoenU1c3V5UlZ0eDY1UXlYTmk4OXdReDBBTU9US19xcC05alFyQVlseUcwckdodXY0a01hOW1seHd4NUdLQUhLWlExNWJvSU95d2VUVFVueU0tZWJBbTFHQjdhdEN0bENoWHpORFJkWW5PODFTalMxS0tBd0U?oc=5",
-      "source": "AP News",
-      "date": "2026-12-25 09:58",
-      "titleKo": "한국에 가기 위해 위험한 여정에 모든 것을 건 북한 주민들 - AP 뉴스",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "ap-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "ap-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "Swiss Humanitarian Aid to North Korea Stalled amid Diplomatic Tensions - KBS WORLD Radio",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FZE5sN1Y3RV9fb01ncDFkYkRWUnhHN21fWjBMaS1yV2R0N1pOUmQzcGp0R1RjY25oOTdOUTkzSkRPR01iYzZ3NFA2N1BYWFRsWFBYTXRQUndES3ZWekFhbnEwR0llZ1drZl9MTFpHX0Q4dHB2aVFV?oc=5",
-      "source": "KBS WORLD Radio",
-      "date": "2026-12-25 05:35",
-      "titleKo": "외교적 긴장 속 북한에 대한 스위스 인도주의적 지원 중단 - KBS WORLD Radio",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "kbs-world-radio",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "kbs-world-radio",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false
-    },
-    {
-      "title": "North Korea Completes Factory and Service Center in Myongan County: \"Season of Completion Even Far from Capital\" - news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IMTg5N3ZGa2N1bzV6SGNwaDZBVVI1VDRMSlRCdTdhdUdXak9zU3kwcWdoYkZKMFV0V0kwSy1xY0VaX2ZwaG5KNERWSHpENnBEN0tzUGIzR2JmLXNoX0RHdmFMTnVHR29OZzZIYmxB?oc=5",
-      "source": "news.sbs.co.kr",
-      "date": "2026-12-25 04:59",
-      "titleKo": "북한, 명안군에 공장 및 서비스센터 완공: \"수도에서 멀리 떨어진 곳에서도 완공의 계절\" - news.sbs.co.kr",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "news-sbs-co-kr",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "news-sbs-co-kr",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false
     },
@@ -1026,7 +1015,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -1042,7 +1031,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -1058,7 +1047,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -1074,7 +1063,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": true
     },
@@ -1090,7 +1079,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -1106,7 +1095,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     },
@@ -1122,7 +1111,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false
     }
@@ -1139,7 +1128,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "대한민국 국방부",
@@ -1147,7 +1136,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "IAEA DPRK",
@@ -1155,7 +1144,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "미 국방부",
@@ -1163,7 +1152,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "미 국무부",
@@ -1171,7 +1160,7 @@
         "kind": "공식 발표 원문",
         "ok": true,
         "records": 3,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "미 인도태평양사령부",
@@ -1179,7 +1168,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "주한미군",
@@ -1187,7 +1176,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "유엔군사령부",
@@ -1195,7 +1184,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "일본 방위성",
@@ -1203,7 +1192,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "영국 FCDO",
@@ -1211,7 +1200,7 @@
         "kind": "공식 발표 원문",
         "ok": true,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "ICAO",
@@ -1219,7 +1208,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "IMO",
@@ -1227,7 +1216,7 @@
         "kind": "공식 발표 원문",
         "ok": true,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "CTBTO",
@@ -1235,7 +1224,7 @@
         "kind": "공식 발표 원문",
         "ok": false,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "USGS 지진 관측",
@@ -1243,7 +1232,7 @@
         "kind": "지진 관측 데이터",
         "ok": true,
         "records": 0,
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       }
     ],
     "embassyMonitors": [
@@ -1254,7 +1243,7 @@
         "ok": false,
         "state": "unknown",
         "status": "연결 실패",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "영국 FCDO 한국 여행안내",
@@ -1263,7 +1252,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "일본 외무성 한국 안전정보",
@@ -1272,7 +1261,7 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "프랑스 외교부 한국 안전정보",
@@ -1281,16 +1270,16 @@
         "ok": true,
         "state": "normal",
         "status": "공식 대피 문구 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "독일 외무부 한국 안전정보",
         "country": "독일",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/korearepubliksicherheit-216132",
-        "ok": false,
-        "state": "unknown",
-        "status": "연결 실패",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "ok": true,
+        "state": "normal",
+        "status": "공식 대피 문구 없음",
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "호주 Smartraveller 한국 여행안내",
@@ -1299,16 +1288,16 @@
         "ok": false,
         "state": "unknown",
         "status": "연결 실패",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "캐나다 한국 여행안내",
         "country": "캐나다",
         "url": "https://travel.gc.ca/destinations/south-korea",
-        "ok": true,
-        "state": "normal",
-        "status": "공식 대피 문구 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "ok": false,
+        "state": "unknown",
+        "status": "연결 실패",
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       },
       {
         "name": "주한미군 공식 발표",
@@ -1317,15 +1306,15 @@
         "ok": false,
         "state": "unknown",
         "status": "연결 실패",
-        "checkedAt": "2027. 1. 1. 오전 10:48"
+        "checkedAt": "2027. 1. 2. 오전 2:03"
       }
     ],
-    "uniqueSources": 12,
-    "topSource": "Reuters",
+    "uniqueSources": 11,
+    "topSource": "NK News",
     "topSourceShare": 17,
     "concentrationWarning": false,
     "articleCount": 30,
-    "checkedAt": "2027. 1. 1. 오전 10:48",
+    "checkedAt": "2027. 1. 2. 오전 2:03",
     "failedSources": [
       "합동참모본부",
       "대한민국 국방부",
@@ -1341,21 +1330,147 @@
   },
   "relatedInfo": [
     {
-      "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
-      "source": "Reuters",
-      "date": "2027-01-01 00:48",
-      "titleKo": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
+      "title": "\"탄도탄 요격 성공\" 첫 주장…북한, '대형함' 선체도 공개",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2027-01-01 12:22",
+      "titleKo": "\"탄도탄 요격 성공\" 첫 주장…북한, '대형함' 선체도 공개",
       "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "kcna",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "kcna",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "주장·인용",
+      "originalSource": "sbs-뉴스",
+      "directReport": false,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
-      "topic": "북한 관영 발표",
+      "topic": "북한 관련",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "北, 올해도 대대적 신년공연…김정은·주애 관람석 가운데",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101173625ajF",
+      "source": "연합뉴스TV",
+      "date": "2027-01-01 08:36",
+      "titleKo": "北, 올해도 대대적 신년공연…김정은·주애 관람석 가운데",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "연합뉴스tv",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "연합뉴스tv",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false,
+      "topic": "북한 정치",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "김정은, 지난해 12년 만에 가장 바빴다…딸 주애 동행도 39회 역대 최다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919657&plink=RSSLINK&cooper=RSSREADER",
+      "source": "SBS 뉴스",
+      "date": "2027-01-01 08:06",
+      "titleKo": "김정은, 지난해 12년 만에 가장 바빴다…딸 주애 동행도 39회 역대 최다",
+      "confidence": "B",
+      "sourceType": "언론·전문보도",
+      "originKey": "sbs-뉴스",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "sbs-뉴스",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false,
+      "topic": "북한 정치",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "US bans imports of North Korean vehicles under law targeting China - NK News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1pWZ3pjdWwxQWpoRkNBUm1qbkN1VWdjUnNaWWJmWThOQ25vTU1Dc296ZUpBellHVXliNEw2SkZHaGc3MUJOMGdhSG1TRHRzSlhfdVhlLXRkTTFOQzI2dW8yYjV3LWJvUEZIZVdTOUFldkJ3eEZBMHZBVndMcHV1VkNQQURtQV93Qk8xT1dERUstX3JJMGJEYXBSVWxUYmc?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 07:43",
+      "titleKo": "US bans imports of North Korean vehicles under law targeting China - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "대외관계",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "Kim Jong Un hints construction push is testing limits of North Korean economy - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlhzdDBDM1JUOXNGeFpFNUtBczdzV2xwenlvNmJiemktZ3A0X1pXZ09Zay1pZ1dPbThjZE11VExJZ2FlUE1xeVowYXFyRkx1RXkwQjU4cUpReVExT0pYTFUxelRmWHJ0QmUxUEVIV0VZbW5XMXhXR0tRcW0wUkVBZDRidkUySGVhOUozaG5mXzlOTHJFV3dnbGlnRmstRnlsdE1HblJvTDY?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 07:31",
+      "titleKo": "Kim Jong Un hints construction push is testing limits of North Korean economy - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "북한 사회·경제",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "Kim Jong Un rings in new year after touting progress in 2026 - NK News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNnZWZ0tfdkN2V01IdVdWWHhXOVVrNk1IeUtUM2N2VXEteFJReFBZT3FiN3g5Y3VNUDZCSVRCV09hcnNHSW1OVmllUjg1NjVFUUtUSDBBSmd5clJ6UFQ1cE1oaWNjMi0xQ0h6WndTLXVZVnlnNFdJMTZpRFpzM0J1TEJ1SWJ1anNJMmVVbEl4V0QwZw?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 06:16",
+      "titleKo": "Kim Jong Un rings in new year after touting progress in 2026 - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "북한 관련",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "Major holidays in April set to dominate North Korean calendar in 2027 - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmFBTnhTMk1CeWtpYkI2eWdYa3ZDdnR1dVJSOE02UEVaT1lEdk1aV01hMklINGUzbWtlcVZOUF8wMVVrUzB2MEliN293NkI5ZEZJZmltSlN0WDZibzBDaXdCZWthV083dEU3V2FHUE1OMFd6LTZmb2lFbkYxNjIwa1NJR3JTbF9DeEVFb19hZkVfOXM2cU1iVkVaWmpKNklzb3o0?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 06:01",
+      "titleKo": "Major holidays in April set to dominate North Korean calendar in 2027 - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "북한 관련",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "Lee Jae Myung vows to pursue talks with North Korea for peace in new year - NK News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEREUGVldHpmTExfSnY5R21KTFl0SlcwOUw3LVRZd1ZWbWRFVXJIM2xGWG1FaHFBLUZ0SkJGajZQdHVPZEJkODFpdS1CMFQwS0FoQ0FDZkxVM0lrM0NsQzdmc1htTnhkRUd1ZlpZdERXVFpzQXNmdjdvUUxSZ0pSRE1PWHlQTHEwRjRvUlhDTVg4eW53NEt0bVpIajlHeDd1Zm5DdVp5bno?oc=5",
+      "source": "NK News",
+      "date": "2027-01-01 03:09",
+      "titleKo": "Lee Jae Myung vows to pursue talks with North Korea for peace in new year - NK News",
+      "confidence": "C",
+      "sourceType": "언론·전문보도",
+      "originKey": "nk-news",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "nk-news",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "전문·단일 확인",
+      "riskRelevant": false,
+      "topic": "북한 관련",
       "scoreImpact": "위험도 미반영"
     },
     {
@@ -1370,10 +1485,28 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "sbs-뉴스",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 정치",
+      "scoreImpact": "위험도 미반영"
+    },
+    {
+      "title": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHMzbmpuZWUxbGpJOFBMMXNhell4cklGM0FrMXBXTjEtMEJxdUh3aW1OWTlzQ3ZtNVV3LWtvU3g5SHZVT05HbmRqTkkwT2N2SU5LU28zY08tcDVNZUlxcGxLVzM4eWdMVXc1dEFUdTdjQ0ZnWlUxNzNrWXgtbF9YcGNEZzYtTXd5amFOOWNYUHkzYUdyc01YVjQzNDh5a1VERjlMcUV0aWFoR0F2VnlTdnlpaWlnTnAzbVUtd0VCS2pHeXJBbzlnOWNWRlA?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-31 23:38",
+      "titleKo": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports - Reuters",
+      "confidence": "B",
+      "sourceType": "주요 통신사 취재",
+      "originKey": "kcna",
+      "claimNature": "직접 발표·관측",
+      "originalSource": "kcna",
+      "directReport": true,
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "verification": "주요보도·원출처 확인 필요",
+      "riskRelevant": false,
+      "topic": "북한 관영 발표",
       "scoreImpact": "위험도 미반영"
     },
     {
@@ -1388,82 +1521,10 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "4 patrol boats delivered to ROK military to defend coasts near North Korea - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQzcyRWFfaG1WT3pubkkwelYxMHp5czVRTmJBTEJSNmYtQndfUDU4bFFIY1NGa0lqY2xmRGdoU0lfWUJ2cHItdC1CZ3JNNmtUQ2dZbGVTUUJ1aUJIbGV5TzFoekk1Y3lMVUowck5xSUFkRWxWMzZBT2wzaUJrR0kzeDBJa1lrX3liREh2NkV2cG13ekc2cHBINDJQS1VXM0ZRLURPeTY0LVJiUQ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 14:24",
-      "titleKo": "한국군에 북한 인근 해안 방어를 위한 초계정 4척 인도 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "How North Korea’s crypto crime empire reached lucrative new heights in 2026 - NK News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzlaSDlETHA5Vjh2TlFjVW9JcVVZM2VKMWZZdU5IdkpSbG1mdlpqYTRob3d6NklGR0NUeVNORWxqV1UwTWlqRFY4SV9oakhWTG1iNzVrT2Jwc3BMWUdtYmpzMVAyZFp4ZlVMekJCb0l0UnRaaUFHT0g4U2lyRFdHWXNBMUpHNDFfd3J5Rk4tSTJCSE5uX08zdy03UDBfa2J2cV9LNw?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 08:27",
-      "titleKo": "2026년 북한의 암호화폐 범죄 제국이 새로운 수익성을 달성한 방법 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "Cambodia arrests North Korean man for allegedly laundering $1.2B in bitcoin - NK News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHg4WXZpWTRoVVhodk81dGdkZm8xU2xUeVNTeTRjVm1LUTkxa1J3MEVXVUQ4RXVVRC1DbjdzOXoyLU0zVmlSd09PeTNPOVowdGVqWUpoOEhBRjU5T2d1S0Jaa1dMT2t3ZklCcDJFcUVra0FfMjZJWmhhUmF5VkthQ2NtNGpmSksyOEVRZG9paGFjOTBBUlA1UlZBWVZjUnFFYndHOHFjdHo3QQ?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 07:31",
-      "titleKo": "캄보디아, 비트코인 12억 달러 자금 세탁 혐의로 북한인 체포 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "Kim Jong Un’s daughter doubles public appearances in 2026, focusing on military - NK News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEo1R1luYndNc0oxM01URlVCdzdYSDZYN1luc0hzYU1KbE1CQllCaThnc29Ta2RfOTJ2ZVdBTFUteWdSMFRjVTd6WWpib0R3RmNUa2IyU0NrMWg3OWJTLU01TTRUNEZRd0NsY0ZvakhRaS1EbUN4R1duVm45QklSQXRkZGFvVFVzY0hhNGo5c0hOYkxFaDlsMDZ2bkRGVlpvdGtSd3JYQUcxdTZfQ3c?oc=5",
-      "source": "NK News",
-      "date": "2026-12-31 06:05",
-      "titleKo": "김정은 딸, 2026년 공개 활동 2배 증가, 군사 분야에 집중 - NK 뉴스",
-      "confidence": "C",
-      "sourceType": "언론·전문보도",
-      "originKey": "nk-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "nk-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "전문·단일 확인",
-      "riskRelevant": false,
-      "topic": "북한 정치",
       "scoreImpact": "위험도 미반영"
     },
     {
@@ -1478,7 +1539,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "news-sbs-co-kr",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1496,7 +1557,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "institute-for-the-study-of-war",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1514,7 +1575,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "sbs-뉴스",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1532,7 +1593,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "financial-times",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 정치",
@@ -1550,7 +1611,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "ap-news",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 정치",
@@ -1568,7 +1629,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "financial-times",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "접경·생활안전",
@@ -1586,7 +1647,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 정치",
@@ -1604,7 +1665,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "radio-free-asia",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "북한 관련",
@@ -1622,82 +1683,10 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "reuters",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "주요보도·원출처 확인 필요",
       "riskRelevant": false,
       "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "\"Take Responsibility for the Consequences If You Ask the Wrong Question\": Inside North Korea's Version of ChatGPT - news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14ZTZENFlZVDRoOGlDLWVYNkczQzRpdWVmRGpwMDlkcDc0Sm9TSzB4NzA5Rm5DOEZGVWRLRkxUMTg3alJzXzc2aGVxeVltTG16bUFGck8yQVRiWEdabWJ0SGFEaDZZZEVhYkttMm1B?oc=5",
-      "source": "news.sbs.co.kr",
-      "date": "2026-12-28 05:56",
-      "titleKo": "\"잘못된 질문을 하면 그 결과에 대한 책임은 본인에게 있습니다\": 북한판 ChatGPT 내부 - news.sbs.co.kr",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "news-sbs-co-kr",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "news-sbs-co-kr",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false,
-      "topic": "북한 관련",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-25 23:24",
-      "titleKo": "북한 김정은, 스키 리조트 개장을 '혁명적' 성공으로 평가 - 로이터",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "reuters",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "reuters",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false,
-      "topic": "북한 정치",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "The North Koreans risking all on the perilous journey to reach South Korea - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1hGREVfa3dVTnhxZjBVYS1vbHEwTnA5OUVBWm1Ddy1jUHpoenU1c3V5UlZ0eDY1UXlYTmk4OXdReDBBTU9US19xcC05alFyQVlseUcwckdodXY0a01hOW1seHd4NUdLQUhLWlExNWJvSU95d2VUVFVueU0tZWJBbTFHQjdhdEN0bENoWHpORFJkWW5PODFTalMxS0tBd0U?oc=5",
-      "source": "AP News",
-      "date": "2026-12-25 09:58",
-      "titleKo": "한국에 가기 위해 위험한 여정에 모든 것을 건 북한 주민들 - AP 뉴스",
-      "confidence": "B",
-      "sourceType": "주요 통신사 취재",
-      "originKey": "ap-news",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "ap-news",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false,
-      "topic": "북한 사회·경제",
-      "scoreImpact": "위험도 미반영"
-    },
-    {
-      "title": "Swiss Humanitarian Aid to North Korea Stalled amid Diplomatic Tensions - KBS WORLD Radio",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FZE5sN1Y3RV9fb01ncDFkYkRWUnhHN21fWjBMaS1yV2R0N1pOUmQzcGp0R1RjY25oOTdOUTkzSkRPR01iYzZ3NFA2N1BYWFRsWFBYTXRQUndES3ZWekFhbnEwR0llZ1drZl9MTFpHX0Q4dHB2aVFV?oc=5",
-      "source": "KBS WORLD Radio",
-      "date": "2026-12-25 05:35",
-      "titleKo": "외교적 긴장 속 북한에 대한 스위스 인도주의적 지원 중단 - KBS WORLD Radio",
-      "confidence": "B",
-      "sourceType": "언론·전문보도",
-      "originKey": "kbs-world-radio",
-      "claimNature": "직접 발표·관측",
-      "originalSource": "kbs-world-radio",
-      "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "verification": "주요보도·원출처 확인 필요",
-      "riskRelevant": false,
-      "topic": "대외관계",
       "scoreImpact": "위험도 미반영"
     }
   ],
@@ -1708,7 +1697,7 @@
         "titleKo": "미국: 연결 실패",
         "url": "https://travel.state.gov/en/international-travel/travel-advisories/south-korea.html",
         "source": "미국 국무부 한국 여행경보",
-        "date": "2027. 1. 1. 오전 10:48",
+        "date": "2027. 1. 2. 오전 2:03",
         "confidence": "D"
       },
       {
@@ -1716,7 +1705,7 @@
         "titleKo": "영국: 공식 대피 문구 없음",
         "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
         "source": "영국 FCDO 한국 여행안내",
-        "date": "2027. 1. 1. 오전 10:48",
+        "date": "2027. 1. 2. 오전 2:03",
         "confidence": "A"
       },
       {
@@ -1724,7 +1713,7 @@
         "titleKo": "일본: 공식 대피 문구 없음",
         "url": "https://www.anzen.mofa.go.jp/m/mbtravelspecificinfo_003.html",
         "source": "일본 외무성 한국 안전정보",
-        "date": "2027. 1. 1. 오전 10:48",
+        "date": "2027. 1. 2. 오전 2:03",
         "confidence": "A"
       },
       {
@@ -1732,45 +1721,45 @@
         "titleKo": "프랑스: 공식 대피 문구 없음",
         "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/coree-du-sud/conseils-aux-voyageurs-securite",
         "source": "프랑스 외교부 한국 안전정보",
-        "date": "2027. 1. 1. 오전 10:48",
+        "date": "2027. 1. 2. 오전 2:03",
         "confidence": "A"
       },
       {
-        "title": "독일: 연결 실패",
-        "titleKo": "독일: 연결 실패",
+        "title": "독일: 공식 대피 문구 없음",
+        "titleKo": "독일: 공식 대피 문구 없음",
         "url": "https://www.auswaertiges-amt.de/de/service/laender/korearepublik-node/korearepubliksicherheit-216132",
         "source": "독일 외무부 한국 안전정보",
-        "date": "2027. 1. 1. 오전 10:48",
-        "confidence": "D"
+        "date": "2027. 1. 2. 오전 2:03",
+        "confidence": "A"
       },
       {
         "title": "호주: 연결 실패",
         "titleKo": "호주: 연결 실패",
         "url": "https://www.smartraveller.gov.au/destinations/asia/south-korea-republic-korea",
         "source": "호주 Smartraveller 한국 여행안내",
-        "date": "2027. 1. 1. 오전 10:48",
+        "date": "2027. 1. 2. 오전 2:03",
         "confidence": "D"
       },
       {
-        "title": "캐나다: 공식 대피 문구 없음",
-        "titleKo": "캐나다: 공식 대피 문구 없음",
+        "title": "캐나다: 연결 실패",
+        "titleKo": "캐나다: 연결 실패",
         "url": "https://travel.gc.ca/destinations/south-korea",
         "source": "캐나다 한국 여행안내",
-        "date": "2027. 1. 1. 오전 10:48",
-        "confidence": "A"
+        "date": "2027. 1. 2. 오전 2:03",
+        "confidence": "D"
       },
       {
         "title": "주한미군: 연결 실패",
         "titleKo": "주한미군: 연결 실패",
         "url": "https://www.usfk.mil/Media/Press-Products/Press-Releases/",
         "source": "주한미군 공식 발표",
-        "date": "2027. 1. 1. 오전 10:48",
+        "date": "2027. 1. 2. 오전 2:03",
         "confidence": "D"
       }
     ]
   },
   "anomalyIndex": {
-    "score": 1,
+    "score": 0,
     "maximum": 10,
     "level": "안정",
     "categories": [
@@ -1779,7 +1768,7 @@
         "label": "군사 이동",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48",
+        "checkedAt": "2027. 1. 2. 오전 2:03",
         "evidence": []
       },
       {
@@ -1787,7 +1776,7 @@
         "label": "외교·대피",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48",
+        "checkedAt": "2027. 1. 2. 오전 2:03",
         "evidence": []
       },
       {
@@ -1795,7 +1784,7 @@
         "label": "국경·교통",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48",
+        "checkedAt": "2027. 1. 2. 오전 2:03",
         "evidence": []
       },
       {
@@ -1803,41 +1792,26 @@
         "label": "지휘·주민",
         "score": 0,
         "status": "변화 없음",
-        "checkedAt": "2027. 1. 1. 오전 10:48",
+        "checkedAt": "2027. 1. 2. 오전 2:03",
         "evidence": []
       },
       {
         "id": "strategic",
         "label": "전략 활동",
-        "score": 1,
-        "status": "관찰",
-        "checkedAt": "2027. 1. 1. 오전 10:48",
-        "evidence": [
-          {
-            "label": "러시아, 우크라이나 에너지 시설에 대한 야간 공격에서 북한 미사일 발사: 키이우 - NK 뉴스",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbE1RYUxUVkdJVXdwYm5OV1k4N0p6eVpOcHVjODRXUkJIWWk3dzNXMkttSmpZQTB0VG5MaHkyaDRYbm1Ia0NxcWhLbm1pNkxkUmJRalRXTUIzWGhaeGpDbWxJa2RjaE9nN2hhbkVUSGdHVGs5OEV6VnFiR2MycVlsV1JzNDVrVU5YeFlBSFRrMVJqN1Y5dlVkYlBjaUpYNmV6UjhSc0xyTGk4Y25BUHVQdA?oc=5",
-            "grade": "C",
-            "source": "NK News",
-            "sourceType": "언론·전문보도",
-            "originKey": "nk-news",
-            "publishedAt": "2026-12-31 08:28",
-            "checkedAt": "2027. 1. 1. 오전 10:48",
-            "claim": "미사일 시험 관련 근거",
-            "directReport": true
-          }
-        ]
+        "score": 0,
+        "status": "변화 없음",
+        "checkedAt": "2027. 1. 2. 오전 2:03",
+        "evidence": []
       }
     ],
     "change": {
       "added": [],
-      "cleared": [],
-      "delta": 0
+      "cleared": [
+        "전략 활동"
+      ],
+      "delta": -1
     },
     "trend": [
-      {
-        "date": "2026-10-04",
-        "score": 1
-      },
       {
         "date": "2026-10-05",
         "score": 1
@@ -2193,9 +2167,13 @@
       {
         "date": "2027-01-01",
         "score": 1
+      },
+      {
+        "date": "2027-01-02",
+        "score": 0
       }
     ],
-    "checkedAt": "2027. 1. 1. 오전 10:48",
+    "checkedAt": "2027. 1. 2. 오전 2:03",
     "note": "공개자료의 이상 패턴을 보여주는 보조 지수이며 종합 위험점수에는 반영하지 않습니다."
   },
   "osintWatch": [
@@ -2211,7 +2189,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "institute-for-the-study-of-war",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
@@ -2229,7 +2207,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
@@ -2247,7 +2225,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
@@ -2265,7 +2243,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
@@ -2283,7 +2261,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": true,
       "topic": "전문 분석·OSINT",
@@ -2301,7 +2279,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
@@ -2319,7 +2297,7 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "38-north",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
@@ -2337,14 +2315,14 @@
       "claimNature": "직접 발표·관측",
       "originalSource": "csis-beyond-parallel",
       "directReport": true,
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "verification": "전문·단일 확인",
       "riskRelevant": false,
       "topic": "전문 분석·OSINT",
       "scoreImpact": "종합 위험점수 미반영"
     }
   ],
-  "generatedAt": "2027-01-01T01:48:58.810Z",
+  "generatedAt": "2027-01-01T17:03:51.128Z",
   "judgment": {
     "confidence": "낮음",
     "completeness": 16,
@@ -2381,15 +2359,15 @@
   "dataQuality": {
     "completeness": 16,
     "successfulIndicators": 7,
-    "retainedIndicators": 17,
+    "retainedIndicators": 16,
     "failedIndicators": 14,
-    "staleIndicators": 16,
+    "staleIndicators": 17,
     "latestDirectObservation": "최신 직접 관측자료 없음",
-    "checkedAt": "2027. 1. 1. 오전 10:48",
+    "checkedAt": "2027. 1. 2. 오전 2:03",
     "collectionScope": {
       "targets": 50,
       "period": "최근 7일",
-      "lastSearch": "2027. 1. 1. 오전 10:48",
+      "lastSearch": "2027. 1. 2. 오전 2:03",
       "inaccessible": [
         "북한 내부 비공개 군사통신",
         "유료 상업위성 전체 영상",
@@ -2399,12 +2377,12 @@
     }
   },
   "ingestion": {
-    "collected": 670,
+    "collected": 688,
     "retained": 30,
-    "duplicatesAndReprints": 633,
-    "commentaryExcluded": 27,
-    "riskRelevant": 3,
-    "newIndependentInformation": 1
+    "duplicatesAndReprints": 652,
+    "commentaryExcluded": 28,
+    "riskRelevant": 2,
+    "newIndependentInformation": 0
   },
   "scoreModel": {
     "baseScore": 0,
@@ -2442,36 +2420,25 @@
       "label": "미사일 시험",
       "weight": 5,
       "verified": false,
-      "partiallyVerified": true,
-      "status": "일부 확인",
+      "partiallyVerified": false,
+      "status": "공개자료상 미탐지",
       "independentSourceCount": 0,
       "directObservationCount": 0,
       "partyClaimCount": 0,
-      "judgmentConfidence": "낮음",
+      "judgmentConfidence": "중간",
       "detectability": "높음",
       "informationGap": "공개 공식자료 범위 밖의 정보는 확인할 수 없습니다.",
-      "opposingEvidence": [],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
-      "sources": [
-        {
-          "label": "러시아, 우크라이나 에너지 시설에 대한 야간 공격에서 북한 미사일 발사: 키이우 - NK 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbE1RYUxUVkdJVXdwYm5OV1k4N0p6eVpOcHVjODRXUkJIWWk3dzNXMkttSmpZQTB0VG5MaHkyaDRYbm1Ia0NxcWhLbm1pNkxkUmJRalRXTUIzWGhaeGpDbWxJa2RjaE9nN2hhbkVUSGdHVGs5OEV6VnFiR2MycVlsV1JzNDVrVU5YeFlBSFRrMVJqN1Y5dlVkYlBjaUpYNmV6UjhSc0xyTGk4Y25BUHVQdA?oc=5",
-          "grade": "C",
-          "source": "NK News",
-          "sourceType": "언론·전문보도",
-          "originKey": "nk-news",
-          "publishedAt": "2026-12-31 08:28",
-          "checkedAt": "2027. 1. 1. 오전 10:48",
-          "claim": "미사일 시험 관련 근거",
-          "directReport": true
-        }
+      "opposingEvidence": [
+        "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "change": "이전 상태 유지",
-      "collectionStatus": "신규 확인",
-      "lastNewInformation": "2026-12-31 08:28",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
+      "sources": [],
+      "change": "일부 확인 → 공개자료상 미탐지",
+      "collectionStatus": "이전 상태 유지",
+      "lastNewInformation": "확인된 신규 정보 없음",
       "lastDirectObservation": "직접 관측 부족",
-      "sourceReliability": "언론·전문보도",
-      "stateReason": "관련 공개자료는 있으나 독립 교차검증 기준 미충족"
+      "sourceReliability": "확인 가능한 원정보 없음",
+      "stateReason": "확인 가능한 신규 원정보가 없으며 탐지 가능성을 함께 고려함"
     },
     {
       "id": "troop_movement",
@@ -2489,7 +2456,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2514,7 +2481,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2539,7 +2506,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2564,7 +2531,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2589,7 +2556,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2614,7 +2581,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2639,7 +2606,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2664,7 +2631,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2689,7 +2656,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2714,7 +2681,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "직접 관측 부족",
@@ -2739,7 +2706,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2764,7 +2731,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2789,7 +2756,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2814,7 +2781,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2839,7 +2806,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2864,7 +2831,7 @@
       "opposingEvidence": [
         "공개 검색 범위에서 신규 근거가 발견되지 않음"
       ],
-      "checkedAt": "2027. 1. 1. 오전 10:48",
+      "checkedAt": "2027. 1. 2. 오전 2:03",
       "sources": [],
       "change": "이전 상태 유지",
       "collectionStatus": "이전 상태 유지",
@@ -2884,7 +2851,7 @@
     "officialGuidance": {
       "name": "국민안전24 비상시 국민행동요령",
       "url": "https://www.safekorea.go.kr/safekorea-kor/acts/nacts/action-guide.do?actsHeaderTitle=%EB%B9%84%EC%83%81%EC%82%AC%ED%83%9C&category=stateOfEmergency&menuSn=4",
-      "checkedAt": "2027. 1. 1. 오전 10:48"
+      "checkedAt": "2027. 1. 2. 오전 2:03"
     }
   }
 }
