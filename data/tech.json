@@ -1,18 +1,19 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027. 1. 2. 오전 10:50",
-  "updateMode": "전체 오전 6시·오후 6시 점검",
-  "headline": "v16.6.0-canary.43",
+  "updatedAt": "2027. 1. 2. 오후 4:52",
+  "updateMode": "공식 채널 매시간 점검",
+  "headline": "APOD: 2027년 1월 2일 – 우주의 은하들",
   "metrics": {
     "articleCount": 80,
-    "recentCount": 20,
-    "sourceCount": 24,
-    "officialCount": 19,
-    "opportunityCount": 0
+    "recentCount": 24,
+    "sourceCount": 23,
+    "officialCount": 17,
+    "opportunityCount": 1
   },
   "summary": [
-    "새 출시: v16.6.0-canary.43",
+    "새 출시: APOD: 2027년 1월 2일 – 우주의 은하들",
     "창작 기술: Datasette 동영상 어드벤트 캘린더 회고",
+    "행사·무료: 신뢰할 수 있는 AI를 위한 엄격한 지식과 효율적인 쿼리, 제5회 프로그래밍의 논리와 실무 워크숍(LPOP) 논문집",
     "인물 발언: Beyond AI breakthroughs: Satya Nadella says technology must make people's lives better - CNBC TV18"
   ],
   "categories": [
@@ -20,12 +21,13 @@
       "id": "ai",
       "code": "AI",
       "label": "인공지능",
-      "count": 25,
-      "summary": "단 18KiB의 C 코드로 AI 없이 음성 감지",
-      "latest": "2027-01-01 20:54",
+      "count": 31,
+      "summary": "SLMCoach: 효율적인 소형 언어 모델 추론을 위한 교차 턴 재사용을 통한 상황 적응형 LM-Head 캐싱",
+      "latest": "2027-01-02 05:00",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": [
+        "기회",
         "주요 기업"
       ]
     },
@@ -33,11 +35,11 @@
       "id": "chips",
       "code": "CHIP",
       "label": "반도체·컴퓨팅",
-      "count": 2,
+      "count": 1,
       "summary": "Explainer: Here's what's in the China chip curbs bill Trump will let become law - Reuters",
       "latest": "2026-12-28 08:00",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": []
     },
     {
@@ -48,7 +50,7 @@
       "summary": "SPACs are back, and robot makers are lining up to use them",
       "latest": "2027-01-01 17:00",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": []
     },
     {
@@ -59,7 +61,7 @@
       "summary": "Chongqing on Cyberpunk 35mm",
       "latest": "2027-01-01 16:32",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": [
         "주요 기업"
       ]
@@ -68,11 +70,11 @@
       "id": "space",
       "code": "SPACE",
       "label": "우주·통신",
-      "count": 12,
-      "summary": "SpaceX takes ownership of all inputs to Grok",
-      "latest": "2027-01-01 17:37",
+      "count": 10,
+      "summary": "APOD: 2027년 1월 2일 – 우주의 은하들",
+      "latest": "2027-01-02 05:05",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": [
         "주요 기업"
       ]
@@ -82,21 +84,21 @@
       "code": "ENERGY",
       "label": "에너지·기후기술",
       "count": 6,
-      "summary": "커화 테크, 중국 브랜드 중 글로벌 PCS(>750kW) 출하량 1위 달성으로 대규모 에너지 저장 분야에서의 입지 강화",
-      "latest": "2027-01-01 21:30",
+      "summary": "도요타, 경트럭 출시 및 스포츠카용 전고체 배터리 티저 공개",
+      "latest": "2027-01-02 02:58",
       "cadence": "격주",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": []
     },
     {
       "id": "software",
       "code": "DEV",
       "label": "소프트웨어·개발",
-      "count": 16,
+      "count": 13,
       "summary": "v16.6.0-canary.43",
       "latest": "2027-01-01 23:43",
       "cadence": "매일",
-      "lastRefreshed": "2027-01-02T01:50:20.907Z",
+      "lastRefreshed": "2027-01-02T07:52:08.395Z",
       "themes": [
         "주요 기업",
         "영상"
@@ -105,6 +107,38 @@
   ],
   "radar": {
     "releases": [
+      {
+        "title": "APOD: 2027 January 2 – Galaxies in Space",
+        "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+        "source": "NASA",
+        "date": "2027-01-02 05:05",
+        "categoryId": "space",
+        "confidence": "A",
+        "stream": "release",
+        "category": "우주·통신",
+        "titleKo": "APOD: 2027년 1월 2일 – 우주의 은하들",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": true,
+        "sourceLayer": "official",
+        "layerLabel": "공식 발표·제품 원문"
+      },
+      {
+        "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+        "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+        "source": "CleanTechnica",
+        "date": "2027-01-02 02:58",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "도요타, 경트럭 출시 및 스포츠카용 전고체 배터리 티저 공개",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "v16.6.0-canary.43",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43",
@@ -250,22 +284,6 @@
         "layerLabel": "전문가·기술 분석"
       },
       {
-        "title": "APOD: 2026 December 31 – A Year of Launches",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-        "source": "NASA",
-        "date": "2026-12-31 05:05",
-        "categoryId": "space",
-        "confidence": "A",
-        "stream": "release",
-        "category": "우주·통신",
-        "titleKo": "APOD: 12월 31일 – 발사의 해",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
         "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
         "url": "https://huggingface.co/blog/agentic-resource-discovery",
         "source": "Hugging Face Blog",
@@ -275,22 +293,6 @@
         "stream": "release",
         "category": "인공지능",
         "titleKo": "Agentic Resource Discovery 1.0 및 Banyan: 에이전트를 전 세계의 오픈 데이터에 연결",
-        "type": "출시·업데이트",
-        "themes": [],
-        "official": true,
-        "sourceLayer": "official",
-        "layerLabel": "공식 발표·제품 원문"
-      },
-      {
-        "title": "v16.6.0-canary.41",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
-        "source": "GitHub · Next.js",
-        "date": "2026-12-30 23:42",
-        "categoryId": "software",
-        "confidence": "A",
-        "stream": "release",
-        "category": "소프트웨어·개발",
-        "titleKo": "v16.6.0-canary.41",
         "type": "출시·업데이트",
         "themes": [],
         "official": true,
@@ -318,7 +320,26 @@
         "layerLabel": "전문가·기술 분석"
       }
     ],
-    "opportunities": [],
+    "opportunities": [
+      {
+        "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+        "url": "https://arxiv.org/abs/2612.49312",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "신뢰할 수 있는 AI를 위한 엄격한 지식과 효율적인 쿼리, 제5회 프로그래밍의 논리와 실무 워크숍(LPOP) 논문집",
+        "type": "행사",
+        "themes": [
+          "기회"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      }
+    ],
     "voices": [
       {
         "title": "Beyond AI breakthroughs: Satya Nadella says technology must make people's lives better - CNBC TV18",
@@ -338,6 +359,120 @@
       }
     ],
     "analysis": [
+      {
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "url": "https://arxiv.org/abs/2612.49216",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "SLMCoach: 효율적인 소형 언어 모델 추론을 위한 교차 턴 재사용을 통한 상황 적응형 LM-Head 캐싱",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+        "url": "https://arxiv.org/abs/2612.49247",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "에이전트 네이티브 규정 준수 데이터베이스: EU AI 법, DORA 및 GDPR에 따른 AI 에이전트의 검증 가능한 기록, 삭제 및 감독",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+        "url": "https://arxiv.org/abs/2612.49257",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "Akili: 제한된 언어 모델 메모리 하에서 이전 노출 인식",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+        "url": "https://arxiv.org/abs/2612.49295",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "곰팡이 전기 패턴을 평가하는 대규모 언어 모델 에이전트에 대한 과학적 조사 프로토콜의 모델 의존적 영향",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "On the reliability of introspective self-reports in language models",
+        "url": "https://arxiv.org/abs/2612.49305",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "언어 모델에서 내성적 자기 보고의 신뢰성에 관하여",
+        "type": "뉴스·분석",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+        "url": "https://arxiv.org/abs/2612.49312",
+        "source": "arXiv cs.AI",
+        "date": "2027-01-02 05:00",
+        "categoryId": "ai",
+        "confidence": "C",
+        "stream": "analysis",
+        "category": "인공지능",
+        "titleKo": "신뢰할 수 있는 AI를 위한 엄격한 지식과 효율적인 쿼리, 제5회 프로그래밍의 논리와 실무 워크숍(LPOP) 논문집",
+        "type": "행사",
+        "themes": [
+          "기회"
+        ],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
+      {
+        "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+        "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+        "source": "CleanTechnica",
+        "date": "2027-01-02 02:58",
+        "categoryId": "energy",
+        "confidence": "C",
+        "stream": "news",
+        "category": "에너지·기후기술",
+        "titleKo": "도요타, 경트럭 출시 및 스포츠카용 전고체 배터리 티저 공개",
+        "type": "출시·업데이트",
+        "themes": [],
+        "official": false,
+        "sourceLayer": "analysis",
+        "layerLabel": "전문가·기술 분석"
+      },
       {
         "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
         "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
@@ -416,122 +551,6 @@
         "titleKo": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality - The Guardian",
         "type": "뉴스·분석",
         "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-        "source": "Ars Technica",
-        "date": "2027-01-01 12:00",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "Physical AI’s big year came with warning signs of a possible slowdown",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-        "source": "The Hacker News",
-        "date": "2027-01-01 11:30",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-        "source": "The Hacker News",
-        "date": "2027-01-01 11:20",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-        "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-        "source": "The Hacker News",
-        "date": "2027-01-01 10:32",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "앤트로픽, 2.5년 동안 클로드 챗 타이틀을 사기 탐지 업체와 공유한 사실 인정",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-        "source": "The Hacker News",
-        "date": "2027-01-01 02:03",
-        "categoryId": "cyber",
-        "confidence": "C",
-        "stream": "news",
-        "category": "사이버보안",
-        "titleKo": "ThreatsDay: FBI 데이터 유출, 기록적인 OpenSSH 수정, AI 기반 랜섬웨어 및 기타 17가지 소식",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "Is your organization ready for robots?",
-        "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
-        "source": "The Robot Report",
-        "date": "2026-12-31 21:14",
-        "categoryId": "robotics",
-        "confidence": "C",
-        "stream": "news",
-        "category": "로봇·모빌리티",
-        "titleKo": "귀사에서 로봇을 도입할 준비가 되었나요?",
-        "type": "뉴스·분석",
-        "themes": [],
-        "official": false,
-        "sourceLayer": "analysis",
-        "layerLabel": "전문가·기술 분석"
-      },
-      {
-        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
-        "source": "CNBC",
-        "date": "2026-12-31 21:14",
-        "categoryId": "ai",
-        "confidence": "C",
-        "stream": "news",
-        "category": "인공지능",
-        "titleKo": "FAA, AI 기업 Air Space Intelligence 지분 인수 가능성 협상 타결 - CNBC",
-        "type": "뉴스·분석",
-        "themes": [
-          "주요 기업"
-        ],
         "official": false,
         "sourceLayer": "analysis",
         "layerLabel": "전문가·기술 분석"
@@ -639,6 +658,136 @@
     ]
   },
   "news": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "source": "NASA",
+      "date": "2027-01-02 05:05",
+      "categoryId": "space",
+      "confidence": "A",
+      "stream": "release",
+      "category": "우주·통신",
+      "titleKo": "APOD: 2027년 1월 2일 – 우주의 은하들",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": true,
+      "sourceLayer": "official",
+      "layerLabel": "공식 발표·제품 원문"
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "SLMCoach: 효율적인 소형 언어 모델 추론을 위한 교차 턴 재사용을 통한 상황 적응형 LM-Head 캐싱",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "에이전트 네이티브 규정 준수 데이터베이스: EU AI 법, DORA 및 GDPR에 따른 AI 에이전트의 검증 가능한 기록, 삭제 및 감독",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "Akili: 제한된 언어 모델 메모리 하에서 이전 노출 인식",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "곰팡이 전기 패턴을 평가하는 대규모 언어 모델 에이전트에 대한 과학적 조사 프로토콜의 모델 의존적 영향",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "언어 모델에서 내성적 자기 보고의 신뢰성에 관하여",
+      "type": "뉴스·분석",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "date": "2027-01-02 05:00",
+      "categoryId": "ai",
+      "confidence": "C",
+      "stream": "analysis",
+      "category": "인공지능",
+      "titleKo": "신뢰할 수 있는 AI를 위한 엄격한 지식과 효율적인 쿼리, 제5회 프로그래밍의 논리와 실무 워크숍(LPOP) 논문집",
+      "type": "행사",
+      "themes": [
+        "기회"
+      ],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
+    {
+      "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+      "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+      "source": "CleanTechnica",
+      "date": "2027-01-02 02:58",
+      "categoryId": "energy",
+      "confidence": "C",
+      "stream": "news",
+      "category": "에너지·기후기술",
+      "titleKo": "도요타, 경트럭 출시 및 스포츠카용 전고체 배터리 티저 공개",
+      "type": "출시·업데이트",
+      "themes": [],
+      "official": false,
+      "sourceLayer": "analysis",
+      "layerLabel": "전문가·기술 분석"
+    },
     {
       "title": "v16.6.0-canary.43",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43",
@@ -1146,22 +1295,6 @@
       "layerLabel": "전문가·기술 분석"
     },
     {
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "source": "NASA",
-      "date": "2026-12-31 05:05",
-      "categoryId": "space",
-      "confidence": "A",
-      "stream": "release",
-      "category": "우주·통신",
-      "titleKo": "APOD: 12월 31일 – 발사의 해",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
       "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
       "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
       "source": "CleanTechnica",
@@ -1646,22 +1779,6 @@
       "layerLabel": "주요 언론 확인"
     },
     {
-      "title": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye",
-      "url": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/",
-      "source": "CleanTechnica",
-      "date": "2026-12-29 00:00",
-      "categoryId": "energy",
-      "confidence": "C",
-      "stream": "news",
-      "category": "에너지·기후기술",
-      "titleKo": "Envision Energy, DHL과 파트너십을 맺고 튀르키예의 풍력 발전 O&M(운영 및 유지보수) 공급망 역량 강화",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
       "title": "v16.6.0-canary.39",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
       "source": "GitHub · Next.js",
@@ -1856,116 +1973,14 @@
       "official": true,
       "sourceLayer": "official",
       "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Auto Routing is now available on AI Gateway",
-      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
-      "source": "Vercel Changelog",
-      "date": "2026-12-26 23:44",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "이제 AI Gateway에서 자동 라우팅을 사용할 수 있습니다.",
-      "type": "출시·업데이트",
-      "themes": [],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
-      "source": "GitHub Changelog",
-      "date": "2026-12-26 20:43",
-      "categoryId": "software",
-      "confidence": "A",
-      "stream": "release",
-      "category": "소프트웨어·개발",
-      "titleKo": "Secret Scanning에 Anthropic 및 Baseten 탐지기가 추가되었습니다.",
-      "type": "출시·업데이트",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": true,
-      "sourceLayer": "official",
-      "layerLabel": "공식 발표·제품 원문"
-    },
-    {
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "source": "IEEE Spectrum",
-      "date": "2026-12-26 15:00",
-      "categoryId": "chips",
-      "confidence": "C",
-      "stream": "news",
-      "category": "반도체·컴퓨팅",
-      "titleKo": "전력 소모가 많은 데이터 센터, 2027년 아날로그 칩 도입 예정",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-26 06:27",
-      "categoryId": "space",
-      "confidence": "B",
-      "stream": "news",
-      "category": "우주·통신",
-      "titleKo": "우주비행사들, 우주정거장 핵심 냉각 시스템 수리를 위한 6시간 우주 유영 실시 - 로이터",
-      "type": "뉴스·분석",
-      "themes": [],
-      "official": false,
-      "sourceLayer": "verified",
-      "layerLabel": "주요 언론 확인"
-    },
-    {
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "source": "Simon Willison",
-      "date": "2026-12-26 05:10",
-      "categoryId": "software",
-      "confidence": "C",
-      "stream": "analysis",
-      "category": "소프트웨어·개발",
-      "titleKo": "앤트로픽(Anthropic)의 숄토 더글러스(Sholto Douglas) 인용",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
-    },
-    {
-      "title": "Amazon falls further behind Starlink in satellite internet race - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-26 05:02",
-      "categoryId": "space",
-      "confidence": "C",
-      "stream": "news",
-      "category": "우주·통신",
-      "titleKo": "아마존, 위성 인터넷 경쟁에서 Starlink에 더욱 뒤처져 - 파이낸셜 타임스",
-      "type": "뉴스·분석",
-      "themes": [
-        "주요 기업"
-      ],
-      "official": false,
-      "sourceLayer": "analysis",
-      "layerLabel": "전문가·기술 분석"
     }
   ],
   "sourceHealth": {
-    "successful": 44,
-    "total": 47,
+    "successful": 38,
+    "total": 41,
     "configuredTotal": 37,
-    "officialSources": 6,
-    "checkedAt": "2027. 1. 2. 오전 10:50",
-    "mode": "하루 2회 전체 수집"
+    "officialSources": 5,
+    "checkedAt": "2027. 1. 2. 오후 4:52",
+    "mode": "매시간 공식 레이더"
   }
 }
